@@ -1,3 +1,6 @@
 Welcome to the cf-docs-contrib wiki!
 
-[[_TOC_]]
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
