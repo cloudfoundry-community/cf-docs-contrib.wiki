@@ -1,7 +1,7 @@
 ## Contents
 
 [[Home]]
-
+[[Editing HOWTO]]
 ### Using CF
 
 * [[Deploying from Travis CI|deploying-from-travis-ci]]
