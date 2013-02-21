@@ -11,6 +11,6 @@ You are actively encouraged to add any content that you think might be of intere
 
 In short, any content about Cloud Foundry that needs a home; but doesn't quite seem to fit in the [official docs](http://cloudfoundry.github.com) should be added to this wiki.
 
-> Content for the official docs is often cherry picked from here
+> Content for the official docs is often cherry-picked from here
 
 Whatcha doing still reading?!  Contribute already!

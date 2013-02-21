@@ -2,8 +2,8 @@
 
 ## Contents
 
-[[Home]]<br>
-[[Editing HOWTO]]
+* [[Home]]
+* [[Editing HOWTO]]
 
 ### Using CF
 
@@ -14,3 +14,9 @@
 ### Running CF
 
 * [[Cassandra]]
+
+### Tools
+
+* [[Thor]]
+* [[Helper Libraries]]
+* [[scripts]]
