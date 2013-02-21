@@ -1,1 +1,14 @@
-Welcome to the cf-docs-contrib wiki!
+This wiki is a scrapbook of information and links about [Cloud Foundry](http://cloudfoundry.org), the open source platform as a service.
+
+You are actively encouraged to add any content that you think might be of interest to the Cloud Foundry community, such as:
+
+1.  A great answer from the mailing list
+1.  A tip or technique for using Cloud Foundry
+1.  Documentation (or a link to documentation) for an service, runtime, buildpack, monitoring script that you have written
+1.  War stories, stats on the size of your installation
+
+In short, any content about Cloud Foundry that needs a home; but doesn't quite seem to fit in the [official docs](http://cloudfoundry.github.com).
+
+> Content for the official docs is often cherry picked from here
+
+Whatcha doing still reading?!  Contribute already!
