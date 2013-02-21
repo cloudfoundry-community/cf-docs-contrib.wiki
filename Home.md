@@ -9,7 +9,7 @@ You are actively encouraged to add any content that you think might be of intere
 1.  Documentation (or a link to documentation) for an service, runtime, buildpack, monitoring script that you have written
 1.  War stories, stats on the size of your installation
 
-In short, any content about Cloud Foundry that needs a home; but doesn't quite seem to fit in the [official docs](http://cloudfoundry.github.com).
+In short, any content about Cloud Foundry that needs a home; but doesn't quite seem to fit in the [official docs](http://cloudfoundry.github.com) should be added to this wiki.
 
 > Content for the official docs is often cherry picked from here
 
