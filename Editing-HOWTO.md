@@ -1,7 +1,13 @@
 > Contents:
 
+> * [Editing](#editing)
 > * [Editing the sidebar](#sidebar)
 > * [Editing the footer](#footer)
+
+<a name="editing" />
+### Editing 
+
+You must be logged into Github to edit a page.
 
 <a name="sidebar" />
 ### Editing the sidebar
