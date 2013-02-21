@@ -1,3 +1,5 @@
+![CF logo](http://cloudfoundry.org/cf-images/logo_header_cf_community_old.png)
+
 This wiki is a scrapbook of information and links about [Cloud Foundry](http://cloudfoundry.org), the open source platform as a service.
 
 You are actively encouraged to add any content that you think might be of interest to the Cloud Foundry community, such as:
