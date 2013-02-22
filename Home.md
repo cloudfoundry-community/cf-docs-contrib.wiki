@@ -6,8 +6,8 @@ You are actively encouraged to add any content that you think might be of intere
 
 1.  A great answer from the mailing list
 1.  A tip or technique for using Cloud Foundry
-1.  Documentation (or a link to documentation) for an service, runtime, buildpack, monitoring script that you have written
-1.  War stories, stats on the size of your installation
+1.  Documentation (or a link to documentation) for an service, runtime, buildpack or monitoring script etc. that you have written
+1.  War stories, stats on the size of your installation, pictures of lolcats*
 
 In short, any content about Cloud Foundry that needs a home; but doesn't quite seem to fit in the [official docs](http://cloudfoundry.github.com) should be added to this wiki.
 
