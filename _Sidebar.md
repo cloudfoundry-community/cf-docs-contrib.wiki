@@ -19,4 +19,4 @@
 
 * [[Thor]]
 * [[Helper Libraries]]
-* [[scripts]]
+* [[Scripts]]
