@@ -10,6 +10,7 @@
 * [[Deploying from Travis CI|deploying-from-travis-ci]]
 * [[Play]]
 * [[Downloading apps]]
+* [[Deploying with BOSH]]
 
 ### Running CF
 
