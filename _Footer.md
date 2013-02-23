@@ -6,3 +6,4 @@
 
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/04f52f3269607fcde887932cb3ae20f6 "githalytics.com")](http://githalytics.com/mrdavidlaing/cf-docs-contrib)
 ![custom GA tracking pixel](http://cf-docs-contrib.cloudfoundry.com/ga.gif?123)
+[![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/mrdavidlaing/cf-docs-contrib/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
