@@ -5,5 +5,5 @@
 * _The contents of this wiki are in no way endorsed, maintained or supported by the core Cloud Foundry team_
 
 [![githalytics.com alpha](https://cruel-carlota.pagodabox.com/04f52f3269607fcde887932cb3ae20f6 "githalytics.com")](http://githalytics.com/mrdavidlaing/cf-docs-contrib)
-![custom GA tracking pixel](http://cf-docs-contrib.cloudfoundry.com/ga.gif?123)
+![custom GA tracking pixel](http://cf-docs-contrib.cloudfoundry.com/ga.gif)
 [![Bitdeli Badge](https://d2weczhvl823v0.cloudfront.net/mrdavidlaing/cf-docs-contrib/trend.png)](https://bitdeli.com/free "Bitdeli Badge")
