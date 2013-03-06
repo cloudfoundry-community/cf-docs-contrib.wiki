@@ -35,16 +35,24 @@ Gateway - records which node a service is running on
 * Advertised by vmc
 
 Node - adapter between Cloud Foundry and service being running
-Implement Service Node API
+
+Must implement Service Node API
 * provision / unprovision
 * bind / unbind - create credentials, create DBs, cleanup
 * enable_instance / disable_instance
 * announcement - advertise data to rest of Cloud Foundry services - eg, capacity remaining, memory etc
 
-### Testing
+??
+* backup for backup manager
+
+# Testing
 
 * Unit (eg, rspec / minitest - logic valid, mocked out nodes)
 * Integration (run against deployed nodes; DBs actually get created etc)
 * Yeti - End to end testing - deploy application, ensure application runs as expected
 * Stac2 - Load testing
 
+# Deploying services
+
+* BOSH
+* Chef
