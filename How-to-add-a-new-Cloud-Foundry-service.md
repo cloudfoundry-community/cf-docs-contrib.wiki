@@ -1,8 +1,8 @@
 # Integrating an existing service
-If you have an existing service you can run it alongside your Cloud Foundry installation, and have your Cloud Foundry
+If you have an existing service you can run it alongside your Cloud Foundry installation, and have your Cloud Foundry apps access it
 
 Pros:
-* 
+* Nothing new to do!
 
 Cons:
 *  Manual provision
