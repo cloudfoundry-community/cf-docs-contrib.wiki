@@ -1,0 +1,50 @@
+# Integrating an existing service
+If you have an existing service you can run it alongside your Cloud Foundry installation, and have your Cloud Foundry
+
+Pros:
+* 
+
+Cons:
+*  Manual provision
+*  Credential management
+
+# Integrating via a service broker
+
+* Cloud Foundry facade over an existing external service
+
+Pros:
+* Use existing service
+* Credential management
+
+# Integrated service
+
+Pros:
+ * First class service support
+
+Cons:
+* Development overhead writing tight integrations
+
+Implemented in Ruby
+
+See architecture diagram from slides: 
+
+Gateway - records which node a service is running on
+
+* Extend existing CF class (eg, CassandraGateway)
+* Configure cloud controller to know about new gateway
+* Advertised by vmc
+
+Node - adapter between Cloud Foundry and service being running
+Implement Service Node API
+* provision / unprovision
+* bind / unbind - create credentials, create DBs, cleanup
+* enable_instance / disable_instance
+* announcement - advertise data to rest of Cloud Foundry services - eg, capacity remaining, memory etc
+
+### Testing
+
+* Unit (eg, rspec / minitest - logic valid, mocked out nodes)
+* Integration (run against deployed nodes; DBs actually get created etc)
+* Yeti - End to end testing - deploy application, ensure application runs as expected
+* Stac2 - Load testing
+
