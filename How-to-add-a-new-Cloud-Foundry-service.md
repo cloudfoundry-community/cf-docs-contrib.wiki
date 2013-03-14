@@ -1,5 +1,7 @@
 These notes were taken from the [CloudCredo QCon London presentation](http://qconlondon.com/dl/qcon-london-2013/slides/AndrewCrump_and_ChrisHedley_ExtendingCloudFoundryWithNewServices.pdf) given by [Andrew Crump and Chris Hedley](http://qconlondon.com/london-2013/presentation/Extending%20CloudFoundry%20with%20new%20Services)
 
+The are specifically with reference to CF v1 (although not a lot will change with CF v2)
+
 # Integrating an existing service
 If you have an existing service you can run it alongside your Cloud Foundry installation, and have your Cloud Foundry apps access it
 
