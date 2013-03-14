@@ -1,4 +1,4 @@
-TODO:  Add link to CloudCredo QCon London presentation that this info taken from
+These notes were taken from the [CloudCredo QCon London presentation](http://qconlondon.com/dl/qcon-london-2013/slides/AndrewCrump_and_ChrisHedley_ExtendingCloudFoundryWithNewServices.pdf) given by [Andrew Crump and Chris Hedley](http://qconlondon.com/london-2013/presentation/Extending%20CloudFoundry%20with%20new%20Services)
 
 # Integrating an existing service
 If you have an existing service you can run it alongside your Cloud Foundry installation, and have your Cloud Foundry apps access it
