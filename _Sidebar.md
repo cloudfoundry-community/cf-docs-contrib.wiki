@@ -24,6 +24,7 @@
 
 ### Tools
 
+* [[Windows Installer for VMC]]
 * [[Thor]]
 * [[Helper Libraries]]
 * [[Scripts]]
