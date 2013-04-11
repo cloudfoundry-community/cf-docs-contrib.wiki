@@ -22,6 +22,7 @@
 
 * [[Client Libraries]]
 * [[Pull Request Requirements]]
+* [[How-to-add-a-new-Cloud-Foundry-service]]
 
 ### Tools
 
