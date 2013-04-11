@@ -15,6 +15,7 @@
 
 ### Running CF
 
+* [[Deploying CF]]
 * [[Cassandra]]
 
 ### Developing CF
