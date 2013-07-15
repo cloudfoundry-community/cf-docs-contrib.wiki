@@ -15,7 +15,7 @@
 * https://github.com/BrianMMcClain/heroku-buildpack-haskell
 * https://github.com/michaljemala/cloudfoundry-buildpack-go
 * https://github.com/hmalphettes/heroku-buildpack-go
-
+* https://github.com/Orange-OpenSource/java-buildpack/blob/jonas/docs/container-jonas.md
 * https://github.com/dmikusa-pivotal/cf-test-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
