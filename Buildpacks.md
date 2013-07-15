@@ -1,0 +1,25 @@
+## List of available buildpacks
+
+### Built-in:
+
+* https://github.com/cloudfoundry/cloudfoundry-buildpack-java
+* https://github.com/heroku/heroku-buildpack-ruby
+* https://github.com/heroku/heroku-buildpack-nodejs
+
+### Community created:
+
+* https://github.com/glyn/virgo-buildpack
+* https://github.com/jmcc0nn3ll/jetty-buildpack
+* https://github.com/dmikusa-pivotal/cf-php-apache-buildpack
+* https://github.com/mstine/heroku-buildpack-clojure
+* https://github.com/BrianMMcClain/heroku-buildpack-haskell
+* https://github.com/michaljemala/cloudfoundry-buildpack-go
+* https://github.com/hmalphettes/heroku-buildpack-go
+
+* https://github.com/dmikusa-pivotal/cf-test-buildpack
+
+### Known-to-work unmodified Heroku buildpacks:
+
+* https://github.com/heroku/heroku-buildpack-php
+* https://github.com/iphoting/heroku-buildpack-php-tyler
+* https://github.com/heroku/heroku-buildpack-python
