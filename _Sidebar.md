@@ -8,7 +8,7 @@
 ### Using CF
 
 * [[Deploying from Travis CI|deploying-from-travis-ci]]
-* [[Build Packs]]
+* [[Buildpacks]]
 * [[Play]]
 * [[Downloading apps]]
 * [[Deploying with BOSH]]
