@@ -3,8 +3,8 @@
 ### Built-in:
 
 * https://github.com/cloudfoundry/cloudfoundry-buildpack-java
-* https://github.com/heroku/heroku-buildpack-ruby
-* https://github.com/heroku/heroku-buildpack-nodejs
+* https://github.com/cloudfoundry/heroku-buildpack-ruby
+* https://github.com/cloudfoundry/heroku-buildpack-nodejs
 
 ### Community created:
 
