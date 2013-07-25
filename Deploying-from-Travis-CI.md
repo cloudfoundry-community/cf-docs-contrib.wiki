@@ -8,7 +8,7 @@ described below](https://travis-ci.org/mrdavidlaing/cf-docs-contrib).
 
 Create a bash script that automates your Cloud Foundry deployment, assuming:
 
-1. Running on a fresh/clean Ubuntu machine (ie., you must `gem install vmc`)
+1. Running on a fresh/clean Ubuntu machine (ie., you must `gem install cf`)
 1. Your Cloud Foundry password will be available in an environment variable 
 
 Consider the following [`deploy_to_cloudfoundry.sh`](https://github.com/mrdavidlaing/cf-docs-contrib/blob/master/deploy_to_cloudfoundry.sh) script:
@@ -22,10 +22,10 @@ if [ -z "$CLOUDFOUNDRY_PASSWORD" ]; then
     env
     exit 1
 fi
-gem install vmc
-vmc target https://api.cloudfoundry.com
-vmc login $CLOUDFOUNDRY_USERNAME --password $CLOUDFOUNDRY_PASSWORD
-vmc push cf-docs-contrib
+gem install cf
+cf target https://api.run.pivotal.io
+cf login $CLOUDFOUNDRY_USERNAME --password $CLOUDFOUNDRY_PASSWORD
+cf push cf-docs-contrib
 ```
 
 You might also want to have a `manifest.yml` containing the rest of your CF deployment options.
