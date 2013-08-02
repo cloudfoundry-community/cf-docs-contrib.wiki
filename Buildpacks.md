@@ -17,6 +17,7 @@
 * https://github.com/hmalphettes/heroku-buildpack-go
 * https://github.com/Orange-OpenSource/java-buildpack/blob/jonas/docs/container-jonas.md
 * https://github.com/dmikusa-pivotal/cf-test-buildpack
+* https://github.com/cloudfoundry-community/nginx-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
