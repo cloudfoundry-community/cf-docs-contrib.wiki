@@ -11,6 +11,7 @@
 * [[Buildpacks]]
 * [[Play]]
 * [[Downloading apps]]
+* [[Joomla CMS on Cloud Foundry v2]]
 * [[Deploying with BOSH]]
 
 ### Running CF
@@ -22,7 +23,7 @@
 
 * [[Client Libraries]]
 * [[Pull Request Requirements]]
-* [[How-to-add-a-new-Cloud-Foundry-service]]
+* [[Adding new services|How-to-add-a-new-Cloud-Foundry-service]]
 
 ### Tools
 
@@ -31,4 +32,3 @@
 * [[Helper Libraries]]
 * [[Scripts]]
 * [[Pre-release-gems]]
-* [[Joomla CMS on Cloud Foundry v2]]
