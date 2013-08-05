@@ -1,3 +1,7 @@
+## Buildpack information
+
+[Custom buildpacks](http://docs.cloudfoundry.com/docs/using/deploying-apps/buildpacks.html)
+
 ## List of available buildpacks
 
 ### Built-in:
