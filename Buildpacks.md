@@ -28,3 +28,7 @@
 * https://github.com/heroku/heroku-buildpack-php
 * https://github.com/iphoting/heroku-buildpack-php-tyler
 * https://github.com/heroku/heroku-buildpack-python
+
+### Will not work:
+
+* https://github.com/ryandotsmith/null-buildpack - this uses a Procfile run type of 'program' which CF does not support, and also CF will detect the app as "flapping" as it is not long-running
