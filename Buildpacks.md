@@ -6,7 +6,7 @@
 
 ### Built-in:
 
-* https://github.com/cloudfoundry/cloudfoundry-buildpack-java
+* https://github.com/cloudfoundry/java-buildpack
 * https://github.com/cloudfoundry/heroku-buildpack-ruby
 * https://github.com/cloudfoundry/heroku-buildpack-nodejs
 
