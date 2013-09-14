@@ -29,6 +29,7 @@
 * https://github.com/heroku/heroku-buildpack-php
 * https://github.com/iphoting/heroku-buildpack-php-tyler
 * https://github.com/heroku/heroku-buildpack-python
+* https://github.com/heroku/heroku-buildpack-scala
 
 ### Will not work:
 
