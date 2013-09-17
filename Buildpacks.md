@@ -23,6 +23,7 @@
 * https://github.com/dmikusa-pivotal/cf-test-buildpack
 * https://github.com/cloudfoundry-community/nginx-buildpack
 * https://github.com/cloudfoundry-community/.net-buildpack
+* https://github.com/ephoning/heroku-buildpack-python
 
 ### Known-to-work unmodified Heroku buildpacks:
 
