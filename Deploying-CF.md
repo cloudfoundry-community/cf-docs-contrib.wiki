@@ -16,3 +16,4 @@ Single machine CF "Dev boxes":
 
 Full environments:
 * [BOSH Cloudfoundry](https://github.com/cloudfoundry-community/bosh-cloudfoundry)
+* [Official guide](http://docs.cloudfoundry.com/docs/running/deploying-cf/ec2/index.html)
