@@ -16,5 +16,5 @@ Single machine CF "Dev boxes":
    * [How to Deploy Cloud Foundry v2 to AWS via Vagrant	](http://www.activestate.com/blog/2013/07/how-deploy-cloud-foundry-v2-aws-vagrant)
 
 Full environments:
-* [BOSH Cloudfoundry](https://github.com/cloudfoundry-community/bosh-cloudfoundry)
-* [Official guide](http://docs.cloudfoundry.com/docs/running/deploying-cf/ec2/index.html)
+* [bosh-cloudfoundry -> scripted installs to AWS and Openstack ](https://github.com/cloudfoundry-community/bosh-cloudfoundry)
+* [Official (manual) guide for deploying on AWS using bosh](http://docs.cloudfoundry.com/docs/running/deploying-cf/ec2/index.html)
