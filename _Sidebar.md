@@ -3,7 +3,6 @@
 ## Contents
 
 * [[Home]]
-* [[Design Documents]]
 * [[Editing HOWTO]]
 
 ### Using CF
@@ -22,6 +21,7 @@
 
 ### Developing CF
 
+* [[Design Documents]]
 * [[Client Libraries]]
 * [[Pull Request Requirements]]
 * [[Adding new services|How-to-add-a-new-Cloud-Foundry-service]]
