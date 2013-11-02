@@ -3,6 +3,7 @@
 ## Contents
 
 * [[Home]]
+* [[Design Documents]]
 * [[Editing HOWTO]]
 
 ### Using CF
