@@ -17,6 +17,7 @@
 ### Running CF
 
 * [[Deploying CF]]
+* [[Backup and disaster recovery]]
 * [[Cassandra]]
 
 ### Developing CF
