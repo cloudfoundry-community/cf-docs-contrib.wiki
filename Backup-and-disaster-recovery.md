@@ -23,6 +23,14 @@ Assumptions:
 #### MicroBOSH
 
 ##### Backup procedure
+* `bosh backup` makes a `.tgz` of MicroBOSH director to the persistent disk of the MicroBOSH
+```
+vcap@<your-microBOSH>:~$ tar -tvzf /var/vcap/store/director/backup.tgz
+-rw-r--r-- vcap/vcap    551680 2013-11-03 17:06 logs.tgz
+-rw-r--r-- vcap/vcap    622600 2013-11-03 17:06 task_logs.tgz
+-rw-r--r-- vcap/vcap     97086 2013-11-03 17:06 director_db.sql
+-rw-r--r-- vcap/vcap 2541332276 2013-11-03 17:11 blobs.tgz
+```
 
 ##### Recovery procedure
 
