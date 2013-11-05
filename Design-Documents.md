@@ -4,5 +4,6 @@
 
 ### [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6)
 
-### [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/a/gopivotal.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit)
-
+### High Availability and Placement
+- [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/a/gopivotal.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit)
+- [James Bayer Proposal for Placement and High Availability](https://docs.google.com/a/gopivotal.com/document/d/1S1J9zsGr-01MxGM01iRg2FphRFYaYZpAM30VObmh2Us/edit#)
