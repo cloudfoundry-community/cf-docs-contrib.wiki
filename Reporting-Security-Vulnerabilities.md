@@ -1,0 +1,3 @@
+We strongly encourage reports of any security vulnerabilities or denial of service attacks to the private Cloud Foundry security mailing list at [security@cloudfoundry.org](mailto:security@cloudfoundry.org) before disclosing them in a public forum.
+
+The Security Team will not accept regular bug reports or other queries, we ask that you use the issues page for each repository or the regular mailing list for non-security related issues.
