@@ -13,6 +13,7 @@
 * [[Downloading apps]]
 * [[Joomla CMS on Cloud Foundry v2]]
 * [[Deploying with BOSH]]
+* [[Reporting Security Vulnerabilities]]
 
 ### Running CF
 
