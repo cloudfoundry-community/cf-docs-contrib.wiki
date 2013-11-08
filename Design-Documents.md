@@ -3,6 +3,7 @@
 ### [Application Logging with Loggregator](https://docs.google.com/a/gopivotal.com/document/d/1zTbS9f6s1Y8WYMhJv5lu6G1bf1ktXA-y-itc3ZOhVAA/edit#heading=h.6ffx9r6w0iyr)
 
 ### [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6)
+### [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit)
 
 ### High Availability and Placement
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/a/gopivotal.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit)
