@@ -25,7 +25,7 @@
 * https://github.com/cloudfoundry-community/.net-buildpack
 * https://github.com/ephoning/heroku-buildpack-python
 * https://github.com/joshuamckenty/heroku-buildpack-python
-* https://github.com/cloudfoundry-community/strongloop-suite-buildpack
+* https://github.com/strongloop/dist-paas-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
