@@ -23,15 +23,9 @@ Assumptions:
 #### MicroBOSH
 
 ##### Backup procedure
-* `bosh backup` makes a `.tgz` of MicroBOSH director to the persistent disk of the MicroBOSH
-```
-vcap@<your-microBOSH>:~$ tar -tvzf /var/vcap/store/director/backup.tgz
--rw-r--r-- vcap/vcap    551680 2013-11-03 17:06 logs.tgz
--rw-r--r-- vcap/vcap    622600 2013-11-03 17:06 task_logs.tgz
--rw-r--r-- vcap/vcap     97086 2013-11-03 17:06 director_db.sql
--rw-r--r-- vcap/vcap 2541332276 2013-11-03 17:11 blobs.tgz
-```
-
+* Make sure you are taking regular snapshots of the persistent EBS volume attached to your MicroBOSH
+   * You can find the vol id using `inception_server$ grep disk_cid ~/.microbosh/deployments/bosh-deployments.yml`
+* `bosh backup` makes a `.tgz` of MicroBOSH director to the persistent disk of the MicroBOSH.  That said, there is no documented way to restore this.
 
 ##### Recovery procedure
 
