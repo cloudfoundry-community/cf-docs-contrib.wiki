@@ -1,6 +1,5 @@
 ### Service Discovery
-* how we are defining service discovery
-* some thoughts from [Chris Brown](https://twitter.com/xoebus) and [Matthew Kocher](https://twitter.com/mkocher) on Service Discovery and BOSH releases[]()
+* some [service discovery thoughts](Service Discovery in BOSH Background) from [Chris Brown](https://twitter.com/xoebus) and [Matthew Kocher](https://twitter.com/mkocher) as it relates to BOSH releases
 
 ### Use Cases
 * Let's put some Service Discovery use cases here
