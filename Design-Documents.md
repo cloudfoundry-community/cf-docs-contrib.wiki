@@ -8,3 +8,5 @@
 ### High Availability and Placement
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/a/gopivotal.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit)
 - [James Bayer Proposal for Placement and High Availability](https://docs.google.com/a/gopivotal.com/document/d/1S1J9zsGr-01MxGM01iRg2FphRFYaYZpAM30VObmh2Us/edit#)
+
+### [[Service Discovery in BOSH releases]]
