@@ -1,4 +1,3 @@
-
 ```
 Chat transcript from room: cf-cab-openforum
 2013-10-30 GMT-08:00
