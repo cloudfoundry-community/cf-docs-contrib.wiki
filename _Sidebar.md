@@ -4,6 +4,7 @@
 
 * [[Home]]
 * [[Editing HOWTO]]
+* [[CAB meeting minutes]]
 
 ### Using CF
 
