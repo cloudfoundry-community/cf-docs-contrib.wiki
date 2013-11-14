@@ -26,6 +26,7 @@
 * https://github.com/ephoning/heroku-buildpack-python
 * https://github.com/joshuamckenty/heroku-buildpack-python
 * https://github.com/strongloop/dist-paas-buildpack
+* https://github.com/friism/heroku-buildpack-mono with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
 
 ### Known-to-work unmodified Heroku buildpacks:
 
