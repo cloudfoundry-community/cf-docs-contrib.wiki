@@ -10,3 +10,5 @@
 - [James Bayer Proposal for Placement and High Availability](https://docs.google.com/a/gopivotal.com/document/d/1S1J9zsGr-01MxGM01iRg2FphRFYaYZpAM30VObmh2Us/edit#)
 
 ### [[Service Discovery in BOSH releases]]
+
+### [ALM and CI Integration](https://docs.google.com/a/gopivotal.com/document/d/1pOTLLm2oAm1L2WG5W220kYXJYHcU2RM-8kvvOyY1kcQ/edit#heading=h.ngubbq50ycrf)
