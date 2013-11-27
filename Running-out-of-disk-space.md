@@ -1,6 +1,6 @@
 What happens when your app exceeds its disk space quota, but continues to write logs?
 
-As an experiment I started an app whose start script (`start-app.sh` below) downloaded some large file, and then launched a process that logged lots of data to stdout.
+As an experiment I started an app whose start script (`start-app.sh` below) downloaded some large files, and then launched a process that logged lots of data to stdout.
 
 ```
 #!/bin/bash
