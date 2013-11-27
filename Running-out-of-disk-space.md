@@ -66,6 +66,10 @@ stderr.log                                  0B
 stdout.log                                8.2M
 ```
 
-All this time `$ gcf logs exceed-logs-app` continues to stream new logs happily.
+All this time `$ gcf logs exceed-logs-app` continues to stream new logs happily, although I did find this error message: `... [App/0]   ERR tee: /home/vcap/logs/stdout.log: Disk quota exceeded`
 
 So, it appears the answer to "what happens when my app fills its disk with logs" is, "logs/stdout.log stops growing"
+
+If your app tries to write to the filesystem, it will get errors similar to `Cannot write to `512MB.zip.2' (Disk quota exceeded).`
+
+Also long as your app handles this kind of error gracefully, CF will continue to let it run.
