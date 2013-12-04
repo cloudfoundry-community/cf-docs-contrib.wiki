@@ -1,8 +1,8 @@
-## Buildpack information
+### Buildpack information for Cloud Foundry v2
 
 [Custom buildpacks](http://docs.cloudfoundry.com/docs/using/deploying-apps/buildpacks.html)
 
-## List of available buildpacks
+### List of available buildpacks
 
 ### Built-in:
 
@@ -46,3 +46,4 @@
 ### Old posts prior to buildpack support
 
 * [Play! support](https://github.com/cloudfoundry-community/cf-docs-contrib/wiki/Play)
+* [[Downloading apps]]
