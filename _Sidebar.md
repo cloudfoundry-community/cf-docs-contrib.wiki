@@ -10,9 +10,7 @@
 
 * [[Deploying from Travis CI|deploying-from-travis-ci]]
 * [[Buildpacks]]
-* [[Play]]
 * [[Downloading apps]]
-* [[Joomla CMS on Cloud Foundry v2]]
 * [[Deploying with BOSH]]
 * [[Reporting Security Vulnerabilities]]
 
