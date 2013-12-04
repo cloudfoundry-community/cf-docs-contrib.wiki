@@ -38,3 +38,7 @@
 ### Will not work:
 
 * https://github.com/ryandotsmith/null-buildpack - this uses a Procfile run type of 'program' which CF does not support, and also CF will detect the app as "flapping" as it is not long-running
+
+### Old posts prior to buildpack support
+
+* [Play! support](https://github.com/cloudfoundry-community/cf-docs-contrib/wiki/Play)
