@@ -23,9 +23,13 @@
 * [[Cassandra]]
 
 ### Developing CF
+Pivotal Trackers
+* [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
+* [CF Services](https://www.pivotaltracker.com/s/projects/969486)
+* [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
+* [BOSH](https://www.pivotaltracker.com/s/projects/956238)
+* [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
 
-* [Project Tracking](http://cftracker.cfapps.io/)
-* [BOSH Tracker](http://bit.ly/boshtracker)
 * [CI and the Commit Pipeline](http://git_pipeline.cfapps.io/)
 * [[Design Documents]]
 * [[Client Libraries]]
