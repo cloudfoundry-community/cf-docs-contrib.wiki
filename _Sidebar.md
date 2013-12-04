@@ -7,9 +7,8 @@
 * [[CAB meeting minutes]]
 
 ### Using CF
-
-* [[Deploying from Travis CI|deploying-from-travis-ci]]
 * [[Buildpacks]]
+* [[Deploying from Travis CI|deploying-from-travis-ci]]
 * [[Reporting Security Vulnerabilities]]
 
 ### Running CF
