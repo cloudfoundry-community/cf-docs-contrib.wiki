@@ -10,7 +10,6 @@
 
 * [[Deploying from Travis CI|deploying-from-travis-ci]]
 * [[Buildpacks]]
-* [[Downloading apps]]
 * [[Deploying with BOSH]]
 * [[Reporting Security Vulnerabilities]]
 
