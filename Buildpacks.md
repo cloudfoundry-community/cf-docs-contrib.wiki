@@ -39,6 +39,10 @@
 
 * https://github.com/ryandotsmith/null-buildpack - this uses a Procfile run type of 'program' which CF does not support, and also CF will detect the app as "flapping" as it is not long-running
 
+### Buildpacks plus manual steps
+
+* [[Joomla CMS on Cloud Foundry v2]]
+
 ### Old posts prior to buildpack support
 
 * [Play! support](https://github.com/cloudfoundry-community/cf-docs-contrib/wiki/Play)
