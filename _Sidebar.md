@@ -28,6 +28,7 @@
 ### Developing CF
 * [CI and the Commit Pipeline](http://git_pipeline.cfapps.io/)
 * [[Design Documents]]
+* [[Enhancement Requests]]
 * [[Client Libraries]]
 * [[Pull Request Requirements]]
 * [[Adding new services|How-to-add-a-new-Cloud-Foundry-service]]
