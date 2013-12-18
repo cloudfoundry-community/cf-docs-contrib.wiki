@@ -6,7 +6,7 @@ Some notable elements to this process are described below.
 ### Who
 * for each sub-team, one-backlog of work (see the [Cloud Foundry Pivotal Tracker projects](https://github.com/cloudfoundry-community/cf-docs-contrib/wiki#pivotal-trackers))
 * one product manager embedded and immediately accessible to the team to define and answer questions about 'the what'
-* one team anchor to facilitate team logistics and decisions
+* one team anchor to facilitate team logistics and engineering process
 * one team of developers that decide 'the how'
 
 ### How
@@ -17,6 +17,7 @@ Some notable elements to this process are described below.
 
 ### When
 * depends on where the team is located, most of them are in San Francisco today and work 9am-6pm PST
+* also teams in Boulder, Colorado, NY City, New York, and London, England and China that work on local time zones
 
 ### Dojo
 Several community members have experienced [the Pivotal way] by embedding with the Cloud Foundry team at the Pivotal offices in downtown San Francisco with the [Cloud Foundry Dojo program](http://www.cloudfoundry.com/dojo). The program ideally requires a six week commitment to join one of the Cloud Foundry teams in-person and work on the OSS project the way the Cloud Foundry team works. Organizations such as Cloud Credo, IBM, and Altoros have sent participants to embed in the Dojo program. We have also had other organizations work out of the SF office with us from Accenture, SwissCom and Stark and Wayne to collaborate on Cloud Foundry related activities.
