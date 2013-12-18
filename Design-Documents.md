@@ -1,5 +1,5 @@
 ### Runtime
-- [Cloud Controller API Semantic Versioning](https://github.com/cloudfoundry-community/cf-docs-contrib/wiki/Development-Process)
+- [Cloud Controller API Semantic Versioning](https://docs.google.com/a/gopivotal.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit)
 - [Cloud Foundry Buildpacks](https://docs.google.com/document/d/1WeuppEBNM-g7E4CA4Myo1TZ__9LhkbhI5DyB9UMHZvY/edit?usp=sharing)
 - [Application Logging with Loggregator](https://docs.google.com/a/gopivotal.com/document/d/1zTbS9f6s1Y8WYMhJv5lu6G1bf1ktXA-y-itc3ZOhVAA/edit#heading=h.6ffx9r6w0iyr)
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/a/gopivotal.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit)
