@@ -4,26 +4,6 @@
 
 * [[Home]]
 * [[Editing HOWTO]]
-* [[CAB meeting minutes]]
-
-### Using CF
-* [[Buildpacks]]
-* [[Deploying from Travis CI|deploying-from-travis-ci]]
-* [[Reporting Security Vulnerabilities]]
-
-### Running CF
-
-* [[Deploying CF]]
-* [[Backup and disaster recovery]]
-* [[Cassandra]]
-
-### Pivotal Trackers
-* [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
-* [CF Services](https://www.pivotaltracker.com/s/projects/969486)
-* [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
-* [BOSH](https://www.pivotaltracker.com/s/projects/956238)
-* [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
-* [[Pivotal Tracker Instructions]]
 
 ### Developing CF
 * [[Development Process]]
@@ -34,6 +14,25 @@
 * [[Pull Request Requirements]]
 * [[Adding new services|How-to-add-a-new-Cloud-Foundry-service]]
 * [Project Incubator](https://docs.google.com/a/gopivotal.com/document/d/1dBVHfXZjdZqVLeTOrrXiUqH2h6EWOjstCk3a1SE5TZc/edit)
+* [[Reporting Security Vulnerabilities]]
+* [[CAB meeting minutes]]
+
+### Pivotal Trackers
+* [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
+* [CF Services](https://www.pivotaltracker.com/s/projects/969486)
+* [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
+* [BOSH](https://www.pivotaltracker.com/s/projects/956238)
+* [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
+* [[Pivotal Tracker Instructions]]
+
+### Using CF
+* [[Buildpacks]]
+* [[Deploying from Travis CI|deploying-from-travis-ci]]
+
+### Running CF
+* [[Deploying CF]]
+* [[Backup and disaster recovery]]
+* [[Cassandra]]
 
 ### Tools
 
