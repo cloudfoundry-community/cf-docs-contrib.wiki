@@ -10,10 +10,10 @@ Some notable elements to this process are described below.
 * one team of developers that decide 'the how'
 
 ### How
-* daily team standup
-* weekly Iteration Planning Workshop (typically done at the beginning of the week)
-* weekly team retrospective
-* once every several months a project 'inception' to build out high level workstreams for the next few months
+* brief daily team standup
+* weekly [Iteration Planning Workshop (aka an IPM)](http://pivotallabs.com/running-an-ipm/) - typically done at the beginning of the week
+* weekly team [retrospective](http://pivotallabs.com/retro-best-practices/)
+* once every several months a [project inception](http://pivotallabs.com/agile-inception_knowing-what-to-build-and-where-to-start/) to build out high level workstreams for the next few months
 
 ### When
 * depends on where the team is located, most of them are in San Francisco today and work 9am-6pm PST
