@@ -26,6 +26,7 @@
 * [[Pivotal Tracker Instructions]]
 
 ### Developing CF
+* [[Development Process]]
 * [CI and the Commit Pipeline](http://git_pipeline.cfapps.io/)
 * [[Design Documents]]
 * [[Enhancement Requests]]
