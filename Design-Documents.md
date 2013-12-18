@@ -11,3 +11,6 @@
 - [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit)
 
 ### [[Service Discovery in BOSH releases]]
+
+### Command Line Interface
+- [CLI v6 Beta compared to CLI v5] (https://docs.google.com/a/gopivotal.com/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
