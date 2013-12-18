@@ -13,4 +13,5 @@
 ### [[Service Discovery in BOSH releases]]
 
 ### Command Line Interface
+- [Getting Started with CLI v6 Beta](https://docs.google.com/a/gopivotal.com/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
 - [CLI v6 Beta compared to CLI v5] (https://docs.google.com/a/gopivotal.com/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
