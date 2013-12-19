@@ -1,6 +1,6 @@
 Minutes of CAB meetings
 
-1.  CAB1 - Wednesday at 11 am ET/8 am PT/4 pm BST for 90 minutes - [[CAB1:-Chat-transcript-from-room:-cf-cab-openforum]] | [[CAB1:-Audio-transcript]] | [MP3](https://dl.dropboxusercontent.com/u/1169118/cf_community_advise_board_call_1.mp3)
+1.  CAB1 - Wednesday Oct 30, 2013 at 11 am ET/8 am PT/4 pm BST for 90 minutes - [[CAB1:-Chat-transcript-from-room:-cf-cab-openforum]] | [[CAB1:-Audio-transcript]] | [MP3](https://dl.dropboxusercontent.com/u/1169118/cf_community_advise_board_call_1.mp3)
 
 > The agenda for the call will be as follows:
 ```
@@ -11,3 +11,13 @@ Minutes of CAB meetings
 5. Changes that would make it easier to engage/contribute
 6. Ways in which one might contribute besides PRs, etc
 ```
+
+2.  CAB2 - Wednesday Dec 18 2013 at 11 am ET 90 minutes [[CAB2-chat-transcript]]
+
+> The agenda for the call:
+...
+1. Contribution Guidelines and Coding Standards review http://goo.gl/zbn7DN
+2. cloudfoundry.org site update
+3. Update from Pivotal on process improvements aimed at growing the CF community
+4. AOB
+...
