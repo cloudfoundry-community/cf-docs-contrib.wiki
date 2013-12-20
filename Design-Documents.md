@@ -15,3 +15,6 @@
 ### Command Line Interface
 - [Getting Started with CLI v6 Beta](https://docs.google.com/a/gopivotal.com/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
 - [CLI v6 Beta compared to CLI v5] (https://docs.google.com/a/gopivotal.com/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
+
+### Identity
+- [Simplifying Cloud Foundry Login Server](https://docs.google.com/a/gopivotal.com/document/d/1lh31_p9iLYzlymig9zkcL125LvQNjs999VynpTJ9wPQ/edit#)
