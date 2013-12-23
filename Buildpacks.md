@@ -27,6 +27,8 @@
 * https://github.com/joshuamckenty/heroku-buildpack-python
 * https://github.com/strongloop/dist-paas-buildpack
 * https://github.com/friism/heroku-buildpack-mono with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
+* https://github.com/davidl-zend/zend-server-mysql-buildpack-dev
+* https://github.com/ryandotsmith/null-buildpack - this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
 
 ### Known-to-work unmodified Heroku buildpacks:
 
@@ -35,9 +37,6 @@
 * https://github.com/heroku/heroku-buildpack-python
 * https://github.com/heroku/heroku-buildpack-scala with https://github.com/jbayer/hello-scala
 
-### Will not work:
-
-* https://github.com/ryandotsmith/null-buildpack - this uses a Procfile run type of 'program' which CF does not support, and also CF will detect the app as "flapping" as it is not long-running
 
 ### Buildpacks plus manual steps
 
