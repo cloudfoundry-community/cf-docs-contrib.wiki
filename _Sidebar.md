@@ -18,12 +18,14 @@
 * [[CAB meeting minutes]]
 
 ### Pivotal Trackers
+* [BOSH](https://www.pivotaltracker.com/s/projects/956238)
+* [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
+
 * [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
 * [CF Services](https://www.pivotaltracker.com/s/projects/969486)
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
-* [BOSH](https://www.pivotaltracker.com/s/projects/956238)
-* [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
-* [Java](https://www.pivotaltracker.com/projects/788065)
+
+* [Java Buildpack](https://www.pivotaltracker.com/projects/788065)
 
 * [[Pivotal Tracker Instructions]]
 
@@ -40,6 +42,4 @@
 
 * [[Windows Installer for VMC]]
 * [[Thor]]
-* [[Helper Libraries]]
-* [[Scripts]]
 * [[Pre-release-gems]]
