@@ -5,7 +5,7 @@ A bunch of community projects have sprung up around deploying CF v2:
 Single machine CF "Dev boxes":
 * [bosh-lite by the Cloud Foundry team](https://github.com/cloudfoundry/bosh-lite) 
 * [cf-nise-installer -> Nise BOSH with Vagrant](https://github.com/yudai/cf_nise_installer)
-* [cf-vagrant-installer -> Chef with vagrant](https://github.com/Altoros/cf-vagrant-
+* [cf-vagrant-installer -> Chef with vagrant](https://github.com/Altoros/cf-vagrant-installer)
 * [Installing Cloud Foundry on Vagrant](http://blog.cloudfoundry.com/2013/06/27/installing-cloud-foundry-on-vagrant/)
 * [How to Deploy Cloud Foundry v2 to AWS via Vagrant	](http://www.activestate.com/blog/2013/07/how-deploy-cloud-foundry-v2-aws-vagrant)
 
