@@ -1,6 +1,6 @@
 The team behind Iron Foundry have released 2 desktop apps for managing your Cloud Foundry apps: 
 
-1. Thor - for Mac OS X [code on GitHub](https://github.com/IronFoundry/Thor)
+1. Thor - for Mac OS X [code on GitHub](https://github.com/cloudfoundry-community/Thor)
 2. Thor.NET - for Windows [code on GitHub](https://github.com/IronFoundry/Thor.NET)
 
 ![Screenshot](http://www.ironfoundry.org/img/blog/2013-08-23-1_org_space_app_view-sml.png)
