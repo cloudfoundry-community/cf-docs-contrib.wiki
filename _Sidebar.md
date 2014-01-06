@@ -20,11 +20,9 @@
 ### Pivotal Trackers
 * [BOSH](https://www.pivotaltracker.com/s/projects/956238)
 * [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
-
 * [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
 * [CF Services](https://www.pivotaltracker.com/s/projects/969486)
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
-
 * [Java Buildpack](https://www.pivotaltracker.com/projects/788065)
 
 * [[Pivotal Tracker Instructions]]
