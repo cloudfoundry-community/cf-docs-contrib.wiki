@@ -25,7 +25,6 @@
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
 * [Java Buildpack](https://www.pivotaltracker.com/projects/788065)
 * [Loggregator](http://cftracker.cfapps.io/loggregator)
-
 * [[Pivotal Tracker Instructions]]
 
 ### Using CF
