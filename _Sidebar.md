@@ -18,6 +18,8 @@
 * [[CAB meeting minutes]]
 
 ### Pivotal Trackers
+[[Pivotal Tracker Instructions]]
+
 * [BOSH](https://www.pivotaltracker.com/s/projects/956238)
 * [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
 * [Community Pair Tracker](https://www.pivotaltracker.com/n/projects/998274)
@@ -26,8 +28,6 @@
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
 * [Java Buildpack](https://www.pivotaltracker.com/projects/788065)
 * [Loggregator](http://cftracker.cfapps.io/loggregator)
-
-* [[Pivotal Tracker Instructions]]
 
 ### Using CF
 * [[Buildpacks]]
