@@ -22,11 +22,11 @@
 
 * [BOSH](https://www.pivotaltracker.com/s/projects/956238)
 * [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
-* [Community Pair Tracker](https://www.pivotaltracker.com/n/projects/998274)
+* [Community Pair Tracker](https://www.pivotaltracker.com/s/projects/998274)
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
-* [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
+* [CF Identity](https://www.pivotaltracker.com/s/projects/997278)
 * [CF Java Buildpack](https://www.pivotaltracker.com/projects/788065)
-* [CF Loggregator](https://www.pivotaltracker.com/n/projects/993188)
+* [CF Loggregator](https://www.pivotaltracker.com/s/projects/993188)
 * [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
 * [CF Services](https://www.pivotaltracker.com/s/projects/969486)
 
