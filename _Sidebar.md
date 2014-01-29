@@ -28,6 +28,7 @@
 * [CF Identity](https://www.pivotaltracker.com/s/projects/997278)
 * [CF Java Buildpack](https://www.pivotaltracker.com/projects/788065)
 * [CF Loggregator](https://www.pivotaltracker.com/s/projects/993188)
+* [CF Pipeline](https://www.pivotaltracker.com/s/projects/973030)
 * [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
 * [CF Services](https://www.pivotaltracker.com/s/projects/969486)
 
