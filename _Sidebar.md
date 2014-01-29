@@ -24,6 +24,7 @@
 * [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
 * [Community Pair Tracker](https://www.pivotaltracker.com/s/projects/998274)
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
+* [CF Diego](https://www.pivotaltracker.com/s/projects/1003146)
 * [CF Identity](https://www.pivotaltracker.com/s/projects/997278)
 * [CF Java Buildpack](https://www.pivotaltracker.com/projects/788065)
 * [CF Loggregator](https://www.pivotaltracker.com/s/projects/993188)
