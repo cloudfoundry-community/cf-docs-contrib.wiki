@@ -8,9 +8,10 @@
 ### Developing CF
 * [[Development Process]]
 * [CI and the Commit Pipeline](http://git_pipeline.cfapps.io/)
+* [Contributing Code or Docs](https://github.com/cloudfoundry/cf-release/blob/master/CONTRIBUTING.md)
+* [Contribution Standards](https://docs.google.com/a/gopivotal.com/document/d/1SfXFRuxZ2sS16GrYXPEI8Gjd75nNj_Z9xXrTriQSUc0/edit)
 * [[Design Documents]]
 * [[Enhancement Requests]]
-* [Pull Request Requirements](https://docs.google.com/a/gopivotal.com/document/d/1SfXFRuxZ2sS16GrYXPEI8Gjd75nNj_Z9xXrTriQSUc0/edit)
 * [Adding new services](http://docs.cloudfoundry.com/docs/running/architecture/services/)
 * [Project Incubator](https://docs.google.com/a/gopivotal.com/document/d/1dBVHfXZjdZqVLeTOrrXiUqH2h6EWOjstCk3a1SE5TZc/edit)
 * [[Reporting Security Vulnerabilities]]
