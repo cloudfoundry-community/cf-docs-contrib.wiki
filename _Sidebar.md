@@ -10,7 +10,6 @@
 * [CI and the Commit Pipeline](http://git_pipeline.cfapps.io/)
 * [[Design Documents]]
 * [[Enhancement Requests]]
-* [[Client Libraries]]
 * [Pull Request Requirements](https://docs.google.com/a/gopivotal.com/document/d/1SfXFRuxZ2sS16GrYXPEI8Gjd75nNj_Z9xXrTriQSUc0/edit)
 * [Adding new services](http://docs.cloudfoundry.com/docs/running/architecture/services/)
 * [Project Incubator](https://docs.google.com/a/gopivotal.com/document/d/1dBVHfXZjdZqVLeTOrrXiUqH2h6EWOjstCk3a1SE5TZc/edit)
@@ -34,6 +33,7 @@
 
 ### Using CF
 * [[Buildpacks]]
+* [[Client Libraries]]
 * [[Deploying from Travis CI|deploying-from-travis-ci]]
 
 ### Running CF
