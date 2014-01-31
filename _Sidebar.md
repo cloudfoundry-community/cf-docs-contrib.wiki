@@ -23,6 +23,7 @@
 * [BOSH](https://www.pivotaltracker.com/s/projects/956238)
 * [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
 * [Community Pair Tracker](https://www.pivotaltracker.com/s/projects/998274)
+* [CF CC Spike](https://www.pivotaltracker.com/s/projects/998044)
 * [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
 * [CF Diego](https://www.pivotaltracker.com/s/projects/1003146)
 * [CF Identity](https://www.pivotaltracker.com/s/projects/997278)
