@@ -26,10 +26,13 @@
 * https://github.com/ephoning/heroku-buildpack-python
 * https://github.com/joshuamckenty/heroku-buildpack-python
 * https://github.com/strongloop/dist-paas-buildpack
-* https://github.com/friism/heroku-buildpack-mono with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
+* https://github.com/friism/heroku-buildpack-mono 
+    * with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
 * https://github.com/davidl-zend/zend-server-mysql-buildpack-dev
-* https://github.com/ryandotsmith/null-buildpack - this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
-* https://github.com/tsl0922/java-buildpack added maven build support for the original java-buildpack
+* https://github.com/ryandotsmith/null-buildpack
+    * this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
+* https://github.com/tsl0922/java-buildpack 
+    * adds maven build support for the original java-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
