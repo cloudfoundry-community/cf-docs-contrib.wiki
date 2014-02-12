@@ -1,6 +1,6 @@
 Get Joomla (3.1 worked for me), download and extracted it locally, and all of the rest of the commands provided below assume you are executing them from the extracted joomla directory.
 
-`cf push --buildpack https://github.com/iphoting/heroku-buildpack-php-tyler.git` from the extracted Joomla directory and follow the prompts, and keep the generated manifest.yml file. The chosen PHP buildpack has to have zlib activated. [Daniel Mikusa's buildpack](https://github.com/dmikusa-pivotal/cf-php-apache-buildpack) has worked for some users (requires adding one line, "extension=zlib.so" to php.ini to enable the zlib extension). Note that the Heroku PHP buildpack is missing something with Zlib that the iphoting php buildpack has.
+`cf push --buildpack https://github.com/iphoting/heroku-buildpack-php-tyler.git` from the extracted Joomla directory and follow the prompts, and keep the generated manifest.yml file. The chosen PHP buildpack has to have zlib activated. [Daniel Mikusa's buildpack](https://github.com/dmikusa-pivotal/cf-php-apache-buildpack) has worked for some users (requires adding one line, add "extension=zlib.so" to "php.ini" to enable the zlib extension). Note that the Heroku PHP buildpack is missing something with Zlib that the iphoting php buildpack has.
 
 If you are running on run.pivotal.io when asked to create a service, create a ClearDB MySQL service, otherwise get connection info for a MySQL DB that you will provide that is accessible from Cloud Foundry.
 
