@@ -1,4 +1,4 @@
-This page documents best practises for backup and disaster recovery of a production Cloud Foundry clusters.
+This page documents good practices for backup and disaster recovery of production Cloud Foundry clusters.
 
 ## AWS, bosh-bootstrap & bosh-cloudfoundry
 
