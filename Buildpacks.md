@@ -33,6 +33,7 @@
     * this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
 * https://github.com/tsl0922/java-buildpack 
     * adds maven build support for the original java-buildpack
+* not-yet-completed JBoss buildpack [https://github.com/hatofmonkeys/java-buildpack]
 
 ### Known-to-work unmodified Heroku buildpacks:
 
