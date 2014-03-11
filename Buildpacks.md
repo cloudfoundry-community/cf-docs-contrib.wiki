@@ -14,7 +14,7 @@
 
 * https://github.com/glyn/virgo-buildpack
 * https://github.com/jmcc0nn3ll/jetty-buildpack
-* https://github.com/dmikusa-pivotal/cf-php-apache-buildpack
+* https://github.com/dmikusa-pivotal/cf-php-build-pack
 * https://github.com/mstine/heroku-buildpack-clojure
 * https://github.com/BrianMMcClain/heroku-buildpack-haskell
 * https://github.com/michaljemala/cloudfoundry-buildpack-go
