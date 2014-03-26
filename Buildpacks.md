@@ -39,7 +39,6 @@
 
 * https://github.com/heroku/heroku-buildpack-php
 * https://github.com/iphoting/heroku-buildpack-php-tyler
-* https://github.com/heroku/heroku-buildpack-python
 * https://github.com/heroku/heroku-buildpack-scala with https://github.com/jbayer/hello-scala
 
 
@@ -51,3 +50,6 @@
 
 * [Play! support](https://github.com/cloudfoundry-community/cf-docs-contrib/wiki/Play)
 * [[Downloading apps]]
+
+### Known non-working Heroku buildpacks:
+* https://github.com/heroku/heroku-buildpack-python
