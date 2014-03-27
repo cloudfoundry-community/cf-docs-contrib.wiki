@@ -6,13 +6,15 @@
 - [James Bayer Proposal for Placement and High Availability](https://docs.google.com/a/gopivotal.com/document/d/1S1J9zsGr-01MxGM01iRg2FphRFYaYZpAM30VObmh2Us/edit#)
 - [ALM and CI Integration](https://docs.google.com/a/gopivotal.com/document/d/1pOTLLm2oAm1L2WG5W220kYXJYHcU2RM-8kvvOyY1kcQ/edit#heading=h.ngubbq50ycrf)
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/gopivotal.com/document/d/1DDBJlLJ7rrsM1J54MBldgQhrJdPS_xpc9zPdtuqHCTI/edit#heading=h.ua3g628t91zg)
+- [Performance Acceptance Testing Suite](https://docs.google.com/a/gopivotal.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Implementation complete ([Documentation](http://docs.cloudfoundry.com/docs/running/architecture/services/writing-service.html))
 - [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Implementation currently in progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/986932))
 - [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Design under review; soliciting feedback
 
-### [[Service Discovery in BOSH releases]]
+### BOSH
+- [[Service Discovery in BOSH releases]]
 
 ### Command Line Interface
 - [Getting Started with CLI v6 Beta](https://docs.google.com/a/gopivotal.com/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
