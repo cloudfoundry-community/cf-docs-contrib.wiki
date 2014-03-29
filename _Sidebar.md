@@ -17,6 +17,9 @@
 * [[Reporting Security Vulnerabilities]]
 * [[CAB meeting minutes]]
 
+### CF Releases
+[[Latest]]
+
 ### Roadmap and Trackers
 [[Tracker Instructions]]
 
