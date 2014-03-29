@@ -18,8 +18,8 @@
 * [[CAB meeting minutes]]
 
 ### CF Releases
-[[Latest]]
-[[v164]]
+* [[Latest]]
+* [[v164]]
 
 ### Roadmap and Trackers
 [[Tracker Instructions]]
