@@ -7,6 +7,7 @@
 - [ALM and CI Integration](https://docs.google.com/a/gopivotal.com/document/d/1pOTLLm2oAm1L2WG5W220kYXJYHcU2RM-8kvvOyY1kcQ/edit#heading=h.ngubbq50ycrf)
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/gopivotal.com/document/d/1DDBJlLJ7rrsM1J54MBldgQhrJdPS_xpc9zPdtuqHCTI/edit#heading=h.ua3g628t91zg)
 - [Performance Acceptance Testing Suite](https://docs.google.com/a/gopivotal.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit)
+- [CF Metrics Architectural Direction](https://docs.google.com/a/gopivotal.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Implementation complete ([Documentation](http://docs.cloudfoundry.com/docs/running/architecture/services/writing-service.html))
