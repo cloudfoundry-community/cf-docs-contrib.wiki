@@ -17,10 +17,11 @@
 * [[Reporting Security Vulnerabilities]]
 * [[CAB meeting minutes]]
 
-### CF Releases
+### Latest CF Releases
 * [[Latest]]
 * [[v164]]
 * [[v165]]
+* [[v166]]
 
 ### Roadmap and Trackers
 [[Tracker Instructions]]
