@@ -1,6 +1,6 @@
 ### Buildpack information for Cloud Foundry v2
 
-[Custom buildpacks](http://docs.cloudfoundry.com/docs/using/deploying-apps/buildpacks.html)
+[Custom buildpacks](http://docs.cloudfoundry.org/buildpacks/custom.html)
 
 ### List of available buildpacks
 
