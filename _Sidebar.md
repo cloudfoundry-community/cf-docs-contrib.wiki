@@ -21,7 +21,7 @@
 * [[v168]]
 * [[v167]]
 * [[v166]]
-* [[Prior Releases]]
+* [[All CF Releases]]
 
 
 ### Roadmap and Trackers

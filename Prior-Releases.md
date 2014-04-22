@@ -1,1 +1,0 @@
-This page will soon host releases past the latest 3 releases listed in the sidebar.
