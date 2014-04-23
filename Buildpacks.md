@@ -34,6 +34,7 @@
 * https://github.com/tsl0922/java-buildpack 
     * adds maven build support for the original java-buildpack
 * not-yet-completed JBoss buildpack https://github.com/cloudfoundry-community/java-buildpack-jboss
+* https://github.com/cloudfoundry/ibm-websphere-liberty-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
