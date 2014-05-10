@@ -9,6 +9,10 @@
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/gopivotal.com/document/d/1DDBJlLJ7rrsM1J54MBldgQhrJdPS_xpc9zPdtuqHCTI/edit#heading=h.ua3g628t91zg)
 - [Performance Acceptance Testing Suite](https://docs.google.com/a/gopivotal.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit)
 - [CF Metrics Architectural Direction](https://docs.google.com/a/gopivotal.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit)
+ - [Emitter Library for HTTP Proposal](https://docs.google.com/document/d/1rWE6UA9fIemBI-20NAAA9NPSKDy9glNO02pHVq_3lJo/edit)
+ - [Emitter Library for Events](https://docs.google.com/document/d/1NgFdz1LAZ5S7luxZda5CikoyF4nVAvRb_nQ3NKphEo0/edit)
+ - [Go Runtime instrumentation](https://docs.google.com/document/d/1fqw4GeQ1LEZXpYSbG9m9ganXxt9xYwfzSULOfgjZ2R8/edit)
+ - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
 - [Users and Roles Improvements ](https://docs.google.com/a/gopivotal.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit)
 
 ### Services
