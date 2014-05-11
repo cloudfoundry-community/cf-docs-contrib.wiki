@@ -24,9 +24,9 @@
 * https://github.com/cloudfoundry-community/nginx-buildpack
 * https://github.com/cloudfoundry-community/.net-buildpack
 * https://github.com/ephoning/heroku-buildpack-python
-    * Supports Python 2, Python 3, Pypy.
+    * supports Python 2, Python 3, Pypy.
 * https://github.com/joshuamckenty/heroku-buildpack-python
-    * Does not support Python 3.
+    * does not support Python 3.
 * https://github.com/strongloop/dist-paas-buildpack
 * https://github.com/friism/heroku-buildpack-mono 
     * with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
