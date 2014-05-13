@@ -7,6 +7,7 @@
 - [James Bayer Proposal for Placement and High Availability](https://docs.google.com/a/gopivotal.com/document/d/1S1J9zsGr-01MxGM01iRg2FphRFYaYZpAM30VObmh2Us/edit#)
 - [ALM and CI Integration](https://docs.google.com/a/gopivotal.com/document/d/1pOTLLm2oAm1L2WG5W220kYXJYHcU2RM-8kvvOyY1kcQ/edit#heading=h.ngubbq50ycrf)
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/gopivotal.com/document/d/1DDBJlLJ7rrsM1J54MBldgQhrJdPS_xpc9zPdtuqHCTI/edit#heading=h.ua3g628t91zg)
+- [Diego](https://drive.google.com/file/d/0BzowTjPNRrlzeHoyeTFoUWlla2M/edit)
 - [Performance Acceptance Testing Suite](https://docs.google.com/a/gopivotal.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit)
 - [CF Metrics Architectural Direction](https://docs.google.com/a/gopivotal.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit)
  - [Emitter Library for HTTP Proposal](https://docs.google.com/document/d/1rWE6UA9fIemBI-20NAAA9NPSKDy9glNO02pHVq_3lJo/edit)
