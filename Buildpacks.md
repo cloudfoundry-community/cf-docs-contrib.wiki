@@ -23,6 +23,7 @@
 * https://github.com/dmikusa-pivotal/cf-test-buildpack
 * https://github.com/cloudfoundry-community/nginx-buildpack
 * https://github.com/cloudfoundry-community/.net-buildpack
+    * supports Mono 3.4.0
 * https://github.com/ephoning/heroku-buildpack-python
     * supports Python 2, Python 3, Pypy.
 * https://github.com/joshuamckenty/heroku-buildpack-python
