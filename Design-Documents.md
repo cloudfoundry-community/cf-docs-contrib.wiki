@@ -18,9 +18,9 @@
 - [Users and Roles Improvements ](https://docs.google.com/a/gopivotal.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit)
 
 ### Services
-- [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Implementation complete ([Documentation](http://docs.cloudfoundry.com/docs/running/architecture/services/writing-service.html))
-- [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Implementation currently in progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/986932))
-- [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Implementation currently in progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1084276))
+- [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Complete ([Documentation](http://docs.cloudfoundry.org/services/))
+- [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - In progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/986932))
+- [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - In progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1084276))
 
 ### BOSH
 - [[Service Discovery in BOSH releases]]
