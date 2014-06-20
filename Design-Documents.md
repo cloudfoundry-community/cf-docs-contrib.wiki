@@ -16,10 +16,12 @@
  - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
  - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
 - [Users and Roles Improvements ](https://docs.google.com/a/gopivotal.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit)
+- [CF Notifications Component]
+(https://docs.google.com/a/pivotallabs.com/document/d/1Mh8IzMzlSQcfJTho2LtSY8qW9vV6XvsplhOddd9rEyg)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Complete ([Documentation](http://docs.cloudfoundry.org/services/))
-- [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - In progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/986932))
+- [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Tracker Epic](https://www.pivotaltracker.com/epic/show/986932))
 - [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - In progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1084276))
 - [Update service instance (e.g. upgrade plan)](https://docs.google.com/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit)
 
