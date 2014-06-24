@@ -21,7 +21,7 @@
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Complete ([Documentation](http://docs.cloudfoundry.org/services/))
-- [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Tracker Epic](https://www.pivotaltracker.com/epic/show/986932))
+- [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
 - [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Complete ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1084276))
 - [Update service instance (e.g. upgrade plan)](https://docs.google.com/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit) - Prioritized ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1202804))
 
