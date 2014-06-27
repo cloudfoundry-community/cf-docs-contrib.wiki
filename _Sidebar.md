@@ -25,7 +25,7 @@
 
 
 ### Roadmap and Trackers
-[[Tracker Instructions]]
+[Tracker Instructions](http://www.slideshare.net/jambay/intro-to-trackerpresentation061614)
 
 Roadmaps are reflected in Trackers
 
