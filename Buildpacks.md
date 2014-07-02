@@ -45,7 +45,7 @@
 * https://github.com/heroku/heroku-buildpack-php
 * https://github.com/iphoting/heroku-buildpack-php-tyler
 * https://github.com/heroku/heroku-buildpack-scala with https://github.com/jbayer/hello-scala
-
+* https://github.com/tonycoco/heroku-buildpack-ember-cli
 
 ### Buildpacks plus manual steps
 
