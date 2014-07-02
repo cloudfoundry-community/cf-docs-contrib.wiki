@@ -38,6 +38,7 @@
     * adds maven build support for the original java-buildpack
 * not-yet-completed JBoss buildpack https://github.com/cloudfoundry-community/java-buildpack-jboss
 * https://github.com/cloudfoundry/ibm-websphere-liberty-buildpack
+* https://github.com/spiegela/cf-buildpack-erlang
 
 ### Known-to-work unmodified Heroku buildpacks:
 
