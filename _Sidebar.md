@@ -12,7 +12,7 @@
 * [Contribution Standards](https://docs.google.com/a/gopivotal.com/document/d/1SfXFRuxZ2sS16GrYXPEI8Gjd75nNj_Z9xXrTriQSUc0/edit)
 * [[Design Documents]]
 * [[Proposing New Features]]
-* [Adding new Services](http://docs.cloudfoundry.org/services/)
+* [Adding New Services](http://docs.cloudfoundry.org/services/)
 * [Project Incubator](https://docs.google.com/a/gopivotal.com/document/d/1dBVHfXZjdZqVLeTOrrXiUqH2h6EWOjstCk3a1SE5TZc/edit)
 * [[Reporting Security Vulnerabilities]]
 * [[CAB meeting minutes]]
