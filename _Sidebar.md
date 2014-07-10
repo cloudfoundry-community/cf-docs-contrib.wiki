@@ -48,7 +48,7 @@ Roadmaps are reflected in Trackers
 * [[Deploying from Travis CI|http://docs.travis-ci.com/user/deployment/cloudfoundry/]]
 
 ### Running CF
-* [[Deploying CF]]
+* [[Deploying CF|http://docs.cloudfoundry.org/deploying/]]
 * [[Backup and disaster recovery]]
 * [[Cassandra]]
 
