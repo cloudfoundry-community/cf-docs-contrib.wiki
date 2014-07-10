@@ -43,8 +43,7 @@ Roadmaps are reflected in Trackers
 * [CF Services](https://www.pivotaltracker.com/s/projects/969486)
 
 ### Using CF
-* [[Buildpacks]]
-* [[Client Libraries]]
+* [[List of Buildpacks|Buildpacks]]
 * [[Deploying from Travis CI|http://docs.travis-ci.com/user/deployment/cloudfoundry/]]
 
 ### Running CF
