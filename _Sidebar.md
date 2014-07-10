@@ -53,7 +53,4 @@ Roadmaps are reflected in Trackers
 * [[Cassandra]]
 
 ### Tools
-
-* [[Windows Installer for VMC]]
-* [[Thor]]
-* [[Pre-release-gems]]
+* See Client Tools [[on docs|http://docs.cloudfoundry.org]]
