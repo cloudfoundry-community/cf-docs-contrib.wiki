@@ -49,7 +49,6 @@ Roadmaps are reflected in Trackers
 ### Running CF
 * [[Deploying CF|http://docs.cloudfoundry.org/deploying/]]
 * [[Backup and disaster recovery]]
-* [[Cassandra]]
 
 ### Tools
 * See Client Tools [[on docs|http://docs.cloudfoundry.org]]
