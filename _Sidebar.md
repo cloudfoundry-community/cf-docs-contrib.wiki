@@ -45,7 +45,7 @@ Roadmaps are reflected in Trackers
 ### Using CF
 * [[Buildpacks]]
 * [[Client Libraries]]
-* [[Deploying from Travis CI|deploying-from-travis-ci]]
+* [[Deploying from Travis CI|http://docs.travis-ci.com/user/deployment/cloudfoundry/]]
 
 ### Running CF
 * [[Deploying CF]]
