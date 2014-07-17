@@ -42,6 +42,8 @@
 * not-yet-completed JBoss buildpack https://github.com/cloudfoundry-community/java-buildpack-jboss
 * https://github.com/cloudfoundry/ibm-websphere-liberty-buildpack
 * https://github.com/spiegela/cf-buildpack-erlang
+* https://github.com/cloudfoundry-community/container-info-buildpack
+    * a buildpack that allows exploring around the Cloud Foundry runtime container. Useful when creating other buildpacks to discover the staging and runtime environment setup / restrictions
 
 ### Known-to-work unmodified Heroku buildpacks:
 
