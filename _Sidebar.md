@@ -29,18 +29,18 @@
 
 Roadmaps are reflected in Trackers
 
-* [BOSH](https://www.pivotaltracker.com/s/projects/956238)
-* [BOSH Agent](https://www.pivotaltracker.com/s/projects/942192)
-* [Community Pair](https://www.pivotaltracker.com/s/projects/998274)
-* [CF Buildpacks](https://www.pivotaltracker.com/s/projects/1042066)
-* [CF CLI](https://www.pivotaltracker.com/s/projects/892938)
-* [CF Diego](https://www.pivotaltracker.com/s/projects/1003146)
-* [CF Identity](https://www.pivotaltracker.com/s/projects/997278)
-* [CF Java Buildpack](https://www.pivotaltracker.com/projects/788065)
-* [CF Logging and metrics](https://www.pivotaltracker.com/s/projects/993188)
-* [CF Pipeline](https://www.pivotaltracker.com/s/projects/973030)
-* [CF Runtime](https://www.pivotaltracker.com/s/projects/966314)
-* [CF Services](https://www.pivotaltracker.com/s/projects/969486)
+* [BOSH](https://www.pivotaltracker.com/n/projects/956238)
+* [BOSH Agent](https://www.pivotaltracker.com/n/projects/942192)
+* [Community Pair](https://www.pivotaltracker.com/n/projects/998274)
+* [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
+* [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
+* [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
+* [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
+* [CF Java Buildpack](https://www.pivotaltracker.com/n/projects/788065)
+* [CF Logging and metrics](https://www.pivotaltracker.com/n/projects/993188)
+* [CF Pipeline](https://www.pivotaltracker.com/n/projects/973030)
+* [CF Runtime](https://www.pivotaltracker.com/n/projects/966314)
+* [CF Services](https://www.pivotaltracker.com/n/projects/969486)
 
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
