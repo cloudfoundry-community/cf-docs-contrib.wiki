@@ -1,3 +1,4 @@
+* [[v176]] - July 25th 2014
 * [[v175]] - July 17th 2014
 * [[v174]] - Not Released
 * [[v173]] - June 12th 2014
