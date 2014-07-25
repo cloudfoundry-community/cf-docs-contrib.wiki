@@ -18,9 +18,9 @@
 * [[CAB meeting minutes]]
 
 ### Latest CF Releases
+* [[v176]]
 * [[v175]]
 * [[v173]]
-* [[v172]]
 * [[All CF Releases]]
 * [[CF Release dev process]]
 
