@@ -18,6 +18,7 @@
 - [Users and Roles Improvements ](https://docs.google.com/a/gopivotal.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit)
 - [CF Notifications Component]
 (https://docs.google.com/a/pivotallabs.com/document/d/1Mh8IzMzlSQcfJTho2LtSY8qW9vV6XvsplhOddd9rEyg)
+- [CF App Process Types](https://docs.google.com/a/gopivotal.com/document/d/1FfdTBJ2cmxl63PUqgpSAbMuuhPYrSW522nxTNTvPRjU/edit#)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Complete ([Documentation](http://docs.cloudfoundry.org/services/))
