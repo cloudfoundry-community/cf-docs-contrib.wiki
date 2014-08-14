@@ -1,3 +1,4 @@
+* [[v178]] - August 12th 2014
 * [[v177]] - August 7th 2014
 * [[v176]] - July 25th 2014
 * [[v175]] - July 17th 2014
