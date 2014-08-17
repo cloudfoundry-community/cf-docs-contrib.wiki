@@ -25,7 +25,6 @@
 * https://github.com/hmalphettes/heroku-buildpack-go
 * https://github.com/Orange-OpenSource/java-buildpack/blob/jonas/docs/container-jonas.md
 * https://github.com/dmikusa-pivotal/cf-test-buildpack
-* https://github.com/cloudfoundry-community/nginx-buildpack
 * https://github.com/cloudfoundry-community/.net-buildpack
     * supports Mono 3.4.0
 * https://github.com/ephoning/heroku-buildpack-python
@@ -45,6 +44,7 @@
 * https://github.com/spiegela/cf-buildpack-erlang
 * https://github.com/cloudfoundry-community/container-info-buildpack
     * a buildpack that allows exploring around the Cloud Foundry runtime container. Useful when creating other buildpacks to discover the staging and runtime environment setup / restrictions
+* https://github.com/cloudfoundry-community/nginx-buildpack [deprecated in favour of [staticfile-buildpack](https://github.com/cloudfoundry-community/staticfile-buildpack)]
 
 ### Known-to-work unmodified Heroku buildpacks:
 
