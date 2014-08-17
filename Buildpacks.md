@@ -15,6 +15,7 @@
 
 ### Community created:
 
+* https://github.com/cloudfoundry-community/staticfile-buildpack
 * https://github.com/glyn/virgo-buildpack
 * https://github.com/jmcc0nn3ll/jetty-buildpack
 * https://github.com/dmikusa-pivotal/cf-php-build-pack
