@@ -30,7 +30,7 @@
 Roadmaps are reflected in Trackers
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238)
-* [BOSH Agent](https://www.pivotaltracker.com/n/projects/942192)
+* [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984)
 * [Community Pair](https://www.pivotaltracker.com/n/projects/998274)
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
