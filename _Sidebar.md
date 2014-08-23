@@ -37,6 +37,7 @@ Roadmaps are reflected in Trackers
 * [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
 * [CF Java Buildpack](https://www.pivotaltracker.com/n/projects/788065)
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)
+* [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
 * [CF Pipeline](https://www.pivotaltracker.com/n/projects/973030)
 * [CF Runtime](https://www.pivotaltracker.com/n/projects/966314)
 * [CF Services](https://www.pivotaltracker.com/n/projects/969486)
