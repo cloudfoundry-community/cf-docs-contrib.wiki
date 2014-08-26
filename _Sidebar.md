@@ -34,13 +34,13 @@ Roadmaps are reflected in Trackers
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
+* [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 * [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
 * [CF Java Buildpack](https://www.pivotaltracker.com/n/projects/788065)
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
 * [CF Runtime](https://www.pivotaltracker.com/n/projects/966314)
 * [CF Services](https://www.pivotaltracker.com/n/projects/969486)
-* [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
