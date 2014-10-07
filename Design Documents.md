@@ -19,7 +19,7 @@
 - [Users and Roles Improvements ](https://docs.google.com/a/gopivotal.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit)
 - [Notifications Component]
 (https://docs.google.com/a/pivotallabs.com/document/d/1Mh8IzMzlSQcfJTho2LtSY8qW9vV6XvsplhOddd9rEyg)
-- [App Process Types](https://docs.google.com/a/gopivotal.com/document/d/1FfdTBJ2cmxl63PUqgpSAbMuuhPYrSW522nxTNTvPRjU/edit#)
+- [App Process Types](https://docs.google.com/a/gopivotal.com/document/d/1FfdTBJ2cmxl63PUqgpSAbMuuhPYrSW522nxTNTvPRjU/edit#) and its progressive API changes rollouts [processtypes.pdf](https://doc-04-1c-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/5qjn8b9lr9do8b847jejo9angfrkani0/1412704800000/14611431826047984625/*/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE?h=16653014193614665626&e=download)
 - [Docker images in Diego](https://docs.google.com/a/pivotal.io/document/d/12akzXK4yYU1Jf3YKIf3heDT5taN8qEHMGICJ8SAQxQw/edit#heading=h.gjdgxs)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)
