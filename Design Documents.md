@@ -7,7 +7,7 @@
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/a/gopivotal.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit)
 - [App Placement and High Availability Placement Pools by James Bayer](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#)
 - [ALM and CI Integration](https://docs.google.com/a/gopivotal.com/document/d/1pOTLLm2oAm1L2WG5W220kYXJYHcU2RM-8kvvOyY1kcQ/edit#heading=h.ngubbq50ycrf)
-- [App Containers - Warden Docker Comparsion](https://docs.google.com/a/gopivotal.com/document/d/1DDBJlLJ7rrsM1J54MBldgQhrJdPS_xpc9zPdtuqHCTI/edit#heading=h.ua3g628t91zg)
+- [App Containers - Warden Docker Comparsion](https://docs.google.com/a/pivotal.io/document/d/14GadHWivndeC-iyP-dChUPXbfptPCg5Sl7inD97jimc/edit#heading=h.ua3g628t91zg)
 - [Diego - DEA Redesign](https://drive.google.com/file/d/0BzowTjPNRrlzeHoyeTFoUWlla2M/edit)
 - [Performance Acceptance Testing Suite](https://docs.google.com/a/gopivotal.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit)
 - [Metrics Architectural Direction](https://docs.google.com/a/gopivotal.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit)
