@@ -29,7 +29,7 @@
 - [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
 - [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Implementation complete ([Documentation](http://apidocs.cloudfoundry.org/))
 - [Update service instance (e.g. upgrade plan)](https://docs.google.com/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit) - Design review complete; implementation in progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1202804))
-- [Service Credentials without Bind]
+- [Provision Service Credentials without Bind]
 (https://docs.google.com/a/pivotal.io/document/d/1rHH-QeMKHEksLoFKYh3XfzSY3EBgQCf-tFoj0SF0a7Q) - Design review in progress
 
 ### BOSH
