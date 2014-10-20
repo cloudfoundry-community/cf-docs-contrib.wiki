@@ -25,7 +25,7 @@
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)
 
 ### Services
-- [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotallabs.com/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit#heading=h.1ov8gjl5iza6) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
+- [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
 - [Service Dashboard SSO](https://docs.google.com/a/gopivotal.com/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
 - [Service Usage Events](https://docs.google.com/a/gopivotal.com/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Implementation complete ([Documentation](http://apidocs.cloudfoundry.org/))
 - [Update service instance (e.g. upgrade plan)](https://docs.google.com/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit) - Design review complete; implementation in progress ([Tracker Epic](https://www.pivotaltracker.com/epic/show/1202804))
