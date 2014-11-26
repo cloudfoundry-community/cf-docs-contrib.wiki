@@ -42,7 +42,7 @@ Roadmaps are reflected in Trackers
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
 * [CF Runtime](https://www.pivotaltracker.com/n/projects/966314)
 * [CF Services API](https://www.pivotaltracker.com/n/projects/1211680)
-* [CF Core Services](https://www.pivotaltracker.com/n/projects/969486)
+* [CF Services](https://www.pivotaltracker.com/n/projects/969486)
 
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
