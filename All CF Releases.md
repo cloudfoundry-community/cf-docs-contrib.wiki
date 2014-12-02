@@ -1,3 +1,4 @@
+* [[v194]] - December 2nd, 2014
 * [[v193]] - November 17th, 2014
 * [[v192]] - November 6th, 2014
 * [[v191]] - October 22nd, 2014
