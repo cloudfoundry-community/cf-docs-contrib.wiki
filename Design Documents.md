@@ -39,4 +39,4 @@
 - [CLI v6 Beta compared to CLI v5] (https://docs.google.com/a/pivotal.io/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
 
 ### Identity
-- [Simplifying Cloud Foundry Login Server](https://docs.google.com/document/d/1lh31_p9iLYzlymig9zkcL125LvQNjs999VynpTJ9wPQ/edit?usp=sharing)
+- [Simplifying Cloud Foundry Login Server](https://docs.google.com/a/pivotal.io/document/d/199eTjAbu1FtyLJtBEemlvfZdaEmYxkXOcWJIDC1kADM/edit#heading=h.l9sffzabtjr1)
