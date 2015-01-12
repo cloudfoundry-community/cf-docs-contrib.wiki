@@ -1,7 +1,7 @@
 ### Runtime
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM)
 - [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)
-- [Cloud Foundry Buildpacks](https://docs.google.com/document/d/1WeuppEBNM-g7E4CA4Myo1TZ__9LhkbhI5DyB9UMHZvY/edit?usp=sharing)
+- [Cloud Foundry Buildpacks](https://docs.google.com/a/pivotal.io/document/d/19rrGUVQtAyEw5yXiqWftRlWgoNnuqWSzG5AM-jvnQ0U/view) - implemented
    - [Mapping Buildpack dependencies](https://docs.google.com/document/d/1y0KoHCZ5r1kCShjipnqOjcpooxPmdbaq1p9cFxi6wGA/edit#heading=h.tmszv8j6cnfd)
 - [Application Logging with Loggregator](https://docs.google.com/a/pivotal.io/document/d/1MrIAia4QRDSQH0lPwxRB9_ChNVIhB-ZrSnSE3AivQVw/edit) - implemented
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing)
