@@ -23,6 +23,7 @@
 - [Docker images in Diego](https://docs.google.com/a/pivotal.io/document/d/12akzXK4yYU1Jf3YKIf3heDT5taN8qEHMGICJ8SAQxQw/edit#heading=h.gjdgxs)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)
+- [CF Router API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
