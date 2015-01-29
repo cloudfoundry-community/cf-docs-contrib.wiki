@@ -7,11 +7,11 @@
 ### Built-in:
 
 * https://github.com/cloudfoundry/java-buildpack
-* https://github.com/cloudfoundry/cf-buildpack-ruby
-* https://github.com/cloudfoundry/heroku-buildpack-nodejs
-* https://github.com/cloudfoundry/cf-buildpack-php
-* https://github.com/cloudfoundry/buildpack-go
-* https://github.com/cloudfoundry/cf-buildpack-python
+* https://github.com/cloudfoundry/ruby-buildpack
+* https://github.com/cloudfoundry/nodejs-buildpack
+* https://github.com/cloudfoundry/php-buildpack
+* https://github.com/cloudfoundry/go-buildpack
+* https://github.com/cloudfoundry/python-buildpack
 
 ### Community created:
 
