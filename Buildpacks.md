@@ -46,6 +46,7 @@
     * a buildpack that allows exploring around the Cloud Foundry runtime container. Useful when creating other buildpacks to discover the staging and runtime environment setup / restrictions
 * https://github.com/cloudfoundry-community/nginx-buildpack [deprecated in favor of [staticfile-buildpack](https://github.com/cloudfoundry-community/staticfile-buildpack)]
 * https://github.com/HashNuke/heroku-buildpack-elixir
+* https://github.com/gogolok/cloudfoundry-buildpack-elixir
 
 ### Known-to-work unmodified Heroku buildpacks:
 
