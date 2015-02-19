@@ -37,7 +37,7 @@
 - [Update service instance (e.g. upgrade plan)](https://docs.google.com/a/pivotal.io/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
 - [Asynchronous Service Instance Provisioning](https://docs.google.com/document/d/12ghe1B3YPhHLGcAOgJe_1PcpDUbhaaz1RentoWepwsA/edit?usp=sharing) - Implementation in progress
 - [Provision credentials without bind](https://docs.google.com/document/d/1rHH-QeMKHEksLoFKYh3XfzSY3EBgQCf-tFoj0SF0a7Q/edit?usp=sharing) - Soliciting feedback
-- [Arbitrary Provision Parameters](document this behavior in the async branch) - Soliciting feedback
+- [Arbitrary Provision Parameters](https://docs.google.com/document/d/1QYHH3T4Dy1tjLj-FrkrVhgfgCzQCyIlTCIPBe9RMFAs/edit?usp=sharing) - Soliciting feedback
 
 ### BOSH
 - [[Service Discovery in BOSH releases]]
