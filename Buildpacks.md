@@ -30,7 +30,7 @@
     * supports Python 2, Python 3, Pypy.
 * https://github.com/joshuamckenty/heroku-buildpack-python
     * does not support Python 3.
-* https://github.com/strongloop/dist-paas-buildpack
+* Not maintained as it's not required to support Strongloop any more. https://github.com/strongloop/dist-paas-buildpack
 * https://github.com/friism/heroku-buildpack-mono 
     * with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
 * https://github.com/davidl-zend/zend-server-mysql-buildpack-dev
@@ -38,7 +38,7 @@
     * this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
 * https://github.com/tsl0922/java-buildpack 
     * adds maven build support for the original java-buildpack
-* not-yet-completed JBoss buildpack https://github.com/cloudfoundry-community/java-buildpack-jboss
+* JBoss buildpack https://github.com/cloudfoundry-community/java-buildpack-jboss
 * https://github.com/cloudfoundry/ibm-websphere-liberty-buildpack
 * https://github.com/spiegela/cf-buildpack-erlang
 * https://github.com/cloudfoundry-community/container-info-buildpack
