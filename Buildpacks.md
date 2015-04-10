@@ -15,7 +15,6 @@
 
 ### Community created:
 
-* https://github.com/mendix/cf-mendix-buildpack
 * https://github.com/cloudfoundry-community/staticfile-buildpack
 * https://github.com/glyn/virgo-buildpack
 * https://github.com/jmcc0nn3ll/jetty-buildpack
