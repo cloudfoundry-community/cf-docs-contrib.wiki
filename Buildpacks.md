@@ -46,6 +46,7 @@
 * https://github.com/cloudfoundry-community/nginx-buildpack [deprecated in favor of [staticfile-buildpack](https://github.com/cloudfoundry-community/staticfile-buildpack)]
 * https://github.com/HashNuke/heroku-buildpack-elixir
 * https://github.com/gogolok/cloudfoundry-buildpack-elixir
+* https://github.com/mendix/cf-mendix-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
