@@ -14,7 +14,10 @@
 * https://github.com/cloudfoundry/python-buildpack
 
 ### Community created:
-
+* https://github.com/oetiker/sourcey-buildpack - A generic buildpack with the ability to easily compile required software packages. Originally, the purpose of this buildpack was to bring good perl support to cloud foundry. But it turned out to be useful for compiling just about anything.
+    * supports perl 5.20 with cpanminus
+    * supports postgresl 9.3
+    * supports most `./configure && make install` type applications
 * https://github.com/cloudfoundry-community/staticfile-buildpack
 * https://github.com/glyn/virgo-buildpack
 * https://github.com/jmcc0nn3ll/jetty-buildpack
