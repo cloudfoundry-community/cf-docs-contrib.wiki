@@ -17,6 +17,7 @@
 - [CF Router API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
 - [Route service](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#)
+- [Context Path Routing](https://docs.google.com/document/d/1H_adSiY7wGR85av9YfxxPRylSO8Q8U0ANJJTg6wpYRQ/edit?usp=sharing)
 
 #### Implemented
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM)
