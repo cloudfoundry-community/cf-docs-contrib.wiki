@@ -40,6 +40,7 @@
 - [Asynchronous Service Instance Provisioning](https://docs.google.com/document/d/12ghe1B3YPhHLGcAOgJe_1PcpDUbhaaz1RentoWepwsA/edit?usp=sharing) - Implementation in progress
 - [Provision credentials without bind](https://docs.google.com/document/d/1rHH-QeMKHEksLoFKYh3XfzSY3EBgQCf-tFoj0SF0a7Q/edit?usp=sharing) - Implementation in progress
 - [Arbitrary Provision Parameters](https://docs.google.com/document/d/1QYHH3T4Dy1tjLj-FrkrVhgfgCzQCyIlTCIPBe9RMFAs/edit?usp=sharing) - Implementation in progress
+- [User-managed Service Brokers](https://docs.google.com/document/d/1azArNcDtOjiq5wHx0BCS3OABfJf1PufPmc0OqfkFq7c/edit?usp=sharing) - Soliciting feedback
 
 ### BOSH
 - [[Service Discovery in BOSH releases]]
