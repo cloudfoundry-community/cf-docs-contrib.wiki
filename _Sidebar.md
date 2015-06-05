@@ -19,9 +19,9 @@
 * [[CAB meeting minutes]]
 
 ### Latest CF Releases
+* [[v211]]
 * [[v210]]
 * [[v209]]
-* [[v208]]
 * [[All CF Releases]]
 * [[CF Release dev process]]
 
@@ -44,6 +44,7 @@ Roadmaps are reflected in Trackers
 * [CF Java Buildpack](https://www.pivotaltracker.com/n/projects/788065)
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
+* [CF Routing](https://www.pivotaltracker.com/n/projects/1358110)
 * [CF Runtime](https://www.pivotaltracker.com/n/projects/966314)
 * [CF Services API](https://www.pivotaltracker.com/n/projects/1211680)
 * [CF Services](https://www.pivotaltracker.com/n/projects/969486)
