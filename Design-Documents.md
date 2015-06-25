@@ -12,7 +12,7 @@
  - [Emitter Library for Events](https://docs.google.com/document/d/1NgFdz1LAZ5S7luxZda5CikoyF4nVAvRb_nQ3NKphEo0/edit)
  - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
  - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
-- [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing)
+- [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing) - seems to have been removed?
 - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its progressive API changes rollouts [processtypes.pdf](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing)
 - [CF Router API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
 - [Route service](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing)
