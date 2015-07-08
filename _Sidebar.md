@@ -5,6 +5,10 @@
 * [[Home]]
 * [[Editing HOWTO]]
 
+### Community Advisory Board Schedule
+* [HTML Calendar View](https://www.google.com/calendar/embed?src=cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com)
+* [ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com/public/basic.ics)
+
 ### Developing CF
 * [[Development Process]]
 * [[Mailing Lists]]
