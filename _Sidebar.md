@@ -61,6 +61,7 @@ Roadmaps are reflected in Trackers
 ### Running CF
 * [[Deploying CF|http://docs.cloudfoundry.org/deploying/]]
 * [[Backup and disaster recovery]]
+* [Directory of services](https://github.com/cloudfoundry-community/awesome-bosh-releases/blob/master/README.md)
 
 ### Tools
 * See Client Tools [[on docs|http://docs.cloudfoundry.org]]
