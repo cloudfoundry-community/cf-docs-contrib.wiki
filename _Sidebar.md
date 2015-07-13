@@ -37,6 +37,7 @@ Roadmaps are reflected in Trackers
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238)
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984)
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
+* [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
@@ -51,8 +52,6 @@ Roadmaps are reflected in Trackers
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
 * [CF Routing](https://www.pivotaltracker.com/n/projects/1358110)
 * [CF Routing TCP](https://www.pivotaltracker.com/n/projects/1344794)
-* [CF Runtime](https://www.pivotaltracker.com/n/projects/966314)
-* [CF Services API](https://www.pivotaltracker.com/n/projects/1211680)
 * [CF Services](https://www.pivotaltracker.com/n/projects/969486)
 
 ### Using CF
