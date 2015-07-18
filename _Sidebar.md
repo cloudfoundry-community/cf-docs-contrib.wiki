@@ -65,3 +65,5 @@ Roadmaps are reflected in Trackers
 
 ### Tools
 * See Client Tools [[on docs|http://docs.cloudfoundry.org]]
+* [[3rd Party Compatible Apps]]
+
