@@ -22,6 +22,7 @@
 * https://github.com/glyn/virgo-buildpack
 * https://github.com/jmcc0nn3ll/jetty-buildpack
 * https://github.com/mstine/heroku-buildpack-clojure
+* https://github.com/cloudfoundry-community/cf-meteor-buildpack
 * https://github.com/BrianMMcClain/heroku-buildpack-haskell
 * https://github.com/michaljemala/cloudfoundry-buildpack-go
 * https://github.com/hmalphettes/heroku-buildpack-go
