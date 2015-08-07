@@ -1,4 +1,4 @@
-BOSH is the officially supported way of deploying CloudFoundry. There is [documentation available](http://docs.cloudfoundry.com/docs/running/deploying-cf/).
+BOSH is the officially supported way of deploying CloudFoundry. There is [documentation available](http://docs.cloudfoundry.org/).
 
 OR... you can use the stuff created by Stark And Wayne. You can find the information here: [https://github.com/StarkAndWayne/bosh-cloudfoundry](https://github.com/StarkAndWayne/bosh-cloudfoundry).
 
