@@ -14,10 +14,7 @@
  - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
 - [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing) - seems to have been removed?
 - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its progressive API changes rollouts [processtypes.pdf](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing)
-- [CF Router API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
-- [Route service](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#)
-- [Context Path Routing](https://docs.google.com/document/d/1H_adSiY7wGR85av9YfxxPRylSO8Q8U0ANJJTg6wpYRQ/edit?usp=sharing)
 
 #### Implemented
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM)
@@ -31,6 +28,11 @@
 - [Docker images in Diego](https://docs.google.com/a/pivotal.io/document/d/12akzXK4yYU1Jf3YKIf3heDT5taN8qEHMGICJ8SAQxQw/edit#heading=h.gjdgxs)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)
+
+### Routing
+- [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
+- [Route service](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing)
+- [Context Path Routing](https://docs.google.com/document/d/1H_adSiY7wGR85av9YfxxPRylSO8Q8U0ANJJTg6wpYRQ/edit?usp=sharing)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Implementation complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
