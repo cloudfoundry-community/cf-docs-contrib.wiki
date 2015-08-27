@@ -39,7 +39,7 @@
 * Not maintained as it's not required to support Strongloop any more. https://github.com/strongloop/dist-paas-buildpack
 * https://github.com/friism/heroku-buildpack-mono 
     * with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
-* https://github.com/davidl-zend/zend-server-mysql-buildpack-dev
+* https://github.com/zendtech/zend-server-php-buildpack-bluemix - Official Zend Server PHP buildpack for IBM Bluemix (works on other CF clouds too).
 * https://github.com/ryandotsmith/null-buildpack
     * this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
 * https://github.com/tsl0922/java-buildpack 
