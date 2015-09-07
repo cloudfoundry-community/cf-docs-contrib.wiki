@@ -21,3 +21,5 @@ Minutes of CAB meetings
     3. Update from Pivotal on process improvements aimed at growing the CF community
     4. AOB
     ```
+
+Aug 2015: https://www.activestate.com/blog/2015/08/cloud-foundry-advisory-board-meeting-2015-august
