@@ -65,6 +65,8 @@
 
 ### Identity
 - [Simplifying Cloud Foundry Login Server](https://docs.google.com/a/pivotal.io/document/d/199eTjAbu1FtyLJtBEemlvfZdaEmYxkXOcWJIDC1kADM/edit#heading=h.l9sffzabtjr1)
+- [UAA & SAML Integration for handling SAML claims](https://docs.google.com/a/pivotal.io/document/d/1UBtwEma5pkivNHD1QfTXOpPZAWCBE8Az9OVoT7oO0G4/edit?usp=sharing)
+- [UAA & leveraging SAML claims to derive CF role memberships](https://docs.google.com/a/pivotal.io/document/d/1UBtwEma5pkivNHD1QfTXOpPZAWCBE8Az9OVoT7oO0G4/edit?usp=sharing)
 
 ### Misc other reference technical docs not yet in official docs
 
