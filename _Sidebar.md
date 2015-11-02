@@ -5,9 +5,11 @@
 * [[Home]]
 * [[Editing HOWTO]]
 
-### Community Advisory Board Schedule
-* [HTML Calendar View](https://www.google.com/calendar/embed?src=cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com)
-* [ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com/public/basic.ics)
+### Community Advisory Board, PMC Schedules
+* [CAB HTML Calendar View](https://www.google.com/calendar/embed?src=cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com)
+* [CAB ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com/public/basic.ics)
+* [PMC HTML Calendar View](https://www.google.com/calendar/embed?src=cloudfoundry.org_8ms13q67p9jjeeilng6dosnu50%40group.calendar.google.com)
+* [PMC ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_8ms13q67p9jjeeilng6dosnu50%40group.calendar.google.com/public/basic.ics)
 
 ### Developing CF
 * [[Development Process]]
