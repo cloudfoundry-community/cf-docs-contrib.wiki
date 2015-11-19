@@ -61,7 +61,8 @@
 - [Service Broker User delegation during provisionning](https://docs.google.com/document/d/1DoAbJa_YiGIJbOZ_zPzakh7sc4TB9Tmadq41cfSX0dw/edit?usp=sharing) - Not started
 
 ### BOSH
-- [[Service Discovery in BOSH releases]]
+- See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposal
+- [[Service Discovery in BOSH releases]] (2012)
 
 ### Command Line Interface
 - [Getting Started with CLI v6 Beta](https://docs.google.com/a/pivotal.io/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
