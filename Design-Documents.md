@@ -71,8 +71,8 @@
 
 ### Identity
 - [Simplifying Cloud Foundry Login Server](https://docs.google.com/a/pivotal.io/document/d/199eTjAbu1FtyLJtBEemlvfZdaEmYxkXOcWJIDC1kADM/edit#heading=h.l9sffzabtjr1)
-- [UAA & SAML Integration for handling SAML claims](https://docs.google.com/a/pivotal.io/document/d/1UBtwEma5pkivNHD1QfTXOpPZAWCBE8Az9OVoT7oO0G4/edit?usp=sharing)
-- [UAA & leveraging SAML claims to derive CF role memberships](https://docs.google.com/a/pivotal.io/document/d/1UBtwEma5pkivNHD1QfTXOpPZAWCBE8Az9OVoT7oO0G4/edit?usp=sharing)
+- [UAA & SAML Integration for handling SAML claims](https://docs.google.com/document/d/107sv7YqxdoDWi2vX5Z8WHm1JaqwHZOL_wa-esn2U5cE/edit) 
+- [CF leveraging LDAP groups/SAML claims to derive CF org/space role memberships](https://docs.google.com/a/pivotal.io/document/d/1UBtwEma5pkivNHD1QfTXOpPZAWCBE8Az9OVoT7oO0G4/edit?usp=sharing) a.k.a "CF Roles & LDAP/SAML"
 
 ### Misc other reference technical docs not yet in official docs
 
