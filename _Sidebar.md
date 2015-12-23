@@ -49,6 +49,7 @@ Roadmaps are reflected in Trackers
 * [CF Garden](https://www.pivotaltracker.com/n/projects/1158420)
 * [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
 * [CF Java Buildpack](https://www.pivotaltracker.com/n/projects/788065)
+* [CF Java Client](https://www.pivotaltracker.com/n/projects/816799)
 * [CF Lattice](https://www.pivotaltracker.com/n/projects/1183596)
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)
 * [CF MEGA (Release Integration)](https://www.pivotaltracker.com/n/projects/1382120)
