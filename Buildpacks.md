@@ -54,6 +54,7 @@
 * https://github.com/HashNuke/heroku-buildpack-elixir
 * https://github.com/gogolok/cloudfoundry-buildpack-elixir
 * https://github.com/mendix/cf-mendix-buildpack
+* https://github.com/cloudfoundry-community/swift-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
