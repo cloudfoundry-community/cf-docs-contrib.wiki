@@ -1,24 +1,22 @@
 ### Runtime
 
-#### Unimplemented
-
-- [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)
+- [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Not started
 - [Mapping Buildpack dependencies](https://docs.google.com/document/d/1y0KoHCZ5r1kCShjipnqOjcpooxPmdbaq1p9cFxi6wGA/edit#heading=h.tmszv8j6cnfd)
-- [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing)
-- [App Placement and High Availability Placement Pools by James Bayer](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#)
-- [ALM and CI Integration](https://docs.google.com/a/pivotal.io/document/d/1_C3OWS6giWx4JL_IL9YLA6jcppyQLVD-YjR0GeA8Z0s/edit#heading=h.ngubbq50ycrf)
+- [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
+- [App Placement and High Availability Placement Pools by James Bayer](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - Planning in diego [details](https://www.pivotaltracker.com/epic/show/1972850)
+- [ALM and CI Integration](https://docs.google.com/a/pivotal.io/document/d/1_C3OWS6giWx4JL_IL9YLA6jcppyQLVD-YjR0GeA8Z0s/edit#heading=h.ngubbq50ycrf) - Not started
 - [Metrics Architectural Direction](https://docs.google.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit?usp=sharing) (gone)
  - [Emitter Library for HTTP Proposal](https://docs.google.com/document/d/1rWE6UA9fIemBI-20NAAA9NPSKDy9glNO02pHVq_3lJo/edit)
  - [Emitter Library for Events](https://docs.google.com/document/d/1NgFdz1LAZ5S7luxZda5CikoyF4nVAvRb_nQ3NKphEo0/edit)
  - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
  - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
 - [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing) - seems to have been removed?
-- [CC API V3: App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its progressive API changes rollouts [processtypes.pdf](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing)
+- [CC API V3: App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its progressive API changes rollouts [processtypes.pdf](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing) - Started [details](https://www.pivotaltracker.com/epic/show/1334418) 
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#)
-- [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe)
+- [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Started
 - [Organization Blacklisting for Public Service Plans in CloudFoundry](https://docs.google.com/document/d/1AJ5R38Agacrhse4pI9dA0-ix5XFyLu5Mz5oDp1FQBiU/edit)
-- [CF elastic clusters](https://docs.google.com/document/d/1BZL4GwluaRtUVfeW-j8_ezBJQmwnhGqcMNvQIy9ltZE/edit#)
-- [CF Java client 2.0 redesign](https://docs.google.com/document/d/1Ui-67dBPYoADltErL80xXYEr_INPqdNJG9Va4gPBM-I/edit#heading=h.7gypq7vjwrk2)
+- [CF elastic clusters](https://docs.google.com/document/d/1BZL4GwluaRtUVfeW-j8_ezBJQmwnhGqcMNvQIy9ltZE/edit#). [Planning](https://www.pivotaltracker.com/epic/show/2225040)
+- [CF Java client 2.0 redesign](https://docs.google.com/document/d/1Ui-67dBPYoADltErL80xXYEr_INPqdNJG9Va4gPBM-I/edit#heading=h.7gypq7vjwrk2) - Started
 - [Bits Service Proposal](https://docs.google.com/document/d/1kIjBuJJ0ZiJRPzMJW8dtce26jhAHbK7KotY9416YMEI/edit#)
 - [Container networking for applications](https://docs.google.com/document/d/1zQJqIEk4ldHH5iE5zat_oKIK8Ejogkgd_lySpg_oV_s/edit#heading=h.rv9r1vkzpih9)
 - [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
