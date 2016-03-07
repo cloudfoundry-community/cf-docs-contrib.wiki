@@ -54,6 +54,7 @@ Roadmaps are reflected in Trackers
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)
 * [CF MEGA (Release Integration)](https://www.pivotaltracker.com/n/projects/1382120)
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
+* [CF Persistence](https://www.pivotaltracker.com/n/projects/1518687)
 * [CF Routing](https://www.pivotaltracker.com/n/projects/1358110)
 * [CF Routing TCP](https://www.pivotaltracker.com/n/projects/1344794)
 * [CF Services](https://www.pivotaltracker.com/n/projects/969486)
