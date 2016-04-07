@@ -79,6 +79,7 @@
 - [CF leveraging LDAP groups/SAML claims to derive CF org/space role memberships](https://docs.google.com/a/pivotal.io/document/d/1UBtwEma5pkivNHD1QfTXOpPZAWCBE8Az9OVoT7oO0G4/edit?usp=sharing) a.k.a "CF Roles & LDAP/SAML"
 - [Revocable tokens](https://docs.google.com/document/d/1tWg5aNGyvibofavHNim6NJvhfcsNt2e1StrVfURI_Ww/edit)
 - [Machine Authentication using UAA](https://docs.google.com/document/d/1_wZMVk-Ir9WAjin606CGaWehAjj3MX1ytS00bXlK2gs/edit#)
+- [Invitations API](https://docs.google.com/document/d/1271CEgnj-uD2sSm6tYr0cCJy-F6jDuV1vxplAWufYnc/edit?ts=570302b1)
 
 ### Misc other reference technical docs not yet in official docs
 
