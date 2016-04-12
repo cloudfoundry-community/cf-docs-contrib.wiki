@@ -38,6 +38,8 @@ Roadmaps are reflected in Trackers
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238)
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984)
+* [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
+* [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
 * [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
@@ -45,6 +47,7 @@ Roadmaps are reflected in Trackers
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 * [CF Dot Net] (https://www.pivotaltracker.com/n/projects/1156164)
 * [CF Eclipse] (https://www.pivotaltracker.com/n/projects/1027166)
+* [CF Flintsone](https://www.pivotaltracker.com/n/projects/1406862)
 * [CF Foundation](https://www.pivotaltracker.com/n/projects/1151414)
 * [CF Garden](https://www.pivotaltracker.com/n/projects/1158420)
 * [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
