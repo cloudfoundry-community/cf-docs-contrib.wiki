@@ -89,7 +89,8 @@
 - [Machine Authentication using UAA](https://docs.google.com/document/d/1_wZMVk-Ir9WAjin606CGaWehAjj3MX1ytS00bXlK2gs/edit#)
 - [Invitations API](https://docs.google.com/document/d/1271CEgnj-uD2sSm6tYr0cCJy-F6jDuV1vxplAWufYnc/edit?ts=570302b1)
 
-### Misc other reference technical docs not yet in official docs
+### Misc other reference technical docs (e.g. not yet in official docs)
 
 - [Nats message flow reference](https://docs.google.com/document/d/1PHXRc0QAXYPbh88Nu5o60wlsuIddEJhAxiAmiq7NgKk/edit)
 - [Metrics list transient reference](https://docs.google.com/spreadsheets/d/176yIaJChXEmvm-CjybmwopdRGQfDGrSzo3J_Mx8mMnk/edit#gid=1330384068)
+- [Import-Path Service for Cloud Foundry Golang Repositories](https://docs.google.com/document/d/1iaucrX9V5NEDDrZYW8ooU68PFHQGMphMn_Dlsoya7WQ/edit#heading=h.bc2ghr8joeg9)
