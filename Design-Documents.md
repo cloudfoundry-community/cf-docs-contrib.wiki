@@ -51,6 +51,7 @@
 ### Routing
 - [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
    - [Unified Routing API Proposal](https://docs.google.com/document/d/1v941oy3Y7RRI80gmLfhPZlaahElK_Q0C3pCQewK8Z3g/edit#heading=h.bg7s74z2grl4)
+   - [Routing API Performance Testing](https://docs.google.com/document/d/135SVk-3juFw2cSHjSM_E1mtuGX12o9ybxG3zxz9hC9k/edit)
 - [Context Path Routing](https://docs.google.com/document/d/1H_adSiY7wGR85av9YfxxPRylSO8Q8U0ANJJTg6wpYRQ/edit?usp=sharing)
 - [Route Services](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing)
    - [inception notes](https://docs.google.com/document/d/1XYHuOLISd6zIjTJClJpJYz2m_76RFECYUbyuPk7JoqY/edit)
