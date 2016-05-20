@@ -72,6 +72,7 @@
 - [Provision credentials without bind (Service Keys)](https://docs.google.com/document/d/1rHH-QeMKHEksLoFKYh3XfzSY3EBgQCf-tFoj0SF0a7Q/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
 - [User-managed (Private) Service Brokers](https://docs.google.com/document/d/1azArNcDtOjiq5wHx0BCS3OABfJf1PufPmc0OqfkFq7c/edit?usp=sharing) - In progress [details](https://www.pivotaltracker.com/epic/show/1958398)
 - [Service Broker User delegation during provisionning](https://docs.google.com/document/d/1DoAbJa_YiGIJbOZ_zPzakh7sc4TB9Tmadq41cfSX0dw/edit?usp=sharing) - Not started
+- [Reducing state in service brokers](https://docs.google.com/document/d/1QzrG3d9-RgB7v5W44jnwgDuQWgqqPosASyCunLwfYF0/edit)
 
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposal
