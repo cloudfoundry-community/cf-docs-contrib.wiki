@@ -1,7 +1,6 @@
 ### Runtime
 
 - [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Not started
-- [Mapping Buildpack dependencies](https://docs.google.com/document/d/1y0KoHCZ5r1kCShjipnqOjcpooxPmdbaq1p9cFxi6wGA/edit#heading=h.tmszv8j6cnfd)
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
 - [App Placement and High Availability Placement Pools](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - the latest on this proposal is now in Elastic Clusters listed below
 - [ALM and CI Integration](https://docs.google.com/a/pivotal.io/document/d/1_C3OWS6giWx4JL_IL9YLA6jcppyQLVD-YjR0GeA8Z0s/edit#heading=h.ngubbq50ycrf) - Not started
@@ -33,7 +32,6 @@
 
 #### Implemented
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM)
-- [Cloud Foundry Buildpacks](https://docs.google.com/a/pivotal.io/document/d/19rrGUVQtAyEw5yXiqWftRlWgoNnuqWSzG5AM-jvnQ0U/view)
 - [Application Logging with Loggregator](https://docs.google.com/a/pivotal.io/document/d/1MrIAia4QRDSQH0lPwxRB9_ChNVIhB-ZrSnSE3AivQVw/edit)
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/pivotal.io/document/d/14GadHWivndeC-iyP-dChUPXbfptPCg5Sl7inD97jimc/edit#heading=h.ua3g628t91zg)
 - [Go Runtime instrumentation](https://docs.google.com/document/d/1fqw4GeQ1LEZXpYSbG9m9ganXxt9xYwfzSULOfgjZ2R8/edit)
@@ -46,7 +44,13 @@
    - [CF+Diego Components using etcd and Consul](https://docs.google.com/document/d/1spdQ2KGAank7nvgflZWa03zNIMSMxiWG-5mEYleeZf8/edit)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)
-- [Buildpacks: binary audit trail epic](https://docs.google.com/document/d/1vKHD0ulIq3Vw3J6-wI7AZ3peu2ZnPdXLYh0F1Rl-w8s/edit#)
+
+### Buildpacks
+
+- [Cloud Foundry Buildpacks](https://docs.google.com/a/pivotal.io/document/d/19rrGUVQtAyEw5yXiqWftRlWgoNnuqWSzG5AM-jvnQ0U/view) - Implemented
+- [Mapping Buildpack dependencies](https://docs.google.com/document/d/1y0KoHCZ5r1kCShjipnqOjcpooxPmdbaq1p9cFxi6wGA/edit#heading=h.tmszv8j6cnfd)
+- [Buildpacks: binary audit trail epic](https://docs.google.com/document/d/1vKHD0ulIq3Vw3J6-wI7AZ3peu2ZnPdXLYh0F1Rl-w8s/edit#) - Implemented
+- [Binary service broker](https://docs.google.com/document/d/145aOpNoq7BpuB3VOzUIDh-HBx0l3v4NHLYfW8xt2zK0/edit)
 
 ### Routing
 - [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
