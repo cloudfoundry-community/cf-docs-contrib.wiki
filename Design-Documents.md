@@ -28,6 +28,7 @@
    - [Persistent volumes on CF](https://docs.google.com/document/d/1FPTOI1Wqhceh_7SsSICuhhosbtCw6PDCEvLbsxrep0A/edit#heading=h.vinh3rytrb45)
 - [Application autoscaling service](https://docs.google.com/document/d/1HHhj9ZK-trI_VVDR34bwOnWem83UAq5_Pjr9imRTazY/edit#heading=h.rvipb1o68uyt)
 - [Application Releases and Rollback](https://docs.google.com/document/d/1sIViZyeCri2URHAt57YW4n482cBav3b5dOgP6D_vr4A/edit#heading=h.1086xxj7y653) - Not started
+- [Proposed approach for installing trusted system certificates in containers](https://docs.google.com/document/d/1csNcaP8dqq6RALCfCOCuOg00uPPlaL8OcD45R9oPor4/edit#) ([Slack thread](https://cloudfoundry.slack.com/archives/buildpacks/p1464208781001020))
 
 
 #### Implemented
