@@ -4,11 +4,6 @@
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
 - [App Placement and High Availability Placement Pools](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - the latest on this proposal is now in Elastic Clusters listed below
 - [ALM and CI Integration](https://docs.google.com/a/pivotal.io/document/d/1_C3OWS6giWx4JL_IL9YLA6jcppyQLVD-YjR0GeA8Z0s/edit#heading=h.ngubbq50ycrf) - Not started
-- [Metrics Architectural Direction](https://docs.google.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit?usp=sharing) (gone)
- - [Emitter Library for HTTP Proposal](https://docs.google.com/document/d/1rWE6UA9fIemBI-20NAAA9NPSKDy9glNO02pHVq_3lJo/edit)
- - [Emitter Library for Events](https://docs.google.com/document/d/1NgFdz1LAZ5S7luxZda5CikoyF4nVAvRb_nQ3NKphEo0/edit)
- - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
- - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
 - [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing) - seems to have been removed?
 - CC API V3 - Started [details](https://www.pivotaltracker.com/epic/show/1334418) 
    - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its [progressive API changes rollouts](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing) 
@@ -45,6 +40,14 @@
    - [CF+Diego Components using etcd and Consul](https://docs.google.com/document/d/1spdQ2KGAank7nvgflZWa03zNIMSMxiWG-5mEYleeZf8/edit)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)
+
+### Logging
+- [Metrics Architectural Direction](https://docs.google.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit?usp=sharing) (gone)
+ - [Emitter Library for HTTP Proposal](https://docs.google.com/document/d/1rWE6UA9fIemBI-20NAAA9NPSKDy9glNO02pHVq_3lJo/edit)
+ - [Emitter Library for Events](https://docs.google.com/document/d/1NgFdz1LAZ5S7luxZda5CikoyF4nVAvRb_nQ3NKphEo0/edit)
+ - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
+ - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
+- [Reliable logs](https://docs.google.com/document/d/1AhNDiuZef0rlNB9aCbBO-0DbBz_bC6iixHaWdjtBIHY/edit) - ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Reliable-Logging-Feature-Narrative-for-Community-comment-tt3142.html))
 
 ### Buildpack life cycle
 
