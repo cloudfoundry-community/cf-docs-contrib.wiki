@@ -1,7 +1,7 @@
 The mailing lists are maintained by Cloud Foundry Foundation: [https://lists.cloudfoundry.org](https://lists.cloudfoundry.org)
-* [cf-bosh@lists.cloudfoundry.org](cf-bosh@lists.cloudfoundry.org)
-* [cf-dev@lists.cloudfoundry.org](cf-dev@lists.cloudfoundry.org)
-* [cf-lattice@lists.cloudfoundry.org](cf-lattice@lists.cloudfoundry.org)
+* [cf-bosh@lists.cloudfoundry.org](mailto://cf-bosh@lists.cloudfoundry.org)
+* [cf-dev@lists.cloudfoundry.org](mailto://cf-dev@lists.cloudfoundry.org)
+* [cf-lattice@lists.cloudfoundry.org](mailto://cf-lattice@lists.cloudfoundry.org)
 
 There are archives available for searching here:
 * [cf-bosh](https://lists.cloudfoundry.org/archives/list/cf-bosh@lists.cloudfoundry.org/) or [nable's cf-bosh ](http://cf-bosh.70367.x6.nabble.com/)
