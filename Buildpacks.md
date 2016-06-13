@@ -55,8 +55,8 @@
 * https://github.com/gogolok/cloudfoundry-buildpack-elixir
 * https://github.com/mendix/cf-mendix-buildpack
 * https://github.com/cloudfoundry-community/swift-buildpack
-* https://github.com/cloudfoundry-community/asp.net5-buildpack
-    * Supports Asp.Net Core 1.0 RC2
+* https://github.com/cloudfoundry-community/dotnet-core-buildpack
+    * Supports .NET Core 1.0 RC2
 
 ### Known-to-work unmodified Heroku buildpacks:
 
