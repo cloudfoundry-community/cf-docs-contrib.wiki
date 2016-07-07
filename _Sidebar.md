@@ -28,9 +28,7 @@
 * [[CAB meeting minutes]]
 
 ### Latest CF Releases
-* [[v212]]
-* [[v211]]
-* [[v210]]
+
 * [[All CF Releases]]
 * [[CF Release dev process]]
 
@@ -66,6 +64,10 @@ Roadmaps are reflected in Trackers
 * [CF Routing TCP](https://www.pivotaltracker.com/n/projects/1344794)
 * [CF Services](https://www.pivotaltracker.com/n/projects/969486)
 * [License Finder](https://www.pivotaltracker.com/n/projects/234851)
+
+### CIs
+
+* [Java Buidpack](https://java-experience.ci.springapps.io/pipelines/java-buildpack)
 
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
