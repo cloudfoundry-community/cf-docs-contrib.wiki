@@ -29,6 +29,7 @@
 
 ### Latest CF Releases
 
+* [All CF Releases (from v190 to latest)](https://github.com/cloudfoundry/cf-release/releases)
 * [[All CF Releases (up to v212)]]
 * [[CF Release dev process]]
 
