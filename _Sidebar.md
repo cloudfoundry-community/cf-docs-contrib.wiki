@@ -29,7 +29,7 @@
 
 ### Latest CF Releases
 
-* [[All CF Releases]]
+* [[All CF Releases (up to v212)]]
 * [[CF Release dev process]]
 
 ### Roadmap and Trackers
