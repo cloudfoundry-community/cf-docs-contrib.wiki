@@ -89,8 +89,8 @@
 - [[Service Discovery in BOSH releases]] (2012)
 
 ### Command Line Interface
-- [Getting Started with CLI v6 Beta](https://docs.google.com/a/pivotal.io/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
-- [CLI v6 Beta compared to CLI v5] (https://docs.google.com/a/pivotal.io/spreadsheet/ccc?key=0AgPnby2s20OGdG8tQWxuLXcyWWNocnlnM0ItdE5VU2c&usp=drive_web#gid=0)
+- [`cf help` redesign](https://docs.google.com/spreadsheets/d/1YasoPyhuajxcecV0QuFAtvnscR0ZZ1_vterDVXY8qDM/edit?usp=sharing) (June-July 2016)
+- [UX Routes in App Manifests](https://docs.google.com/document/d/17c1FwsuK_YCjQhH_7CebQkjrot4sfIsbAMQ0Cwcvv0M/edit) (June-July 2016)
 
 ### Identity
 - [Simplifying Cloud Foundry Login Server](https://docs.google.com/a/pivotal.io/document/d/199eTjAbu1FtyLJtBEemlvfZdaEmYxkXOcWJIDC1kADM/edit#heading=h.l9sffzabtjr1)
