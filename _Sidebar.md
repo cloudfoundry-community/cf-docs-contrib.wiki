@@ -49,7 +49,7 @@ Roadmaps are reflected in Trackers
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 * [CF Dot Net] (https://www.pivotaltracker.com/n/projects/1156164)
 * [CF Eclipse] (https://www.pivotaltracker.com/n/projects/1027166)
-* [CF Flintsone](https://www.pivotaltracker.com/n/projects/1406862)
+* [CF Flintstone](https://www.pivotaltracker.com/n/projects/1406862)
 * [CF Foundation](https://www.pivotaltracker.com/n/projects/1151414)
 * [CF Garden](https://www.pivotaltracker.com/n/projects/1158420)
 * [CF Identity](https://www.pivotaltracker.com/n/projects/997278)
