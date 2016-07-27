@@ -40,6 +40,7 @@ Roadmaps are reflected in Trackers
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238)
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984)
+* [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570)
 * [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
 * [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
@@ -68,8 +69,10 @@ Roadmaps are reflected in Trackers
 
 ### CIs
 
-* [Java Buidpack](https://java-experience.ci.springapps.io/pipelines/java-buildpack)
+* [Java Buildpack](https://java-experience.ci.springapps.io/pipelines/java-buildpack)
 * [Buildpacks](https://buildpacks.ci.cf-app.com/)
+* [BOSH](https://main.bosh-ci.cf-app.com/)
+* [BOSH CPIs](https://bosh-cpi.ci.cf-app.com/)
 
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
