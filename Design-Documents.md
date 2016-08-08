@@ -68,7 +68,7 @@
    - [Unified Routing API Proposal](https://docs.google.com/document/d/1v941oy3Y7RRI80gmLfhPZlaahElK_Q0C3pCQewK8Z3g/edit#heading=h.bg7s74z2grl4)
    - [Routing API Performance Testing](https://docs.google.com/document/d/135SVk-3juFw2cSHjSM_E1mtuGX12o9ybxG3zxz9hC9k/edit)
 - [Context Path Routing](https://docs.google.com/document/d/1H_adSiY7wGR85av9YfxxPRylSO8Q8U0ANJJTg6wpYRQ/edit?usp=sharing) - Implemented ([docs](http://docs.cloudfoundry.org/devguide/deploy-apps/routes-domains.html#create-route-with-path))
-- [Route Services](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing)
+- [Route Services](https://docs.google.com/document/d/1bGOQxiKkmaw6uaRWGd-sXpxL0Y28d3QihcluI15FiIA/edit?usp=sharing) - Implemented ([docs](http://docs.cloudfoundry.org/devguide/services/route-binding.html))
    - [inception notes](https://docs.google.com/document/d/1XYHuOLISd6zIjTJClJpJYz2m_76RFECYUbyuPk7JoqY/edit)
    - [UX and CCAPI changes for Route Services and TCP Routing](https://docs.google.com/document/d/1SfwaQ1hnngfopXC_Q24cT6lbo0yFwvbAbPcCPEHeNPY/edit?usp=sharing)
    - Detailed design/implem
