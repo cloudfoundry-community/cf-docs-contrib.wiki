@@ -27,7 +27,9 @@
    - [Garden union file system](https://docs.google.com/document/d/1Xid7rYY-RalvWDKr5AQjqEYgwtRn4aGizuarBKq1vS0/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/garden/p1445240669003976))
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)  - Implemented
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)  - Implemented
-- [Bits Service Proposal](https://docs.google.com/document/d/1kIjBuJJ0ZiJRPzMJW8dtce26jhAHbK7KotY9416YMEI/edit#)
+- Bits and blobstore
+   - [Bits Service Proposal](https://docs.google.com/document/d/1kIjBuJJ0ZiJRPzMJW8dtce26jhAHbK7KotY9416YMEI/edit#) - Implemented
+   - [Push App-Bits Directly to Bits-Service](https://docs.google.com/document/d/1Wun0SJJlhYZtHmmgYSqY6Inoj48XIMUPfcWUgHGOoeI/edit#heading=h.jt9xhnt7o7n6)
 - [Container networking for applications](https://docs.google.com/document/d/1zQJqIEk4ldHH5iE5zat_oKIK8Ejogkgd_lySpg_oV_s/edit#heading=h.rv9r1vkzpih9)
 - [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
 - Persistence:
