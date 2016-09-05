@@ -36,14 +36,14 @@
 ### Roadmap and Trackers
 [Tracker Instructions](http://www.slideshare.net/jambay/intro-to-trackerpresentation061614)
 
-Roadmaps are reflected in Trackers
+Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://github.com/cf-tm-bot?tab=repositories)
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238)
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984)
 * [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570)
 * [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
 * [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
-* [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
+* [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066) ([M](https://github.com/cf-tm-bot/buildpacks/issues))
 * [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
