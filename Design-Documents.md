@@ -55,6 +55,7 @@
  - [cf-component resources and utilization](https://docs.google.com/document/d/1lmF2E97T5A0q21Lqdj8cRl2bfnH8Fp4tIKYtGU1wLjw/edit)
  - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
 - [Reliable logs](https://docs.google.com/document/d/1AhNDiuZef0rlNB9aCbBO-0DbBz_bC6iixHaWdjtBIHY/edit) - ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Reliable-Logging-Feature-Narrative-for-Community-comment-tt3142.html))
+- [Security logging](https://docs.google.com/document/d/1Prll_cEfWZwENJ53_AeGfVm2Ct_acPcraMsCHs1LWeQ/edit?usp=sharing) - Done - [Epic](https://www.pivotaltracker.com/epic/show/2417461)
 
 ### Buildpack life cycle
 
