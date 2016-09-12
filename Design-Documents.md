@@ -56,8 +56,8 @@
  - [initialization process for the emitter libraries](https://docs.google.com/document/d/1CBA7HhG3Rf7J2iYHyLQ5-cVR_s9iLVEGDr9C29QkJN0/edit)
 - [Reliable logs](https://docs.google.com/document/d/1AhNDiuZef0rlNB9aCbBO-0DbBz_bC6iixHaWdjtBIHY/edit) - ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Reliable-Logging-Feature-Narrative-for-Community-comment-tt3142.html))
 - [Security logging](https://docs.google.com/document/d/1Prll_cEfWZwENJ53_AeGfVm2Ct_acPcraMsCHs1LWeQ/edit?usp=sharing) - Done - [Epic](https://www.pivotaltracker.com/epic/show/2417461)
-
-### Buildpack life cycle
+- [Tagged metrics](https://docs.google.com/document/d/1tXLmq2yzMRnehKIrHI_LoLqw9TgRxWOL82yZooMJ65k/edit#)
+### Buildpack life cycle - In progress [Epic](https://www.pivotaltracker.com/n/projects/993188/epics/2362529)
 
 - [Cloud Foundry Buildpacks](https://docs.google.com/a/pivotal.io/document/d/19rrGUVQtAyEw5yXiqWftRlWgoNnuqWSzG5AM-jvnQ0U/view) - Implemented
 - [ALM and CI Integration](https://docs.google.com/a/pivotal.io/document/d/1_C3OWS6giWx4JL_IL9YLA6jcppyQLVD-YjR0GeA8Z0s/edit#heading=h.ngubbq50ycrf) - Not started
