@@ -57,6 +57,7 @@
 - [Reliable logs](https://docs.google.com/document/d/1AhNDiuZef0rlNB9aCbBO-0DbBz_bC6iixHaWdjtBIHY/edit) - ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Reliable-Logging-Feature-Narrative-for-Community-comment-tt3142.html))
 - [Security logging](https://docs.google.com/document/d/1Prll_cEfWZwENJ53_AeGfVm2Ct_acPcraMsCHs1LWeQ/edit?usp=sharing) - Done - [Epic](https://www.pivotaltracker.com/epic/show/2417461)
 - [Tagged metrics](https://docs.google.com/document/d/1tXLmq2yzMRnehKIrHI_LoLqw9TgRxWOL82yZooMJ65k/edit#)
+
 ### Buildpack life cycle - In progress [Epic](https://www.pivotaltracker.com/n/projects/993188/epics/2362529)
 
 - [Cloud Foundry Buildpacks](https://docs.google.com/a/pivotal.io/document/d/19rrGUVQtAyEw5yXiqWftRlWgoNnuqWSzG5AM-jvnQ0U/view) - Implemented
