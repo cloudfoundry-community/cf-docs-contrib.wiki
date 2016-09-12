@@ -39,7 +39,7 @@
 Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://github.com/cf-tm-bot?tab=repositories)
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238) ([M](https://github.com/cf-tm-bot/bosh/issues))
-* [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) ([M](https://github.com/cf-tm-bot/buildpacks/issues))
+* [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
 * [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570) 
 * [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
 * [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
