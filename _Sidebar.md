@@ -46,7 +46,7 @@ Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://g
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066) ([M](https://github.com/cf-tm-bot/buildpacks/issues))
 * [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
-* [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
+* [CF Diego](https://www.pivotaltracker.com/n/projects/1003146) ([M](https://github.com/cf-tm-bot/diego/issues))
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 * [CF Dot Net] (https://www.pivotaltracker.com/n/projects/1156164)
 * [CF Eclipse] (https://www.pivotaltracker.com/n/projects/1027166)
