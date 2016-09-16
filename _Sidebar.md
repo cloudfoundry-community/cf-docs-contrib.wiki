@@ -58,7 +58,7 @@ Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://g
 * [CF Java Client](https://www.pivotaltracker.com/n/projects/816799)
 * [CF Lattice](https://www.pivotaltracker.com/n/projects/1183596)
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)
-* [CF MEGA (Release Integration)](https://www.pivotaltracker.com/n/projects/1382120)
+* [CF MEGA (Release Integration)](https://www.pivotaltracker.com/n/projects/1382120) ([M](https://github.com/cf-tm-bot/mega/issues))
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
 * [CF Persistence](https://www.pivotaltracker.com/n/projects/1518687)
 * [CF Runtime OG](https://www.pivotaltracker.com/n/projects/900612)
