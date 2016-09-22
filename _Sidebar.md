@@ -44,7 +44,7 @@ Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://g
 * [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
 * [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066) ([M](https://github.com/cf-tm-bot/buildpacks/issues))
-* [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
+* [CF CAPI](https://www.pivotaltracker.com/n/projects/966314) ([M](https://github.com/cf-tm-bot/capi/issues))
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146) ([M](https://github.com/cf-tm-bot/diego/issues))
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
