@@ -34,6 +34,7 @@
    - Original [Container networking for applications](https://docs.google.com/document/d/1zQJqIEk4ldHH5iE5zat_oKIK8Ejogkgd_lySpg_oV_s/edit#heading=h.rv9r1vkzpih9) proposal
    - [Container networking vision](https://www.cloudfoundry.org/vision-future-container-networking-cloud-foundry/)
    - [Container Networking Policy - Technical Design](https://docs.google.com/document/d/1HDS89TJKD7ACG6cqQHph5BdNSKLt8jvo6sPGBZ5DmsM/edit?usp=sharing)
+   - [container-networking-notes](https://github.com/cloudfoundry-incubator/container-networking-notes/)
 - [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
 - Persistence:
    - [Proposal for Cloud Foundry Persistence](https://docs.google.com/document/d/1A1PVnwB7wdzrWq2ZTjNrDFULlmyTUSsOuWeih8kdUtw/edit?disco=AAAAAixHX1w)
