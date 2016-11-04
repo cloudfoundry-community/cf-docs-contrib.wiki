@@ -70,7 +70,7 @@
 - [Binary service broker](https://docs.google.com/document/d/145aOpNoq7BpuB3VOzUIDh-HBx0l3v4NHLYfW8xt2zK0/edit)
 - [Admin buildpack location](https://docs.google.com/document/d/1APcx1EbdRDtGiUfXEbiM2-7Sq-wxMGS85a5ICt65HTc/edit#) - (HPE suggestion in [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Admin-Buildpack-Location-Feature-Narrative-tt4843.html) )
 - [First-class support for multi-buildpacks & staging policies](https://docs.google.com/document/d/1J9Iw309UwzGC4zoxSp1rcS47XxlfrrMkYxBpiDeKfYc/edit#heading=h.999udqt6tqjo) - Not started 
-
+- [Buildpack-related meta-data](https://docs.google.com/document/d/1k7WFhnig2qVg5chLztFerGhUU5KCkOfQRczcxcVkhbg/edit) - Orange proposed - Not started
 
 ### Routing
 - [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
