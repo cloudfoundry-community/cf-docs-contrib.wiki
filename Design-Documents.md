@@ -73,6 +73,8 @@
    - [Multiple CF Buildpack Support](https://docs.google.com/document/d/1YEzw_g1MRBzEOhSGNPVLHpyf2BGHqFITy38fsDnDBfI/edit#heading=h.kmy9rovl1amn)
    - [First-class support for multi-buildpacks & staging policies](https://docs.google.com/document/d/1J9Iw309UwzGC4zoxSp1rcS47XxlfrrMkYxBpiDeKfYc/edit#heading=h.999udqt6tqjo) - Not started 
 - [Buildpack-related meta-data](https://docs.google.com/document/d/1k7WFhnig2qVg5chLztFerGhUU5KCkOfQRczcxcVkhbg/edit) - Orange proposed - Not started
+- [Private stacks](https://docs.google.com/document/d/1_540iCJlMWQw7q4-JZHKYY_Pk3fmhcJk-vurAM4DcZQ/edit#heading=h.3mvajqhddg1n) - (Proposed by NTT, [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-of-Private-Stacks-Stacks-for-limited-users-Re-Private-Stacks-Stacks-for-limited-user-tt6039.html))
+
 
 ### Routing
 - [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
