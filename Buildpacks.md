@@ -27,6 +27,7 @@
 * https://github.com/mstine/heroku-buildpack-clojure
 * https://github.com/cloudfoundry-community/cf-meteor-buildpack
 * https://github.com/BrianMMcClain/heroku-buildpack-haskell
+* https://github.com/mikegehard/cloudfoundry-buildpack-haskell-stack
 * https://github.com/michaljemala/cloudfoundry-buildpack-go
 * https://github.com/hmalphettes/heroku-buildpack-go
 * https://github.com/Orange-OpenSource/java-buildpack/blob/jonas/docs/container-jonas.md
