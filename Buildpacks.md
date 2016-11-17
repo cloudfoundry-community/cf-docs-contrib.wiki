@@ -16,12 +16,14 @@
 * https://github.com/cloudfoundry/binary-buildpack
 
 ### Community created:
-*https://github.com/HelloWhizzy/DjangoCloudFoundryBuildPack - A hellodjango buildpack that allows you to rapidly create Django based Apps. It assumes Postgresql as the backend.
+* https://github.com/HelloWhizzy/DjangoCloudFoundryBuildPack - A hellodjango buildpack that allows you to rapidly create Django based Apps. It assumes Postgresql as the backend.
 
 * https://github.com/oetiker/sourcey-buildpack - A generic buildpack with the ability to easily compile required software packages. Originally, the purpose of this buildpack was to bring good perl support to Cloud Foundry, but it turned out to be useful for compiling just about anything. To simplify the build process, sourcey comes with a plugin system to easily add new compilation helpers into the system. Examples of packages that work out of the box:
     * perl 5.20 with cpanminus
     * postgresl 9.3
     * most `./configure && make install` type applications
+* https://github.com/cloudfoundry-community/cppcms-buildpack
+* https://github.com/cloudfoundry-community/tomee-buildpack
 * https://github.com/glyn/virgo-buildpack
 * https://github.com/jmcc0nn3ll/jetty-buildpack
 * https://github.com/mstine/heroku-buildpack-clojure
@@ -48,7 +50,7 @@
     * this uses a Procfile run type of 'program' which CF does not support, but it will work if you use a 'web' type instead of a 'program' type in your Procfile or by specifying the command yourself during the push
 * https://github.com/tsl0922/java-buildpack 
     * adds maven build support for the original java-buildpack
-* JBoss buildpack https://github.com/cloudfoundry-community/java-buildpack-jboss
+* JBoss buildpack https://github.com/cloudfoundry-community/jboss-buildpack
 * https://github.com/cloudfoundry/ibm-websphere-liberty-buildpack
 * https://github.com/spiegela/cf-buildpack-erlang
 * https://github.com/cloudfoundry-community/container-info-buildpack
