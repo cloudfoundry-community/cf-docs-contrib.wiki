@@ -2,7 +2,6 @@
 
 - [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Not started
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
-- [App Placement and High Availability Placement Pools](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - the latest on this proposal is now in Elastic Clusters listed below
 - [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing) - seems to have been removed?
 - CC API V3 - Started [details](https://www.pivotaltracker.com/epic/show/1334418) 
    - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its [progressive API changes rollouts](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing) 
@@ -10,11 +9,14 @@
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Started
 - [Organization Blacklisting for Public Service Plans in CloudFoundry](https://docs.google.com/document/d/1AJ5R38Agacrhse4pI9dA0-ix5XFyLu5Mz5oDp1FQBiU/edit) - Implemented ([doc](http://docs.cloudfoundry.org/services/access-control.html))
-- Elastic cluster
-   - Original [CF elastic clusters](https://docs.google.com/document/d/1BZL4GwluaRtUVfeW-j8_ezBJQmwnhGqcMNvQIy9ltZE/edit#) proposal. [Started](https://www.pivotaltracker.com/epic/show/2225040)
-   - [Service Discovery within Elastic Clusters](https://docs.google.com/document/d/1aMpIXsPpB6O_oJsoazOl7kGajc3sRnlrflQFCtysfx8/edit)
+- Placement and isolation 
+    - [App Placement and High Availability Placement Pools](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - Old, the latest on this proposal is now in Elastic Clusters listed below
+   - Elastic Clusters
+      - Original [CF elastic clusters](https://docs.google.com/document/d/1BZL4GwluaRtUVfeW-j8_ezBJQmwnhGqcMNvQIy9ltZE/edit#) proposal. [Started](https://www.pivotaltracker.com/epic/show/2225040)
+      - [Service Discovery within Elastic Clusters](https://docs.google.com/document/d/1aMpIXsPpB6O_oJsoazOl7kGajc3sRnlrflQFCtysfx8/edit)
    - [Workload isolation](https://docs.google.com/document/d/1LXpgzq3DEw1-2sutws1S43f5gz0b13ZS9x5ni5qqVZ0/edit#)
    - [Isolation segments](https://docs.google.com/document/d/1JPjKxo0JT5rqKZV1XtpydL6ehlyKIk7ipNWMCz2xyKE/edit) - Started
+      - [Routing for Isolation Segments](https://docs.google.com/document/d/1FFW8YwKeBK1DuSXFHH_wxGpSZpOpkPN5yOUB-03whsI/edit#heading=h.pho1q7ub9qvs) - Started
 - [CF Java client 2.0 redesign](https://docs.google.com/document/d/1Ui-67dBPYoADltErL80xXYEr_INPqdNJG9Va4gPBM-I/edit#heading=h.7gypq7vjwrk2) - Started
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM) - Implemented ([docs](http://docs.cloudfoundry.org/adminguide/app-sec-groups.html))
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/pivotal.io/document/d/14GadHWivndeC-iyP-dChUPXbfptPCg5Sl7inD97jimc/edit#heading=h.ua3g628t91zg) - Implemented
