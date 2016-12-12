@@ -41,8 +41,9 @@
    - [Container networking vision](https://www.cloudfoundry.org/vision-future-container-networking-cloud-foundry/)
    - [Container Networking Policy - Technical Design](https://docs.google.com/document/d/1HDS89TJKD7ACG6cqQHph5BdNSKLt8jvo6sPGBZ5DmsM/edit?usp=sharing)
       - [container-networking-notes](https://github.com/cloudfoundry-incubator/container-networking-notes/) repo
-- [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
       - [Evaluating alternative batteries-included SDNs](https://docs.google.com/document/d/1UCsikP57PYFctf0s4v4gD0bLbZfPfXlP7IIKmHqHH9E/edit)
+      - [Traffic Identification proposal](https://docs.google.com/document/d/1HebYqg7O3eVA1jgN8Vjn8uhARDtrgTcJyTxNyR8x1Es/edit#) - ([slack thread](https://cloudfoundry.slack.com/archives/container-networking/p1481555418000343))
+- [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
 - Persistence:
    - [Proposal for Cloud Foundry Persistence](https://docs.google.com/document/d/1A1PVnwB7wdzrWq2ZTjNrDFULlmyTUSsOuWeih8kdUtw/edit?disco=AAAAAixHX1w)
    - [Persistent volumes on CF](https://docs.google.com/document/d/1FPTOI1Wqhceh_7SsSICuhhosbtCw6PDCEvLbsxrep0A/edit#heading=h.vinh3rytrb45)
