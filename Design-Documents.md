@@ -26,6 +26,7 @@
 (https://github.com/cloudfoundry-incubator/notifications/blob/master/API.md)  - Implemented
 - [Diego - DEA Redesign](https://drive.google.com/file/d/0BzowTjPNRrlzeHoyeTFoUWlla2M/edit)  - Implemented
    - [Docker images in Diego](https://docs.google.com/a/pivotal.io/document/d/12akzXK4yYU1Jf3YKIf3heDT5taN8qEHMGICJ8SAQxQw/edit#heading=h.gjdgxs)  - Implemented
+   - [Private Docker repositories](https://docs.google.com/document/d/1r5hdlJoShwJzPBDLxxUfxx7tzPBw94-yfenBckaZwBg/edit#heading=h.41bj9vea6pxk) - [cf-thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Private-Docker-repository-support-tp6213.html)
    - See [diego-design-notes](https://github.com/cloudfoundry-incubator/diego-design-notes) for additional diego specs
    - [CF+Diego Components using etcd and Consul](https://docs.google.com/document/d/1spdQ2KGAank7nvgflZWa03zNIMSMxiWG-5mEYleeZf8/edit)  - Implemented
    - [Garden union file system](https://docs.google.com/document/d/1Xid7rYY-RalvWDKr5AQjqEYgwtRn4aGizuarBKq1vS0/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/garden/p1445240669003976))
