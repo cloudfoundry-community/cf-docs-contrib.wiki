@@ -75,6 +75,7 @@ Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://g
 ### CIs
 
 * [Java Buildpack](https://java-experience.ci.springapps.io/pipelines/java-buildpack)
+* [Cf Java Client](https://java-experience.ci.springapps.io/teams/java-experience/pipelines/cf-java-client)
 * [Buildpacks](https://buildpacks.ci.cf-app.com/)
 * [BOSH](https://main.bosh-ci.cf-app.com/)
 * [BOSH CPIs](https://bosh-cpi.ci.cf-app.com/)
