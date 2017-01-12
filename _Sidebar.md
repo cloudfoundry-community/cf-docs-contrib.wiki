@@ -34,7 +34,7 @@
 * [[CF Release dev process]]
 
 ### Roadmap and Trackers
-[Tracker Instructions](http://www.slideshare.net/jambay/intro-to-trackerpresentation061614)
+[Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/)
 
 Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://github.com/cf-tm-bot?tab=repositories)
 
