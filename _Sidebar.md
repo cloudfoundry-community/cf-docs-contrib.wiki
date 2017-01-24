@@ -10,9 +10,9 @@
 * [CAB ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com/public/basic.ics)
 * [PMC HTML Calendar View](https://www.google.com/calendar/embed?src=cloudfoundry.org_8ms13q67p9jjeeilng6dosnu50%40group.calendar.google.com)
 * [PMC ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_8ms13q67p9jjeeilng6dosnu50%40group.calendar.google.com/public/basic.ics)
-* [Cab agenda](https://docs.google.com/document/d/1SCOlAquyUmNM-AQnekCOXiwhLs6gveTxAcduvDcW_xI/edit#)
-* [Cab slack](https://cloudfoundry.slack.com/messages/cab/)
+* CAB: [agenda](https://docs.google.com/document/d/1SCOlAquyUmNM-AQnekCOXiwhLs6gveTxAcduvDcW_xI/edit#), [slack](https://cloudfoundry.slack.com/messages/cab/)
 * [PMC notes](https://github.com/cloudfoundry/pmc-notes/)
+* Cf Extensions: [Agenda](https://docs.google.com/document/d/1RCMHYFQaB1oqdEKev-cVF2Rrr6qqCT9C6RmFFKmUxnI/edit#), [slack](https://cloudfoundry.slack.com/messages/cf-extensions/)
 
 ### Developing CF
 * [[Development Process]]
