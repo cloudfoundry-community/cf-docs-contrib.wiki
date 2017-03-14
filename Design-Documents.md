@@ -43,6 +43,7 @@
       - [container-networking-notes](https://github.com/cloudfoundry-incubator/container-networking-notes/) repo
       - [Evaluating alternative batteries-included SDNs](https://docs.google.com/document/d/1UCsikP57PYFctf0s4v4gD0bLbZfPfXlP7IIKmHqHH9E/edit)
       - [Traffic Identification proposal](https://docs.google.com/document/d/1HebYqg7O3eVA1jgN8Vjn8uhARDtrgTcJyTxNyR8x1Es/edit#) - ([slack thread](https://cloudfoundry.slack.com/archives/container-networking/p1481555418000343))
+      - [App Identity outside CF](https://docs.google.com/document/d/1qc-fqFC4c16lOSdry49k9NfsdotCsnpVssOwSjLheSk/edit#)
 - [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
 - Persistence:
    - [Proposal for Cloud Foundry Persistence](https://docs.google.com/document/d/1A1PVnwB7wdzrWq2ZTjNrDFULlmyTUSsOuWeih8kdUtw/edit?disco=AAAAAixHX1w)
