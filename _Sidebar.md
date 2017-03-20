@@ -33,8 +33,8 @@
 
 ### Roadmap and Trackers
 
-Official project lists at https://www.cloudfoundry.org/projects/
-[Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [step to watch stories](https://www.pivotaltracker.com/blog/project-permissions/)
+Official [project list](https://www.cloudfoundry.org/projects/)
+[Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/)
 
 Roadmaps are reflected in Trackers, github (M)[irrors](https://github.com/cf-tm-bot?tab=repositories) are being deprecated
 
