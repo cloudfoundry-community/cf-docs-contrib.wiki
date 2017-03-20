@@ -32,6 +32,8 @@
 * [[CF Release dev process]]
 
 ### Roadmap and Trackers
+
+Official project lists at https://www.cloudfoundry.org/projects/
 [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [step to watch stories](https://www.pivotaltracker.com/blog/project-permissions/)
 
 Roadmaps are reflected in Trackers, github (M)[irrors](https://github.com/cf-tm-bot?tab=repositories) are being deprecated
@@ -61,13 +63,13 @@ Roadmaps are reflected in Trackers, github (M)[irrors](https://github.com/cf-tm-
 * [CF Lattice](https://www.pivotaltracker.com/n/projects/1183596)
 * [CF Logging and Metrics](https://www.pivotaltracker.com/n/projects/993188)  ([M](https://github.com/cf-tm-bot/loggregator/issues))
 * [CF MEGA (Release Integration)](https://www.pivotaltracker.com/n/projects/1382120) ([M](https://github.com/cf-tm-bot/mega/issues))
+* [CF Mysql ](https://www.pivotaltracker.com/n/projects/969486) ([M](https://github.com/cf-tm-bot/services/issues)) (previous core services)
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
 * [CF Persistence](https://www.pivotaltracker.com/n/projects/1518687)  ([M](https://github.com/cf-tm-bot/persistence/issues))
 * [CF Postgres-release](https://www.pivotaltracker.com/n/projects/1783931) 
 * [CF Runtime OG](https://www.pivotaltracker.com/n/projects/900612)
 * [CF Routing](https://www.pivotaltracker.com/n/projects/1358110) ([M](https://github.com/cf-tm-bot/routing/issues))
 * [CF Routing TCP](https://www.pivotaltracker.com/n/projects/1344794)
-* [CF Services](https://www.pivotaltracker.com/n/projects/969486) ([M](https://github.com/cf-tm-bot/services/issues))
 * [License Finder](https://www.pivotaltracker.com/n/projects/234851)
 
 ### CIs
