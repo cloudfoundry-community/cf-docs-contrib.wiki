@@ -32,9 +32,9 @@
 * [[CF Release dev process]]
 
 ### Roadmap and Trackers
-[Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/)
+[Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [step to watch stories](https://www.pivotaltracker.com/blog/project-permissions/)
 
-Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://github.com/cf-tm-bot?tab=repositories)
+Roadmaps are reflected in Trackers, github (M)[irrors](https://github.com/cf-tm-bot?tab=repositories) are being deprecated
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238) ([M](https://github.com/cf-tm-bot/bosh/issues))
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
@@ -48,11 +48,11 @@ Roadmaps are reflected in Trackers, subscribe to notifs in (M)[irrors](https://g
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938) ([M](https://github.com/cf-tm-bot/cli/issues))
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146) ([M](https://github.com/cf-tm-bot/diego/issues))
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
-* [CF Eclipse] (https://www.pivotaltracker.com/n/projects/1027166)
+* [CF Eclipse](https://www.pivotaltracker.com/n/projects/1027166)
 * [CF Flintstone](https://www.pivotaltracker.com/n/projects/1406862)
 * [CF Foundation](https://www.pivotaltracker.com/n/projects/1151414)
 * [CF Garden](https://www.pivotaltracker.com/n/projects/1158420) ([M](https://github.com/cf-tm-bot/garden/issues))
-* [CF Greenhouse] (https://www.pivotaltracker.com/n/projects/1156164) (windows)
+* [CF Greenhouse](https://www.pivotaltracker.com/n/projects/1156164) (windows)
 * [CF GrootFS](https://www.pivotaltracker.com/n/projects/1661239) (aka Garden RootFs)
 * [CF Identity](https://www.pivotaltracker.com/n/projects/997278) ([M](https://github.com/cf-tm-bot/identity/issues))
 * [CF Infrastructure](https://www.pivotaltracker.com/n/projects/1488988)
