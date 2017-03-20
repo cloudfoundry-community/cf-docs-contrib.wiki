@@ -34,9 +34,8 @@
 ### Roadmap and Trackers
 
 Official [project list](https://www.cloudfoundry.org/projects/)
-[Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/)
 
-Roadmaps are reflected in Trackers, github (M)[irrors](https://github.com/cf-tm-bot?tab=repositories) are being deprecated
+Roadmaps are reflected in Trackers. [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/). Github (M)[irrors](https://github.com/cf-tm-bot?tab=repositories) are being deprecated.
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238) ([M](https://github.com/cf-tm-bot/bosh/issues))
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
