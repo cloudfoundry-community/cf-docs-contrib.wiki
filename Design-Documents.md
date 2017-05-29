@@ -37,6 +37,7 @@
 - Bits and blobstore
    - [Bits Service Proposal](https://docs.google.com/document/d/1kIjBuJJ0ZiJRPzMJW8dtce26jhAHbK7KotY9416YMEI/edit#) - Implemented
    - [Push App-Bits Directly to Bits-Service](https://docs.google.com/document/d/1Wun0SJJlhYZtHmmgYSqY6Inoj48XIMUPfcWUgHGOoeI/edit#heading=h.jt9xhnt7o7n6)
+   - [Workflows of CC to Bits integration](https://docs.google.com/drawings/d/1ByN2QNSln-lYZUHeAZ0y-owD2JtpBvyCp_H8T_hbCLg/edit)
 - Container networking - Started
    - Original [Container networking for applications](https://docs.google.com/document/d/1zQJqIEk4ldHH5iE5zat_oKIK8Ejogkgd_lySpg_oV_s/edit#heading=h.rv9r1vkzpih9) proposal
    - [Container networking vision](https://www.cloudfoundry.org/vision-future-container-networking-cloud-foundry/)
