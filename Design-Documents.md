@@ -53,7 +53,9 @@
       - [Volume Services v2.10](https://docs.google.com/document/d/1aiKQgKLLPFD8vkXXazhAgGzJKW6nRwwWkEJc_xc5tOg/edit#heading=h.a7rgvc5qnl7x)
          - [LDAP integration in nfs-volume-release](https://docs.google.com/document/d/1DLLbCNSRcE4jTcTLQrRWFCIWseXYSAjqlY2Csu0ws18/edit#)
 - [Application autoscaling service](https://docs.google.com/document/d/1HHhj9ZK-trI_VVDR34bwOnWem83UAq5_Pjr9imRTazY/edit#heading=h.rvipb1o68uyt)
-- [Application Releases and Rollback](https://docs.google.com/document/d/1sIViZyeCri2URHAt57YW4n482cBav3b5dOgP6D_vr4A/edit#heading=h.1086xxj7y653) - Not started
+- Application life cycle
+   - [Application Releases and Rollback](https://docs.google.com/document/d/1sIViZyeCri2URHAt57YW4n482cBav3b5dOgP6D_vr4A/edit#heading=h.1086xxj7y653) - HPE suggested Not started ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Application-Releases-and-Rollback-Feature-Narrative-td4815.html#a4819))
+   - [Zero downtime application updates](https://docs.google.com/document/d/116I_mOWjZcPeIbUvvsh-jAcwpoE_mGPD_SkCel5xXuU/edit#heading=h.ah2mu674txs8) ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Platform-support-zero-downtime-deployments-td6659.html))
 - Security
    - [Proposed approach for installing trusted system certificates in containers](https://docs.google.com/document/d/1csNcaP8dqq6RALCfCOCuOg00uPPlaL8OcD45R9oPor4/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/buildpacks/p1464208781001020))
    - [Instance Identity Credentials](https://docs.google.com/document/d/1OWrqaNEQkl8VXd8r3W6GgDEXxd3sXw5C-20dAu76HOk/edit#)
