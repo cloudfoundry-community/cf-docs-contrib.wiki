@@ -105,6 +105,7 @@
       - [Route Services as Forwarding Proxy](https://docs.google.com/document/d/1YYusMwGlAz91Mcd6gjZYiV_igkeAHRL-XedJPr10BZ8/edit)
 - [TCP Routing](https://docs.google.com/document/d/1PZE_ieAZLew6nUKIB1eaNtDWRrZt57ffqwXch0K6lVw/edit?usp=sharing) - 
 - [Enhanced load-balancing](https://docs.google.com/document/d/1EKzq7Bh0_7e8iwT8ikjlLMvq7prEyuBFysWCLSolBnY/edit?usp=sharing)
+- [Route integrity](https://docs.google.com/document/d/1zkPVGNnBX18rWdOpinIEtRxte3kwpVhIyS9_WM3ITqM/edit#heading=h.njcysl3usun) (Increasing Availability of Applications and the Platform Management plane during Failures with Route Registration)
 
 
 ### Services
