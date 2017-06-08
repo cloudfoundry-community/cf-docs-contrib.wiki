@@ -119,6 +119,7 @@
 - [User-managed (Private) Service Brokers](https://docs.google.com/document/d/1azArNcDtOjiq5wHx0BCS3OABfJf1PufPmc0OqfkFq7c/edit?usp=sharing) - In progress [details](https://www.pivotaltracker.com/epic/show/1958398)
 - [Service Broker User delegation during provisionning](https://docs.google.com/document/d/1DoAbJa_YiGIJbOZ_zPzakh7sc4TB9Tmadq41cfSX0dw/edit?usp=sharing) ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-service-broker-user-delegation-beyond-service-dashboard-tt2658.html))- Not started
 - [Reducing state in service brokers](https://docs.google.com/document/d/1QzrG3d9-RgB7v5W44jnwgDuQWgqqPosASyCunLwfYF0/edit)
+- Kubo: [Kubernetes on bosh](https://docs.google.com/document/d/1ZOFD5nBQC_vh9CmKHOGT7ugtNaJQ1t03jkLVsyDOH6k/edit#) [slides](https://docs.google.com/presentation/d/1z-qGCcHLlPpz5LtS0TOcvBZIK4hUQ4GhB-jjQyHEF3c/edit#slide=id.g1d413a0051_0_13) cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Incubation-Proposal-Kubo-Kubernetes-on-BOSH-td6856.html)  ] Started 
 
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposal
