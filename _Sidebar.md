@@ -14,7 +14,7 @@
 
 ### Developing CF
 * [[Development Process]]
-* [Mailing Lists and Slack](Mailing Lists)
+* [Mailing Lists and Slack](Mailing-Lists)
 * [CI and the Commit Pipeline](http://git_pipeline.cfapps.io/)
 * [Contributing Code or Docs](https://github.com/cloudfoundry/cf-release/blob/master/CONTRIBUTING.md)
 * [Contribution Standards](https://docs.google.com/a/pivotal.io/document/d/10Xs5DFUgwRLJ6mWWA8ct9TnNvwzDwn36-PvNrGZa80A/edit)
@@ -33,9 +33,9 @@
 
 ### Roadmap and Trackers
 
-Official [project list](https://www.cloudfoundry.org/projects/)
+See CFF official [project list](https://www.cloudfoundry.org/projects/).
 
-Roadmaps are reflected in Trackers. [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/). 
+Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/). Here is a flat list of all trackers:
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238)
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
