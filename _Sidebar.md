@@ -78,6 +78,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [BOSH CPIs](https://bosh-cpi.ci.cf-app.com/)
 * [Cf Java Client](https://java-experience.ci.springapps.io/teams/java-experience/pipelines/cf-java-client)
 * [Java Buildpack](https://java-experience.ci.springapps.io/pipelines/java-buildpack)
+* [Loggregator](https://loggregator.ci.cf-app.com/)
 * [Persistence](http://persi.ci.cf-app.com/)
 * [Runtime](https://runtime.ci.cf-app.com/) ([repo](https://github.com/cloudfoundry/runtime-ci))
 
