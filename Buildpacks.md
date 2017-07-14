@@ -43,6 +43,8 @@
     * does not support Python 3.
 * https://github.com/ihuston/python-conda-buildpack
     * Python buildpack which uses [conda](http://conda.pydata.org) for binary package management. Useful for apps using the [PyData stack](http://pydata.org/downloads/).
+* https://github.com/ihuston/ipython-notebook-buildpack
+    * Ipython-notebook-buildpack is a Cloud Foundry buildpack for exposing IPython Notebook files.
 * Not maintained as it's not required to support Strongloop any more. https://github.com/strongloop/dist-paas-buildpack
 * https://github.com/friism/heroku-buildpack-mono 
     * with sample app that compiles during staging https://github.com/jbayer/nancy-demo-hosting-self
