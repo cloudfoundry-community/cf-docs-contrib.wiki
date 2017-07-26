@@ -75,6 +75,7 @@
 - [Security logging](https://docs.google.com/document/d/1Prll_cEfWZwENJ53_AeGfVm2Ct_acPcraMsCHs1LWeQ/edit?usp=sharing) - Done - [Epic](https://www.pivotaltracker.com/epic/show/2417461)
 - [Tagged metrics](https://docs.google.com/document/d/1tXLmq2yzMRnehKIrHI_LoLqw9TgRxWOL82yZooMJ65k/edit#)
 - [Application metrics forwarding](https://docs.google.com/document/d/1hjMO3plNBDwtqCgVIYsayhCcl0k-H0Hzvaaam4SSkto/edit#) - (cf-dev [thread](https://lists.cloudfoundry.org/archives/list/cf-dev@lists.cloudfoundry.org/thread/TZTZZF4PRZF36NUUBHPQMQUHEURANRQS/) )
+- [Loggregator Health Check Nozzle](https://docs.google.com/document/d/1rqlSDssaNk7B9TUmHhjUsn1-FeUNX8odslc-T_3ixck/edit)
 
 ### Buildpack life cycle - In progress [Epic](https://www.pivotaltracker.com/n/projects/993188/epics/2362529)
 
