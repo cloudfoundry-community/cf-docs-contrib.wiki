@@ -10,4 +10,5 @@
 * [Mongo-express](https://github.com/Orange-OpenSource/mongo-express) - Web interface to administrate mongo database
 * [Libreboard](https://github.com/ArthurHlt/libreboard-cf/releases) - *kanban* board that let you organize things in cards, and cards in lists
 
+See also [100-day Challenge](https://www.cloudfoundry.org/author/cfgrjp/) blog series from Japan CloudFoundry group that ported many 3rd party applications to cloudfoundry.
 
