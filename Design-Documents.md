@@ -129,6 +129,7 @@
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposal
 - [[Service Discovery in BOSH releases]] (2012)
+- [BOSH Bootloader for Operators](https://docs.google.com/document/d/1tEOXm8K2eVpy1qTi1i4YWGrO6AXhjPl3No-UyPeLZv8/edit#)
 
 ### Command Line Interface
 - [`cf help` redesign](https://docs.google.com/spreadsheets/d/1YasoPyhuajxcecV0QuFAtvnscR0ZZ1_vterDVXY8qDM/edit?usp=sharing) (June-July 2016)
