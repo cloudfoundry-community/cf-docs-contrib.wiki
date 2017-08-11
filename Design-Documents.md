@@ -9,7 +9,7 @@
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - Deployment and operations:
    - [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Started
-   - [Support for split deployments in cf-deployment](https://docs.google.com/document/d/1l4v7ocYph_Al20j6TVF6ylRrUKyFH9hSwxxSbIcZ0wM/edit#heading=h.4o5dyhtmsd2i)
+   - [Support for split deployments in cf-deployment](https://docs.google.com/document/d/1l4v7ocYph_Al20j6TVF6ylRrUKyFH9hSwxxSbIcZ0wM/edit#heading=h.4o5dyhtmsd2i) - (cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-split-deployments-in-cf-deployment-td7524.html))
 - [Organization Blacklisting for Public Service Plans in CloudFoundry](https://docs.google.com/document/d/1AJ5R38Agacrhse4pI9dA0-ix5XFyLu5Mz5oDp1FQBiU/edit) - Implemented ([doc](http://docs.cloudfoundry.org/services/access-control.html))
 - Placement and isolation 
     - [App Placement and High Availability Placement Pools](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - Old, the latest on this proposal is now in Elastic Clusters listed below
@@ -34,6 +34,7 @@
    - [CF+Diego Components using etcd and Consul](https://docs.google.com/document/d/1spdQ2KGAank7nvgflZWa03zNIMSMxiWG-5mEYleeZf8/edit)  - Implemented
    - [Garden union file system](https://docs.google.com/document/d/1Xid7rYY-RalvWDKr5AQjqEYgwtRn4aGizuarBKq1vS0/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/garden/p1445240669003976))
    - [Droplets & rootfs as OCI images](https://docs.google.com/document/d/16_dnhUW3CmM4KV6HDJlGuBfTl-RL2oUee7n028Lhojs/edit#) - Starting
+   - [Diego Cell API](https://docs.google.com/document/d/1NN49qJYdjgW0Yz_sAo-JCXs22AU9zsAorFtwI94KhYQ) - ([Slack thread](https://cloudfoundry.slack.com/archives/communal-garden/p1461265658000235))
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)  - Implemented
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)  - Implemented
 - Bits and blobstore
@@ -63,7 +64,7 @@
 - Security
    - [Proposed approach for installing trusted system certificates in containers](https://docs.google.com/document/d/1csNcaP8dqq6RALCfCOCuOg00uPPlaL8OcD45R9oPor4/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/buildpacks/p1464208781001020))
    - [Instance Identity Credentials](https://docs.google.com/document/d/1OWrqaNEQkl8VXd8r3W6GgDEXxd3sXw5C-20dAu76HOk/edit#)
-- [Diego Cell API](https://docs.google.com/document/d/1NN49qJYdjgW0Yz_sAo-JCXs22AU9zsAorFtwI94KhYQ) - ([Slack thread](https://cloudfoundry.slack.com/archives/communal-garden/p1461265658000235))
+
 
 
 ### Logging
