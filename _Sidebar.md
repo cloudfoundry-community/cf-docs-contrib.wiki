@@ -89,6 +89,8 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [Routing](https://cf-routing.ci.cf-app.com/)
 * [Runtime](https://runtime.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry/runtime-ci)
 
+Maybe other CIs hosted on cf-app.com are [mentioned in slack](https://cloudfoundry.slack.com/messages/C0FAEKGUQ/search/cf-app.com/) ?
+
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
 * [[Deploying from Travis CI|http://docs.travis-ci.com/user/deployment/cloudfoundry/]]
