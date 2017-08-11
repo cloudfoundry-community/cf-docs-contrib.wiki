@@ -78,7 +78,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [BOSH](https://main.bosh-ci.cf-app.com/)
 * [BOSH CPIs](https://bosh-cpi.ci.cf-app.com/)
 * [Cf Java Client](https://java-experience.ci.springapps.io/teams/java-experience/pipelines/cf-java-client)
-* [Core services (mysql) ](https://core-services.ci.cf-app.com/)
+* [Core services (mysql) ](https://core-services.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry-incubator/cf-mysql-ci)
 * [Garden](https://garden.ci.cf-app.com/teams/main/pipelines/main)
 * [Grootfs](https://grootfs.ci.cf-app.com/teams/main/pipelines/grootfs)
 * [Infra/tools](https://wings.concourse.ci/teams/cf-infrastructure/pipelines/bosh-bootloader)
@@ -87,7 +87,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [Persistence](http://persi.ci.cf-app.com/)
 * [Release integration](https://release-integration.ci.cf-app.com/)
 * [Routing](https://cf-routing.ci.cf-app.com/)
-* [Runtime](https://runtime.ci.cf-app.com/) ([repo](https://github.com/cloudfoundry/runtime-ci))
+* [Runtime](https://runtime.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry/runtime-ci)
 
 ### Using CF
 * [[List of Buildpacks|Buildpacks]]
