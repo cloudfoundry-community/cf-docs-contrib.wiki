@@ -66,7 +66,9 @@
    - [Zero downtime application updates](https://docs.google.com/document/d/116I_mOWjZcPeIbUvvsh-jAcwpoE_mGPD_SkCel5xXuU/edit#heading=h.ah2mu674txs8) ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Platform-support-zero-downtime-deployments-td6659.html))
 - Security
    - [Proposed approach for installing trusted system certificates in containers](https://docs.google.com/document/d/1csNcaP8dqq6RALCfCOCuOg00uPPlaL8OcD45R9oPor4/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/buildpacks/p1464208781001020))
-   - [Instance Identity Credentials](https://docs.google.com/document/d/1OWrqaNEQkl8VXd8r3W6GgDEXxd3sXw5C-20dAu76HOk/edit#)
+   - [Instance Identity Credentials](https://docs.google.com/document/d/1OWrqaNEQkl8VXd8r3W6GgDEXxd3sXw5C-20dAu76HOk/edit#) - done
+   - [Credhub product summary](https://docs.google.com/document/d/1iG28J2Lm8RY3BXCZqqNWO7v-G1ppcdK8cizlhbN_o4g/edit?usp=sharing)
+   - [Securing Service Instance Credentials](https://docs.google.com/document/d/1Sp7gNqyOyJgsaMUIGde6BCvSiqwvSQQK9PNdZycIBnM/edit#) (in credhub) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Feature-Proposal-Securing-Service-Instance-Credentials-tp7902.html)
 - [CF Permissions](https://docs.google.com/document/d/1PqPaZYvdsKzg-RuEerKypP4vPItk5iB0Q-rpFt8qugo/edit#) incubation team
 
 
