@@ -35,6 +35,7 @@
    - [Garden union file system](https://docs.google.com/document/d/1Xid7rYY-RalvWDKr5AQjqEYgwtRn4aGizuarBKq1vS0/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/garden/p1445240669003976))
    - [Droplets & rootfs as OCI images](https://docs.google.com/document/d/16_dnhUW3CmM4KV6HDJlGuBfTl-RL2oUee7n028Lhojs/edit#) - Starting
    - [Diego Cell API](https://docs.google.com/document/d/1NN49qJYdjgW0Yz_sAo-JCXs22AU9zsAorFtwI94KhYQ) - ([Slack thread](https://cloudfoundry.slack.com/archives/communal-garden/p1461265658000235))
+   - [Garden Pos inception](https://docs.google.com/document/d/1KnGH6TdbU8_7__iFQZtacatr22DqBiQf4maKUsZzYgU/edit#)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)  - Implemented
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)  - Implemented
 - Bits and blobstore
