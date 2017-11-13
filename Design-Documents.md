@@ -52,7 +52,6 @@
       - [Converging on logging for ASGs and container networking](https://docs.google.com/document/d/1Gh_Z0NNg3VhrMnJpW_I6JpgNyFw-3vq0smnRZClP3i4/edit?usp=sharing)
       - [Silk design notes](https://docs.google.com/document/d/1jPHyJCgN8whknebc9Hz8McMo9KwxEpv2F4PX6lEDMog/edit#heading=h.we5ivtaryz3z) and [Silk FAQ](https://docs.google.com/document/d/1jsipqT8wYe0I8-qpqG43aXDqnxpeNPqS9JeVNEmi2k0/edit#heading=h.dtqdorrp9f88)
       - [Polyglot service discovery](https://docs.google.com/document/d/1Kix6QzXn8Q2Rbgdl97S4E6xsHUTSfKUQJKrBv7JzAVc/edit#)
-
 - [Support of tasks](https://docs.google.com/document/d/1CCHDUa2UWRjXkxEdksX4M9BGQ8hBqiMys46wxeF5XE4/edit#heading=h.adroscawmfc1)
 - Persistence:
    - [Proposal for Cloud Foundry Persistence](https://docs.google.com/document/d/1A1PVnwB7wdzrWq2ZTjNrDFULlmyTUSsOuWeih8kdUtw/edit?disco=AAAAAixHX1w)
