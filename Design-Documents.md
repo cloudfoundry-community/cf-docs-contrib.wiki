@@ -24,8 +24,7 @@
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM) - Implemented ([docs](http://docs.cloudfoundry.org/adminguide/app-sec-groups.html))
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/pivotal.io/document/d/14GadHWivndeC-iyP-dChUPXbfptPCg5Sl7inD97jimc/edit#heading=h.ua3g628t91zg) - Implemented
 - [Performance Acceptance Testing Suite](https://docs.google.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit?usp=sharing)
-- [Notifications Component]
-(https://github.com/cloudfoundry-incubator/notifications/blob/master/API.md)  - Implemented
+- [Notifications Component](https://github.com/cloudfoundry-incubator/notifications/blob/master/API.md)  - Implemented
 - [Diego - DEA Redesign](https://drive.google.com/file/d/0BzowTjPNRrlzeHoyeTFoUWlla2M/edit)  - Implemented
    - [Docker images in Diego](https://docs.google.com/a/pivotal.io/document/d/12akzXK4yYU1Jf3YKIf3heDT5taN8qEHMGICJ8SAQxQw/edit#heading=h.gjdgxs)  - Implemented
    - [Private Docker repositories](https://docs.google.com/document/d/1r5hdlJoShwJzPBDLxxUfxx7tzPBw94-yfenBckaZwBg/edit#heading=h.41bj9vea6pxk) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Private-Docker-repository-support-tp6213.html)
