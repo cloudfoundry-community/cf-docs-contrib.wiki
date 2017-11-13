@@ -86,7 +86,11 @@
 - [Loggregator Health Check Nozzle](https://docs.google.com/document/d/1rqlSDssaNk7B9TUmHhjUsn1-FeUNX8odslc-T_3ixck/edit)
 - [Scalable syslog](https://docs.google.com/document/d/1B31BWuPVGYIbQaEVfFhmTmp8_5t8RwGGHY_4q4unojI/edit#heading=h.qd5b0aiq5bbv) - Implemented - (cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Loggregator-Architecture-Change-Independently-Scalable-Syslog-td6409.html))
 - [Application metrics forwarding](https://docs.google.com/document/d/1hjMO3plNBDwtqCgVIYsayhCcl0k-H0Hzvaaam4SSkto/edit#) - (cf-dev [thread](https://lists.cloudfoundry.org/archives/list/cf-dev@lists.cloudfoundry.org/thread/TZTZZF4PRZF36NUUBHPQMQUHEURANRQS/) )
-- [Developer Segemented Firehose - Dedicated Service Instance Metrics and Logs for Developers](https://docs.google.com/document/d/1z5aVaUn0J3sG3q5tGB1viDxAF70HZ1BYnF9vUe-c0j4/edit#) (cf-dev [thread](https://lists.cloudfoundry.org/archives/list/cf-dev@lists.cloudfoundry.org/thread/TZTZZF4PRZF36NUUBHPQMQUHEURANRQS/) )
+- Firehose refinements:
+   - [Developer Segmented Firehose - Dedicated Service Instance Metrics and Logs for Developers](https://docs.google.com/document/d/1z5aVaUn0J3sG3q5tGB1viDxAF70HZ1BYnF9vUe-c0j4/edit#) (cf-dev [thread](https://lists.cloudfoundry.org/archives/list/cf-dev@lists.cloudfoundry.org/thread/TZTZZF4PRZF36NUUBHPQMQUHEURANRQS/) ) - Variation [Nozzle as a service ](https://docs.google.com/document/d/12VqZrx_ltZHVMv0AFB3jloYBFbNtVhLDhVDHXtaWxXA/edit#)
+   - [Specified Selector Subscription Model and Reference Model](https://docs.google.com/document/d/1vr4vtmlCS0HxyO2AtCcpnv8fFCteIjDf6UJbtMU-_oA/edit) in V2 API ( [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Loggregator-V2-API-is-GA-for-Ingress-td8064.html))
+- [noisy neighbor measurements improvements](https://docs.google.com/document/d/19CI185yhEAD4wcdHoYTLJQZFkBhWZ4c17yBMxJ4yT-U/edit) ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-New-Loggregator-Feature-Proposals-td8118.html))
+- [improved persistence architecture feature proposal](https://docs.google.com/document/d/1yhfl0EB_MkHkh4JdRZXGeQMx_BDMCuB-SpPuSrD3VOU/edit) (recent log par app caching,  [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-New-Loggregator-Feature-Proposals-td8118.html)))
 
 ### Buildpack life cycle - In progress [Epic](https://www.pivotaltracker.com/n/projects/993188/epics/2362529)
 
