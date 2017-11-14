@@ -66,12 +66,14 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [CF MEGA (Release Integration)](https://www.pivotaltracker.com/n/projects/1382120)
 * [CF Mysql ](https://www.pivotaltracker.com/n/projects/969486) (core services)
 * [CF Notifications](https://www.pivotaltracker.com/n/projects/1107230)
+* [CF Permissions](https://www.pivotaltracker.com/n/projects/2107507)
 * [CF Persistence](https://www.pivotaltracker.com/n/projects/1518687)
 * [CF Postgres-release](https://www.pivotaltracker.com/n/projects/1783931) 
 * [CF Runtime OG](https://www.pivotaltracker.com/n/projects/900612)
 * [CF Routing](https://www.pivotaltracker.com/n/projects/1358110)
 * [CF Routing TCP](https://www.pivotaltracker.com/n/projects/1344794)
 * [CF services API](https://www.pivotaltracker.com/projects/2105761)
+* [Kubo](https://www.pivotaltracker.com/n/projects/2093412)
 * [License Finder](https://www.pivotaltracker.com/n/projects/234851)
 
 ### CIs
