@@ -124,6 +124,7 @@
 - [Enhanced load-balancing](https://docs.google.com/document/d/1EKzq7Bh0_7e8iwT8ikjlLMvq7prEyuBFysWCLSolBnY/edit?usp=sharing)
 - [Route integrity](https://docs.google.com/document/d/1zkPVGNnBX18rWdOpinIEtRxte3kwpVhIyS9_WM3ITqM/edit#heading=h.njcysl3usun) (Increasing Availability of Applications and the Platform Management plane during Failures with Route Registration)
 - [Mutual TLS between external clients and apps in CF](https://docs.google.com/document/d/1S9NEuKyxzwI0Rn_-uLxnRQ6KFKwUm59Ot1ZYcK30XUo/edit#heading=h.ajo4szn489w5) - Starting
+- [Technical Design for New Routing Control Plane](https://docs.google.com/document/d/1VldkvgWPUh13o5RCNjSvzoPFhbY9BtLqBDdk2k0z9fw/edit) leveraging Istio. - Started
 
 
 ### Services
@@ -160,6 +161,10 @@
 - [Revocable tokens](https://docs.google.com/document/d/1tWg5aNGyvibofavHNim6NJvhfcsNt2e1StrVfURI_Ww/edit)
 - [Machine Authentication using UAA](https://docs.google.com/document/d/1_wZMVk-Ir9WAjin606CGaWehAjj3MX1ytS00bXlK2gs/edit#)
 - [Invitations API](https://docs.google.com/document/d/1271CEgnj-uD2sSm6tYr0cCJy-F6jDuV1vxplAWufYnc/edit?ts=570302b1)
+
+### CF Container Runtime
+
+
 
 ### Misc other reference technical docs (e.g. not yet in official docs)
 
