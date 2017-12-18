@@ -163,8 +163,11 @@
 - [Invitations API](https://docs.google.com/document/d/1271CEgnj-uD2sSm6tYr0cCJy-F6jDuV1vxplAWufYnc/edit?ts=570302b1)
 
 ### CF Container Runtime
-
-
+* [cf-bosh@](http://cf-bosh.70367.x6.nabble.com/cf-bosh-Cloud-Foundry-and-Kubernetes-Integration-Efforts-tp2401.html) thread
+   * [Cloud Foundry/Kubernetes Integration Scenarios](https://docs.google.com/document/d/11L8YQGeBwxZJ5cHbtNnY4j3BpJSiCvTrj38O-XZ2-0I/edit?usp=sharing)
+   * [Cloud Foundry Orchestrator Provider Interface](https://docs.google.com/document/d/1WtgHdgz8UEt4Mfem5bPgGnXREUAG4v-WSLpc_GrMkBA/edit#heading=h.mk8p8l95zout)
+      * [Open Service Broker Catalog](https://docs.google.com/document/d/1jmcvqsz8I724Zqp-cm4KJWloHNtwPjgIeMC_PgA08rg/edit)
+   * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
 
 ### Misc other reference technical docs (e.g. not yet in official docs)
 
