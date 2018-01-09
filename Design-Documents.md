@@ -72,7 +72,7 @@
 
 
 
-### Logging
+### Logging (see also [loggregator project board](https://github.com/cloudfoundry/loggregator-release/projects/1))
 - [Application Logging with Loggregator](https://docs.google.com/a/pivotal.io/document/d/1MrIAia4QRDSQH0lPwxRB9_ChNVIhB-ZrSnSE3AivQVw/edit)  - Implemented
 - [Go Runtime instrumentation](https://docs.google.com/document/d/1fqw4GeQ1LEZXpYSbG9m9ganXxt9xYwfzSULOfgjZ2R8/edit)  - Implemented
 - [Metrics Architectural Direction](https://docs.google.com/document/d/1t04YnszHbCR0a9uxtyWHm3WWKLJwuDmQDjiRFK4-D-c/edit?usp=sharing) (gone)
@@ -91,6 +91,7 @@
    - [Specified Selector Subscription Model and Reference Model](https://docs.google.com/document/d/1vr4vtmlCS0HxyO2AtCcpnv8fFCteIjDf6UJbtMU-_oA/edit) in V2 API ( [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Loggregator-V2-API-is-GA-for-Ingress-td8064.html))
 - [noisy neighbor measurements improvements](https://docs.google.com/document/d/19CI185yhEAD4wcdHoYTLJQZFkBhWZ4c17yBMxJ4yT-U/edit) ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-New-Loggregator-Feature-Proposals-td8118.html))
 - [improved persistence architecture feature proposal](https://docs.google.com/document/d/1yhfl0EB_MkHkh4JdRZXGeQMx_BDMCuB-SpPuSrD3VOU/edit) (recent log par app caching,  [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-New-Loggregator-Feature-Proposals-td8118.html)))
+- [Proposal for PMC Incubation of Unified Logging](https://docs.google.com/document/d/1ISmtxrLW8svIRwzw0je4OH1cOEY3va3E-z45_pfgKBM/edit#)
 
 ### Buildpack life cycle - In progress [Epic](https://www.pivotaltracker.com/n/projects/993188/epics/2362529)
 
