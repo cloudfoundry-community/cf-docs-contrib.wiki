@@ -1,4 +1,4 @@
-### Runtime
+### Application Runtime
 
 - [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Not started
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
@@ -110,6 +110,9 @@
 - [Buildpack-related meta-data](https://docs.google.com/document/d/1k7WFhnig2qVg5chLztFerGhUU5KCkOfQRczcxcVkhbg/edit) - Orange proposed - Not started
 - [Private stacks](https://docs.google.com/document/d/1_540iCJlMWQw7q4-JZHKYY_Pk3fmhcJk-vurAM4DcZQ/edit#heading=h.3mvajqhddg1n) - (Proposed by NTT, [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-of-Private-Stacks-Stacks-for-limited-users-Re-Private-Stacks-Stacks-for-limited-user-tt6039.html))
 
+### CLI
+
+- [Value Substitution in App Manifest Proposal](https://docs.google.com/document/d/1yax7Hjw_YJiKwh2aAwY3r-BtuDpJvoUaPvQ7B3sTju4/edit#)
 
 ### Routing
 - [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
