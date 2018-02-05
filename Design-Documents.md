@@ -36,6 +36,7 @@
    - [Diego Cell API](https://docs.google.com/document/d/1NN49qJYdjgW0Yz_sAo-JCXs22AU9zsAorFtwI94KhYQ) - ([Slack thread](https://cloudfoundry.slack.com/archives/communal-garden/p1461265658000235))
    - [Garden Pods inception](https://docs.google.com/document/d/1KnGH6TdbU8_7__iFQZtacatr22DqBiQf4maKUsZzYgU/edit#)
    - [Diego 2.0 breaking changes](https://docs.google.com/document/d/19RPbphzK6osx6gA_L-V8Q-ggZD5JpUy3xhkK3KconpU/edit) (cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-breaking-changes-in-Diego-v2-0-tp8257.html))
+   - [Use Containerd to run containers in Garden-RunC](https://docs.google.com/document/d/11hFXFPAz4yHtphYQArmhAqw5nD4KgMVmXRWIrE2D7Ko/edit#heading=h.kvslhkygykgw)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)  - Implemented
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)  - Implemented
 - Bits and blobstore
