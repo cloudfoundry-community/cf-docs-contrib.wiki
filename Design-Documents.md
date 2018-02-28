@@ -131,6 +131,7 @@
 - [Route integrity](https://docs.google.com/document/d/1zkPVGNnBX18rWdOpinIEtRxte3kwpVhIyS9_WM3ITqM/edit#heading=h.njcysl3usun) (Increasing Availability of Applications and the Platform Management plane during Failures with Route Registration)
 - [Mutual TLS between external clients and apps in CF](https://docs.google.com/document/d/1S9NEuKyxzwI0Rn_-uLxnRQ6KFKwUm59Ot1ZYcK30XUo/edit#heading=h.ajo4szn489w5) - [Complete](https://www.pivotaltracker.com/n/projects/1358110/stories/149335203)
 - [Technical Design for New Routing Control Plane](https://docs.google.com/document/d/1VldkvgWPUh13o5RCNjSvzoPFhbY9BtLqBDdk2k0z9fw/edit) leveraging Istio. - Started
+- [Cloud Foundry Integration with Istio Pilot and Envoy](https://docs.google.com/document/d/1LgLY0g39fzpg1_4zTckbH1mOuuSKGvYwp2tkakoe9ys/edit#) - Started
 
 
 ### Services
@@ -167,6 +168,7 @@
 - [Revocable tokens](https://docs.google.com/document/d/1tWg5aNGyvibofavHNim6NJvhfcsNt2e1StrVfURI_Ww/edit)
 - [Machine Authentication using UAA](https://docs.google.com/document/d/1_wZMVk-Ir9WAjin606CGaWehAjj3MX1ytS00bXlK2gs/edit#)
 - [Invitations API](https://docs.google.com/document/d/1271CEgnj-uD2sSm6tYr0cCJy-F6jDuV1vxplAWufYnc/edit?ts=570302b1)
+- [UAA integration with Kubernetes & Istio](https://docs.google.com/document/d/1rE1CeMS6JD--O3bUyjVIA5JKrz8yfj4upgtoeKrH4ZA/edit) - Started
 
 ### CF Container Runtime
 * [cf-bosh@](http://cf-bosh.70367.x6.nabble.com/cf-bosh-Cloud-Foundry-and-Kubernetes-Integration-Efforts-tp2401.html) thread
