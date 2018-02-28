@@ -182,3 +182,4 @@
 - [Nats message flow reference](https://docs.google.com/document/d/1PHXRc0QAXYPbh88Nu5o60wlsuIddEJhAxiAmiq7NgKk/edit)
 - [Metrics list transient reference](https://docs.google.com/spreadsheets/d/176yIaJChXEmvm-CjybmwopdRGQfDGrSzo3J_Mx8mMnk/edit#gid=1330384068)
 - [Import-Path Service for Cloud Foundry Golang Repositories](https://docs.google.com/document/d/1iaucrX9V5NEDDrZYW8ooU68PFHQGMphMn_Dlsoya7WQ/edit#heading=h.bc2ghr8joeg9)
+- [Word and Phrase List: Public Facing](https://docs.google.com/spreadsheets/d/1y-OI7LRZrVWRbs-ZplxFhNWRETAqFSSd9CpDPAu93W0/edit#gid=0) - Glossary/vocabulary used in documentation (Dos and don'ts)
