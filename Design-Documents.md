@@ -71,7 +71,7 @@
    - [Credhub product summary](https://docs.google.com/document/d/1iG28J2Lm8RY3BXCZqqNWO7v-G1ppcdK8cizlhbN_o4g/edit?usp=sharing)
    - [Securing Service Instance Credentials](https://docs.google.com/document/d/1Sp7gNqyOyJgsaMUIGde6BCvSiqwvSQQK9PNdZycIBnM/edit#) (in credhub) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Feature-Proposal-Securing-Service-Instance-Credentials-tp7902.html)
 - [CF Permissions](https://docs.google.com/document/d/1PqPaZYvdsKzg-RuEerKypP4vPItk5iB0Q-rpFt8qugo/edit#) incubation team
-- [CF Dev](https://docs.google.com/document/d/1nyKGaS9HDs7jcL2VMI9NRxFP1NPO4Xc1RDhzJT939o0/edit) local Bosh/CF/Service deployment - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-Incubation-in-the-Extensions-PMC-CF-Dev-tp8392.html) thread.
+- [CF Dev](https://docs.google.com/document/d/1QBTstRXN-1MmINZr1b1G5K6cM6bptQRvsafg_nyP8I8/edit#) local Bosh/CF/Service deployment - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-Incubation-in-the-Extensions-PMC-CF-Dev-tp8392.html) thread.
    - [CF Dev Telemetry](https://docs.google.com/document/d/1nyKGaS9HDs7jcL2VMI9NRxFP1NPO4Xc1RDhzJT939o0/edit)
 
 
