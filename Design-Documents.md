@@ -20,6 +20,7 @@
    - [Isolation segments](https://docs.google.com/document/d/1JPjKxo0JT5rqKZV1XtpydL6ehlyKIk7ipNWMCz2xyKE/edit) - Started
       - [Routing for Isolation Segments](https://docs.google.com/document/d/1FFW8YwKeBK1DuSXFHH_wxGpSZpOpkPN5yOUB-03whsI/edit#heading=h.pho1q7ub9qvs) - Started
       - [V3 CC API adaptions for Isolation segments](https://docs.google.com/document/d/1QhAXY8bpwVv0e2vlbslcStFjbS1JK1G-xv8QHW8dBn8/edit)
+      - [Loggregator Isolation](https://docs.google.com/document/d/1w_j6pf9v-lobXEfUmOYWKTyCtRLmKsOayVRfS2kZQPs/edit#heading=h.h4kd8w9hjl6t) - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Feature-Narrative-Isolated-Loggregator-Components-td8484.html) thread
 - [CF Java client 2.0 redesign](https://docs.google.com/document/d/1Ui-67dBPYoADltErL80xXYEr_INPqdNJG9Va4gPBM-I/edit#heading=h.7gypq7vjwrk2) - Started
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM) - Implemented ([docs](http://docs.cloudfoundry.org/adminguide/app-sec-groups.html))
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/pivotal.io/document/d/14GadHWivndeC-iyP-dChUPXbfptPCg5Sl7inD97jimc/edit#heading=h.ua3g628t91zg) - Implemented
