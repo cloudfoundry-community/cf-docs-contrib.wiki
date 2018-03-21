@@ -98,6 +98,7 @@
 - [noisy neighbor measurements improvements](https://docs.google.com/document/d/19CI185yhEAD4wcdHoYTLJQZFkBhWZ4c17yBMxJ4yT-U/edit) ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-New-Loggregator-Feature-Proposals-td8118.html))
 - [improved persistence architecture feature proposal](https://docs.google.com/document/d/1yhfl0EB_MkHkh4JdRZXGeQMx_BDMCuB-SpPuSrD3VOU/edit) (recent log par app caching,  [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-New-Loggregator-Feature-Proposals-td8118.html)))
 - [Proposal for PMC Incubation of Unified Logging](https://docs.google.com/document/d/1ISmtxrLW8svIRwzw0je4OH1cOEY3va3E-z45_pfgKBM/edit#)
+- [Loggregator Isolation](https://docs.google.com/document/d/1w_j6pf9v-lobXEfUmOYWKTyCtRLmKsOayVRfS2kZQPs/edit#heading=h.h4kd8w9hjl6t) - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Feature-Narrative-Isolated-
 
 ### Buildpack life cycle - In progress [Epic](https://www.pivotaltracker.com/n/projects/993188/epics/2362529)
 
