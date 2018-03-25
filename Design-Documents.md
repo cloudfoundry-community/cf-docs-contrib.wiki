@@ -76,6 +76,7 @@
 - [CF Dev](https://docs.google.com/document/d/1QBTstRXN-1MmINZr1b1G5K6cM6bptQRvsafg_nyP8I8/edit#) local Bosh/CF/Service deployment - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-Incubation-in-the-Extensions-PMC-CF-Dev-tp8392.html) thread.
    - [CF Dev Telemetry](https://docs.google.com/document/d/1nyKGaS9HDs7jcL2VMI9NRxFP1NPO4Xc1RDhzJT939o0/edit)
 - [Egress Policies with Service Brokers](https://docs.google.com/document/d/1Irnjmu4gWrWjqF196xnl6IxZjH6Vif0NT9Mn6QuRjpg/edit?usp=sharing) - Cf-dev@ [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Automating-Security-Groups-and-Brokered-Services-td8456.html)
+- [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
 
 
 ### Logging (see also [loggregator project board](https://github.com/cloudfoundry/loggregator-release/projects/1))
