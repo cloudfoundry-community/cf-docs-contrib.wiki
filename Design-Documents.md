@@ -189,9 +189,11 @@
 ### CF Container Runtime
 * [cf-bosh@](http://cf-bosh.70367.x6.nabble.com/cf-bosh-Cloud-Foundry-and-Kubernetes-Integration-Efforts-tp2401.html) thread
    * [Cloud Foundry/Kubernetes Integration Scenarios](https://docs.google.com/document/d/11L8YQGeBwxZJ5cHbtNnY4j3BpJSiCvTrj38O-XZ2-0I/edit?usp=sharing)
-   * [Cloud Foundry Orchestrator Provider Interface](https://docs.google.com/document/d/1WtgHdgz8UEt4Mfem5bPgGnXREUAG4v-WSLpc_GrMkBA/edit#heading=h.mk8p8l95zout)
+      * [Pluggable Orchestration with Kube backend (“Cube/Eirini”)](https://docs.google.com/document/d/1qs6UQQDWMkfOpY19XqS3CfvI00jCns876TjplJ6E95s/edit#heading=h.poicq8c1xfqn) - cf-dev@ [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Pluggable-scheduling-with-Kubernetes-implementation-for-Cloud-Foundry-Project-Eirini-tp8576.html)
+
+         * [Cloud Foundry Orchestrator Provider Interface](https://docs.google.com/document/d/1WtgHdgz8UEt4Mfem5bPgGnXREUAG4v-WSLpc_GrMkBA/edit#heading=h.mk8p8l95zout)
       * [Open Service Broker Catalog](https://docs.google.com/document/d/1jmcvqsz8I724Zqp-cm4KJWloHNtwPjgIeMC_PgA08rg/edit)
-   * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
+      * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
 
 ### Misc other reference technical docs (e.g. not yet in official docs)
 
