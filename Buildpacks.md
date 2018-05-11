@@ -55,7 +55,7 @@
     * adds maven build support for the original java-buildpack
 * JBoss buildpack https://github.com/cloudfoundry-community/jboss-buildpack
 * https://github.com/cloudfoundry/ibm-websphere-liberty-buildpack
-* https://github.com/spiegela/cf-buildpack-erlang
+* https://github.com/ChrisWhealy/cf-buildpack-erlang
 * https://github.com/cloudfoundry-community/container-info-buildpack
     * a buildpack that allows exploring around the Cloud Foundry runtime container. Useful when creating other buildpacks to discover the staging and runtime environment setup / restrictions
 * https://github.com/cloudfoundry-community/nginx-buildpack [deprecated in favor of [staticfile-buildpack](https://github.com/cloudfoundry-community/staticfile-buildpack)]
