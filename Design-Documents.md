@@ -141,6 +141,7 @@
    - [Technical Design for New Routing Control Plane](https://docs.google.com/document/d/1VldkvgWPUh13o5RCNjSvzoPFhbY9BtLqBDdk2k0z9fw/edit) leveraging Istio. - Started
    - [Cloud Foundry Integration with Istio Pilot and Envoy](https://docs.google.com/document/d/1LgLY0g39fzpg1_4zTckbH1mOuuSKGvYwp2tkakoe9ys/edit#) - Started
       - [Istio/CF model mapping](https://docs.google.com/presentation/d/1xgD3Ne-6xO-R7PK2nqVsZS_UcbKxsxHJEnjuPjCWdCo/edit#slide=id.g34922f7e31_0_2)
+   - [Istio Router on the Container (Overlay) Network](https://docs.google.com/document/d/1oGhjjIQP50BcYZThsBv7s0bFCJZ1UPEoKu1YFDOPpqM/edit) - started
 
 
 ### Services
