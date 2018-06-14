@@ -10,4 +10,6 @@ There are archives available for searching here:
 
 An IRC channel for bosh-related questions is [#bosh on freenode](http://webchat.freenode.net/?channels=bosh) and [its searcheable archive](https://botbot.me/freenode/bosh/)
 
-As of early 2016, most real-time communications have moved instead to slack, get an account from http://slack.cloudfoundry.org/ or connect from https://cloudfoundry.slack.com
+As of early 2016, most real-time communications have moved instead to Slack, get an account from http://slack.cloudfoundry.org/ or connect from https://cloudfoundry.slack.com
+
+As of early 2018, Concourse has [switched to Discord](https://discuss.concourse-ci.org/t/join-us-in-discord/34). In order to connect, here is the public invite: https://discord.gg/MeRxXKW
