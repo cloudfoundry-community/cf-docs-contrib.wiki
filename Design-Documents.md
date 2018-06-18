@@ -174,7 +174,7 @@
 - [UX Routes in App Manifests](https://docs.google.com/document/d/17c1FwsuK_YCjQhH_7CebQkjrot4sfIsbAMQ0Cwcvv0M/edit) (June-July 2016)
 
 ### Tooling
-- [Terraform provider for cloudfoundry](http://cf-dev.70369.x6.nabble.com/cf-dev-Terraform-for-CloudFoundry-td7969.html) - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Terraform-for-CloudFoundry-td7969.html) thread
+- [Terraform provider for Cloud Foundry](http://cf-dev.70369.x6.nabble.com/cf-dev-Terraform-for-CloudFoundry-td7969.html) - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Terraform-for-CloudFoundry-td7969.html) thread
 - [MultiApps](https://docs.google.com/document/d/1TCx_2gv2_n-StcV4lzbbaD4rma9HfaRG7O9wb6-egk4/edit) from SAP - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-Incubation-in-the-Extensions-PMC-MultiApps-td8510.html) thread
 
 ### Identity
