@@ -65,6 +65,8 @@
 * https://github.com/cloudfoundry-community/swift-buildpack
 * https://github.com/cloudfoundry-community/dotnet-core-buildpack
     * Supports .NET Core 1.0 RC2
+* https://github.com/springernature/cf-rundeck-buildpack
+* https://github.com/springernature/cf-sonarqube-buildpack
 
 ### Known-to-work unmodified Heroku buildpacks:
 
