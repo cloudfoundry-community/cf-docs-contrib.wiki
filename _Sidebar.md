@@ -89,6 +89,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [Grootfs](https://grootfs.ci.cf-app.com/teams/main/pipelines/grootfs)
 * [Infra/tools](https://wings.concourse.ci/teams/cf-infrastructure/pipelines/bosh-bootloader)
 * [Java Buildpack](https://java-experience.ci.springapps.io/pipelines/java-buildpack)
+* [Kubo](https://ci.kubo.sh/) - [repo](https://github.com/cloudfoundry-incubator/kubo-ci)
 * [Loggregator](https://loggregator.ci.cf-app.com/)
 * [Persistence](http://persi.ci.cf-app.com/)
 * [Release integration](https://release-integration.ci.cf-app.com/)
