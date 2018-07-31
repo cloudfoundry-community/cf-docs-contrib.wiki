@@ -197,6 +197,9 @@
       * [Open Service Broker Catalog](https://docs.google.com/document/d/1jmcvqsz8I724Zqp-cm4KJWloHNtwPjgIeMC_PgA08rg/edit)
       * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
 
+### Other extension projects
+- [BlockHead: An Ethereum Smart Contract Service Broker](https://docs.google.com/document/d/1KjxLgFou7THOyMaUgFJ1McDVNv80BYvOMFCYn8tuypA/edit) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-BlockHeads-Broker-Proposal-for-Incubation-in-the-Extensions-td8713.html)
+
 ### Misc other reference technical docs (e.g. not yet in official docs)
 
 - [Nats message flow reference](https://docs.google.com/document/d/1PHXRc0QAXYPbh88Nu5o60wlsuIddEJhAxiAmiq7NgKk/edit)
