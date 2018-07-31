@@ -143,7 +143,7 @@
    - [Cloud Foundry Integration with Istio Pilot and Envoy](https://docs.google.com/document/d/1LgLY0g39fzpg1_4zTckbH1mOuuSKGvYwp2tkakoe9ys/edit#) - Started
       - [Istio/CF model mapping](https://docs.google.com/presentation/d/1xgD3Ne-6xO-R7PK2nqVsZS_UcbKxsxHJEnjuPjCWdCo/edit#slide=id.g34922f7e31_0_2)
    - [Istio Router on the Container (Overlay) Network](https://docs.google.com/document/d/1oGhjjIQP50BcYZThsBv7s0bFCJZ1UPEoKu1YFDOPpqM/edit) - started
-
+- [Weighted Routing user experience in CF](https://docs.google.com/document/d/1XDkGEe0i2t0UHBcOjJMUJhQ_ksYh-Jes3uOJiOFEqg0/edit) - [cf-dev@thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-weighted-routing-user-experience-in-Cloud-Foundry-td8772.html)
 
 ### Services
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
