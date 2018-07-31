@@ -6,8 +6,7 @@
 * [[Editing HOWTO]]
 
 ### Community Advisory Board, PMC Schedules
-* [PMC HTML Calendar View](https://www.google.com/calendar/embed?src=cloudfoundry.org_8ms13q67p9jjeeilng6dosnu50%40group.calendar.google.com)
-* [PMC ICAL Address](https://www.google.com/calendar/ical/cloudfoundry.org_8ms13q67p9jjeeilng6dosnu50%40group.calendar.google.com/public/basic.ics)
+* [Cloudfoundry public calendar](https://calendar.google.com/calendar/embed?src=cloudfoundry.org_oedb0ilotg5udspdlv32a5vc78%40group.calendar.google.com)
 * CAB: [agenda](https://docs.google.com/document/d/1SCOlAquyUmNM-AQnekCOXiwhLs6gveTxAcduvDcW_xI/edit#), [slack](https://cloudfoundry.slack.com/messages/cab/)
 * [PMC notes](https://github.com/cloudfoundry/pmc-notes/)
 * Cf Extensions: [Scope](https://docs.google.com/document/d/1E8UePs_PjQrlgqkSyP_Hk4bNcXfqsGH7iX2LXnbLW58/edit), [Agenda](https://docs.google.com/document/d/1RCMHYFQaB1oqdEKev-cVF2Rrr6qqCT9C6RmFFKmUxnI/edit#), [slack](https://cloudfoundry.slack.com/messages/cf-extensions/)
