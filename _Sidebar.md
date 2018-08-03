@@ -91,7 +91,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [Kubo](https://ci.kubo.sh/) - [repo](https://github.com/cloudfoundry-incubator/kubo-ci)
 * [Loggregator](https://loggregator.ci.cf-app.com/)
 * [Persistence](http://persi.ci.cf-app.com/)
-* [Release integration](https://release-integration.ci.cf-app.com/)
+* [Release integration](https://release-integration.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry/runtime-ci)
 * [Routing](https://cf-routing.ci.cf-app.com/)
 * [Runtime](https://runtime.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry/runtime-ci)
 * [Service API](https://wings.concourse.ci/teams/sapi/pipelines/sapi)
