@@ -199,6 +199,7 @@
       * [Open Service Broker Catalog](https://docs.google.com/document/d/1jmcvqsz8I724Zqp-cm4KJWloHNtwPjgIeMC_PgA08rg/edit)
       * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
 * [TCP Routes for CFCR Services: Possible Workflows](https://docs.google.com/document/d/1RXu-o44zxwrU5gKqsghT86hXKwgPrPpSk6-TWSTlrBs/edit#) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Deprecate-route-sync-from-CFCR-to-CFAR-td8767.html)
+* [CFCR Control Plane BBR scenarios - Bloomberg](https://docs.google.com/document/d/1NybXAXxNVdzC9TtwhD7XqxQjMm8N-kUDy1pdO_s-zV8/edit)
 
 ### Other extension projects
 - [BlockHead: An Ethereum Smart Contract Service Broker](https://docs.google.com/document/d/1KjxLgFou7THOyMaUgFJ1McDVNv80BYvOMFCYn8tuypA/edit) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-BlockHeads-Broker-Proposal-for-Incubation-in-the-Extensions-td8713.html)
