@@ -161,6 +161,10 @@
 - Sharing services instances across orgs and spaces:
    - [Proposal email thread](http://cf-dev.70369.x6.nabble.com/Re-cf-dev-Re-Proposal-Sharing-service-instances-across-orgs-and-spaces-td7101.html)
    - [UX and CAPI changes](https://docs.google.com/document/d/1lPdHCOJ7lZIJkSN6bTaG5xpv5_AFP_eupZsXGc99ufo/edit#)
+   - [CAPI Service Instance Sharing Design](https://docs.google.com/document/d/1V5m7L6TPMdR1phRWqzjzCoQIlw44FWZHjKxBsDjUaQQ/edit#heading=h.jrol36ywo0sr)
+      - [Explore: Shared Service Instance Resource](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#heading=h.l69z41xu7ian)
+      - [Explore: Using a /v3/service_instance_shares Endpoint](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#)
+
 - [Service and Service Plan Access in Cloud Foundry Application Runtime](https://docs.google.com/document/d/1_OBnFCsL3ru43PEXocsCc3EuGaM0YLHjr0iAoXnakt4/edit#) 
 - [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
    - [CLI Design: Supporting Asynchronous Bindings](https://docs.google.com/document/d/1nFnfIs-PT5HQHuyx8_rre_KgxS8AXcMfpP0daHSvOIc/edit?ts=5b102d19#)
