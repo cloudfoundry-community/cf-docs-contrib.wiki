@@ -147,6 +147,7 @@
 - [Improving Security for HTTP Ingress to CFAR Application Containers](https://docs.google.com/document/d/1DjapCLbdgGBmpuWt2P2PV-qm_vUwI_9IZHae9TbN_Pw/edit#heading=h.zd5xwj73v7p4) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Improving-Security-for-HTTP-Ingress-to-CFAR-Application-Containers-td8800.html)
 
 ### Services
+
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
 - [Service Dashboard SSO](https://docs.google.com/a/pivotal.io/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
 - [Service Usage Events](https://docs.google.com/a/pivotal.io/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Complete ([Documentation](http://apidocs.cloudfoundry.org/))
@@ -164,6 +165,7 @@
    - [CAPI Service Instance Sharing Design](https://docs.google.com/document/d/1V5m7L6TPMdR1phRWqzjzCoQIlw44FWZHjKxBsDjUaQQ/edit#heading=h.jrol36ywo0sr)
       - [Explore: Shared Service Instance Resource](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#heading=h.l69z41xu7ian)
       - [Explore: Using a /v3/service_instance_shares Endpoint](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#)
+- [Orphan service mitigation](https://docs.google.com/document/d/11iXxAciCIQpCvrnzmGoEqQIbIVxpn6VDYlm_SVuq9TU/edit) - [Story](https://www.pivotaltracker.com/story/show/154966738)
 
 - [Service and Service Plan Access in Cloud Foundry Application Runtime](https://docs.google.com/document/d/1_OBnFCsL3ru43PEXocsCc3EuGaM0YLHjr0iAoXnakt4/edit#) 
 - [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
