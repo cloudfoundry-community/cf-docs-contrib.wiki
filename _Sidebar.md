@@ -36,10 +36,11 @@ See CFF official [project list](https://www.cloudfoundry.org/projects/).
 
 Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/). Here is a flat list of all trackers:
 
-* [BOSH](https://www.pivotaltracker.com/n/projects/956238)
-* [BBR](https://www.pivotaltracker.com/n/projects/1662777)
+* [BOSH](https://www.pivotaltracker.com/n/projects/956238) - See also [bosh-stories](https://github.com/cloudfoundry/bosh-stories) aggreg. activity
 * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
 * [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570) 
+* [BOSH VSphere CPI](https://www.pivotaltracker.com/n/projects/2110693) 
+* [BBR](https://www.pivotaltracker.com/n/projects/1662777)
 * [BOSH windows](https://www.pivotaltracker.com/n/projects/1479998)
 * [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
 * [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
