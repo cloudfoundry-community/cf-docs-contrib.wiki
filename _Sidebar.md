@@ -37,12 +37,18 @@ See CFF official [project list](https://www.cloudfoundry.org/projects/).
 Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/). Here is a flat list of all trackers:
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238) 
-   * See [bosh-stories](https://github.com/cloudfoundry/bosh-stories) aggreg. activity
-* [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
-* [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570) 
-* [BOSH VSphere CPI](https://www.pivotaltracker.com/n/projects/2110693) 
+   * [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570) 
+   * [BOSH windows](https://www.pivotaltracker.com/n/projects/1479998)
+   * [BOSH VSphere CPI](https://www.pivotaltracker.com/n/projects/2110693) 
+   * [CF BOSH [DNS]](https://www.pivotaltracker.com/projects/2139998)
+   * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
+   * [CF BOSH [Links API]](https://www.pivotaltracker.com/projects/2132440)
+   * [CF BOSH [Registry Removal]](https://www.pivotaltracker.com/projects/2147568)
+   * [CF BOSH [Hotswap]](https://www.pivotaltracker.com/projects/2132441)
+   * [CF BOSH Extended Team](https://www.pivotaltracker.com/projects/1954971)
+   * [CF BOSH [Interviews]](https://www.pivotaltracker.com/projects/2140000)
+   * Check [bosh-stories](https://github.com/cloudfoundry/bosh-stories) for more
 * [BBR](https://www.pivotaltracker.com/n/projects/1662777)
-* [BOSH windows](https://www.pivotaltracker.com/n/projects/1479998)
 * [CF Abacus](https://www.pivotaltracker.com/n/projects/1385414)
 * [CF App Autoscaler](https://www.pivotaltracker.com/n/projects/1566795)
 * [CF Buildpacks](https://www.pivotaltracker.com/n/projects/1042066)
