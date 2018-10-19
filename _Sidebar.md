@@ -57,6 +57,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
 * [CredHub](https://www.pivotaltracker.com/n/projects/1977341)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
+* [CF CLI V3 acceleration](https://www.pivotaltracker.com/n/projects/2196383)
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 * [CF Eclipse](https://www.pivotaltracker.com/n/projects/1027166)
