@@ -68,6 +68,8 @@
     * Supports .NET Core 1.0 RC2
 * https://github.com/springernature/cf-rundeck-buildpack
 * https://github.com/springernature/cf-sonarqube-buildpack
+* https://github.com/alexandreroman/markdown-buildpack
+    * a buildpack that converts Markdown pages to HTML pages
 
 ### Known-to-work unmodified Heroku buildpacks:
 
