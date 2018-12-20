@@ -177,10 +177,11 @@
 
 
 ### BOSH
-- See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposal
+- See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposals
 - [[Service Discovery in BOSH releases]] (2012)
 - [BOSH Bootloader for Operators](https://docs.google.com/document/d/1tEOXm8K2eVpy1qTi1i4YWGrO6AXhjPl3No-UyPeLZv8/edit#)
 - [BOSH-aware DNS server](https://docs.google.com/document/d/1GsS1S7XFJoeLR1kYY46u4pcX08lRDvXUrjkssuyKI4s/edit#heading=h.7kxim7xqen3v)
+- [OSS BOSH Vision and Strategy 11-2018](https://docs.google.com/document/d/1pa-d7aC707dK9vvZUYIu9iytYzM9oM8YK-0M4vTp1rA/edit#heading=h.6zfydrw5ld78)
 
 ### Command Line Interface
 - [`cf help` redesign](https://docs.google.com/spreadsheets/d/1YasoPyhuajxcecV0QuFAtvnscR0ZZ1_vterDVXY8qDM/edit?usp=sharing) (June-July 2016)
