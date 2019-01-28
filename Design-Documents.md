@@ -6,6 +6,14 @@
 - CC API V3 - Started [details](https://www.pivotaltracker.com/epic/show/1334418) 
    - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its [progressive API changes rollouts](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing) 
    - [API style guide](https://github.com/cloudfoundry/cc-api-v3-style-guide)
+   - [V3 API Proposals index](https://docs.google.com/document/d/1g48YPBfwXT8kNrJYroBNkhlCtROe53INEEzvhQaAUOI/edit)
+      - [V3 Audit Events Proposal](https://docs.google.com/document/d/1MbTBD-dgu4zb2wlr4c3UETbaCtwSBUnOvgqzWYX967E/edit#heading=h.mh4vgzhx39zy)
+      - [V3 Domains Proposal](https://docs.google.com/document/d/1HbJU3zYwiMVveIh_I4rJFDf-1zd9DxUiwRm9FsaWe_s/edit)
+      - [V3 environment variable group proposal](https://docs.google.com/document/d/16xqyAhlNRQ6qbekpe1divRR2RPaUejK21NGXOCzO3zo/edit)
+      - [V3 quotas proposal](https://docs.google.com/document/d/1NeEmXiYyKAZfHzAoJdtfIyB4utKf8rZmJ9ou1nWspwQ/edit)
+      - [V3 routes proposal](https://docs.google.com/document/d/1EGJu6BvU-1GewpGqcpBUV7wiPqGY1Myi-cZafaflqCw/edit)
+         - [V3 Routes Update Sub-Proposal](https://docs.google.com/document/d/1Sh1cTHs2lN2KccjIWzSyG4wrtquKI2sMXeyZ4MWIqFI/edit#heading=h.au9bn42gfxx4)
+      - [V3 ASG Proposal](https://docs.google.com/document/d/1Awzf3Wo83DH0VcqRvbOloI1O8tipiw7QkpDnYzQlvrM/edit)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - Deployment and operations:
    - [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Started
