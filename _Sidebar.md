@@ -37,8 +37,9 @@ See CFF official [project list](https://www.cloudfoundry.org/projects/).
 Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.pivotaltracker.com/help/articles/quick_start/) and [steps to watch stories](https://www.pivotaltracker.com/blog/project-permissions/). Here is a flat list of all trackers:
 
 * [BOSH](https://www.pivotaltracker.com/n/projects/956238) 
+   * [BOSH Process Manager (BPM)](https://www.pivotaltracker.com/n/projects/2070399)
    * [BOSH OpenStack CPI](https://www.pivotaltracker.com/n/projects/1456570) 
-   * [BOSH windows](https://www.pivotaltracker.com/n/projects/1479998)
+   * [BOSH Windows](https://www.pivotaltracker.com/n/projects/1479998)
    * [BOSH VSphere CPI](https://www.pivotaltracker.com/n/projects/2110693) 
    * [CF BOSH [DNS]](https://www.pivotaltracker.com/projects/2139998)
    * [BOSH External CPI](https://www.pivotaltracker.com/n/projects/1133984) 
