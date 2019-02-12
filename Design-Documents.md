@@ -182,7 +182,9 @@
 - [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
    - [CLI Design: Supporting Asynchronous Bindings](https://docs.google.com/document/d/1nFnfIs-PT5HQHuyx8_rre_KgxS8AXcMfpP0daHSvOIc/edit?ts=5b102d19#)
    - [CC API Design: Asynchronous Service Bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#heading=h.b2k32ao90y6z) - [Story](https://www.pivotaltracker.com/story/show/155360889)
-
+- Granular updates ([sapi epic](https://www.pivotaltracker.com/epic/show/4177932)
+   - [servicebroker/#628 pr](https://github.com/openservicebrokerapi/servicebroker/pull/628)
+   - [**Explore** Minimal Granular Upgrades Experience](https://docs.google.com/document/d/1UyQrbPUWw-6tk0mUuaOIrok-yRHZPqLEayefH3U3wJU/edit#)
 
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposals
@@ -216,7 +218,8 @@
       * [Pluggable Orchestration with Kube backend (“Cube/Eirini”)](https://docs.google.com/document/d/1qs6UQQDWMkfOpY19XqS3CfvI00jCns876TjplJ6E95s/edit#heading=h.poicq8c1xfqn) - cf-dev@ [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Pluggable-scheduling-with-Kubernetes-implementation-for-Cloud-Foundry-Project-Eirini-tp8576.html)
 
          * [Cloud Foundry Orchestrator Provider Interface](https://docs.google.com/document/d/1WtgHdgz8UEt4Mfem5bPgGnXREUAG4v-WSLpc_GrMkBA/edit#heading=h.mk8p8l95zout)
-      * [Open Service Broker Catalog](https://docs.google.com/document/d/1jmcvqsz8I724Zqp-cm4KJWloHNtwPjgIeMC_PgA08rg/edit)
+      * [Open Service Broker Catalog](https://docs.google.com/document/d/1jmcvqsz8I724Zqp-cm4KJWloHNtwPjgIeMC_PgA08rg/edit), i.e. peripli / service manager
+         * [WG Agenda](https://docs.google.com/document/d/1vDoVN86aELWbZWKbD8ADxGSG0IbvbJccl3IPx5XdUmE/edit#heading=h.fnkmu2coyhkx)
       * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
 * [TCP Routes for CFCR Services: Possible Workflows](https://docs.google.com/document/d/1RXu-o44zxwrU5gKqsghT86hXKwgPrPpSk6-TWSTlrBs/edit#) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Deprecate-route-sync-from-CFCR-to-CFAR-td8767.html)
 * [CFCR Control Plane BBR scenarios - Bloomberg](https://docs.google.com/document/d/1NybXAXxNVdzC9TtwhD7XqxQjMm8N-kUDy1pdO_s-zV8/edit) - related [story](https://www.pivotaltracker.com/story/show/158824746)
