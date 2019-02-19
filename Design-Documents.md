@@ -183,6 +183,7 @@
    - [CLI Design: Supporting Asynchronous Bindings](https://docs.google.com/document/d/1nFnfIs-PT5HQHuyx8_rre_KgxS8AXcMfpP0daHSvOIc/edit?ts=5b102d19#)
    - [CC API Design: Asynchronous Service Bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#heading=h.b2k32ao90y6z) - [Story](https://www.pivotaltracker.com/story/show/155360889)
 - Granular updates ([sapi epic](https://www.pivotaltracker.com/epic/show/4177932)
+   - [Feature Narrative: Service Instance Upgrades](https://docs.google.com/document/d/11a0iAX7oQjKk2YdbBb-NvU9MnFchGO8ncDb7LGgwB_Q/edit)
    - [servicebroker/#628 pr](https://github.com/openservicebrokerapi/servicebroker/pull/628)
    - [**Explore** Minimal Granular Upgrades Experience](https://docs.google.com/document/d/1UyQrbPUWw-6tk0mUuaOIrok-yRHZPqLEayefH3U3wJU/edit#)
 
