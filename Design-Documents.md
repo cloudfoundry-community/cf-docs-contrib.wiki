@@ -158,7 +158,6 @@
 - [Improving Security for HTTP Ingress to CFAR Application Containers](https://docs.google.com/document/d/1DjapCLbdgGBmpuWt2P2PV-qm_vUwI_9IZHae9TbN_Pw/edit#heading=h.zd5xwj73v7p4) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Improving-Security-for-HTTP-Ingress-to-CFAR-Application-Containers-td8800.html)
 
 ### Services
-
 - [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
 - [Service Dashboard SSO](https://docs.google.com/a/pivotal.io/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
 - [Service Usage Events](https://docs.google.com/a/pivotal.io/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Complete ([Documentation](http://apidocs.cloudfoundry.org/))
@@ -177,7 +176,6 @@
       - [Explore: Shared Service Instance Resource](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#heading=h.l69z41xu7ian)
       - [Explore: Using a /v3/service_instance_shares Endpoint](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#)
 - [Orphan service mitigation](https://docs.google.com/document/d/11iXxAciCIQpCvrnzmGoEqQIbIVxpn6VDYlm_SVuq9TU/edit) - [Story](https://www.pivotaltracker.com/story/show/154966738)
-
 - [Multi-Service Registration](https://docs.google.com/document/d/1_OBnFCsL3ru43PEXocsCc3EuGaM0YLHjr0iAoXnakt4/edit#) 
 - [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
    - [CLI Design: Supporting Asynchronous Bindings](https://docs.google.com/document/d/1nFnfIs-PT5HQHuyx8_rre_KgxS8AXcMfpP0daHSvOIc/edit?ts=5b102d19#)
@@ -186,7 +184,8 @@
    - [Feature Narrative: Service Instance Upgrades](https://docs.google.com/document/d/11a0iAX7oQjKk2YdbBb-NvU9MnFchGO8ncDb7LGgwB_Q/edit)
    - [servicebroker/#628 pr](https://github.com/openservicebrokerapi/servicebroker/pull/628)
    - [**Explore** Minimal Granular Upgrades Experience](https://docs.google.com/document/d/1UyQrbPUWw-6tk0mUuaOIrok-yRHZPqLEayefH3U3wJU/edit#)
-
+- Independent service manager
+   - [Phage Exploration](https://docs.google.com/document/d/14s4v4A6hxhE7HNHptD-V_JVAHnZoQiXYgmsg-3MYKlk/edit#heading=h.rhd8ec6ztpw)
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposals
 - [[Service Discovery in BOSH releases]] (2012)
