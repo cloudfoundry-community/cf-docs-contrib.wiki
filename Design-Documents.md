@@ -186,6 +186,7 @@
    - [**Explore** Minimal Granular Upgrades Experience](https://docs.google.com/document/d/1UyQrbPUWw-6tk0mUuaOIrok-yRHZPqLEayefH3U3wJU/edit#)
 - Independent service manager
    - [Phage Exploration](https://docs.google.com/document/d/14s4v4A6hxhE7HNHptD-V_JVAHnZoQiXYgmsg-3MYKlk/edit#heading=h.rhd8ec6ztpw)
+   - [Decision making time: Amoeba vs Phage](https://docs.google.com/document/d/1DvkaxfYAbRuuFhBKJW06wfwe28q49SxP4rk-hgaibP0/edit)
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposals
 - [[Service Discovery in BOSH releases]] (2012)
