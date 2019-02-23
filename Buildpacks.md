@@ -15,6 +15,8 @@
 * https://github.com/cloudfoundry/staticfile-buildpack
 * https://github.com/cloudfoundry/binary-buildpack
 * https://github.com/cloudfoundry/dotnet-core-buildpack
+* https://github.com/cloudfoundry/r-buildpack
+* https://github.com/cloudfoundry/nginx-buildpack
 
 ### Community created:
 * https://github.com/HelloWhizzy/DjangoCloudFoundryBuildPack - A hellodjango buildpack that allows you to rapidly create Django based Apps. It assumes Postgresql as the backend.
