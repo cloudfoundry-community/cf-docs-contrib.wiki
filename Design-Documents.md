@@ -130,10 +130,6 @@
 - [Private stacks](https://docs.google.com/document/d/1_540iCJlMWQw7q4-JZHKYY_Pk3fmhcJk-vurAM4DcZQ/edit#heading=h.3mvajqhddg1n) - (Proposed by NTT, [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-of-Private-Stacks-Stacks-for-limited-users-Re-Private-Stacks-Stacks-for-limited-user-tt6039.html))
 - [Metadata for Cloud Controller API Resources](https://docs.google.com/a/pivotal.io/document/d/1Ebko_wNu4wWLnAdHg6wmydEMTx_IdwYnb4Ys0mxVmM4/edit?disco=AAAAB5L1r5A&ts=5b22a753&usp=comment_email_document) - 
 
-### CLI
-
-- [Value Substitution in App Manifest Proposal](https://docs.google.com/document/d/1yax7Hjw_YJiKwh2aAwY3r-BtuDpJvoUaPvQ7B3sTju4/edit#)
-
 ### Routing
 - [CF Routing API](https://docs.google.com/a/pivotal.io/document/d/1iSrqmjRDEM0y_nIgk-iXNR9P-ODV7E-StN4UMj8y0lQ/edit)
    - [Unified Routing API Proposal](https://docs.google.com/document/d/1v941oy3Y7RRI80gmLfhPZlaahElK_Q0C3pCQewK8Z3g/edit#heading=h.bg7s74z2grl4)
@@ -187,6 +183,7 @@
 - Independent service manager
    - [Phage Exploration](https://docs.google.com/document/d/14s4v4A6hxhE7HNHptD-V_JVAHnZoQiXYgmsg-3MYKlk/edit#heading=h.rhd8ec6ztpw)
    - [Decision making time: Amoeba vs Phage](https://docs.google.com/document/d/1DvkaxfYAbRuuFhBKJW06wfwe28q49SxP4rk-hgaibP0/edit)
+
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposals
 - [[Service Discovery in BOSH releases]] (2012)
@@ -194,9 +191,12 @@
 - [BOSH-aware DNS server](https://docs.google.com/document/d/1GsS1S7XFJoeLR1kYY46u4pcX08lRDvXUrjkssuyKI4s/edit#heading=h.7kxim7xqen3v)
 - [OSS BOSH Vision and Strategy 11-2018](https://docs.google.com/document/d/1pa-d7aC707dK9vvZUYIu9iytYzM9oM8YK-0M4vTp1rA/edit#heading=h.6zfydrw5ld78)
 
-### Command Line Interface
+### Command Line Interface (CF CLI)
 - [`cf help` redesign](https://docs.google.com/spreadsheets/d/1YasoPyhuajxcecV0QuFAtvnscR0ZZ1_vterDVXY8qDM/edit?usp=sharing) (June-July 2016)
 - [UX Routes in App Manifests](https://docs.google.com/document/d/17c1FwsuK_YCjQhH_7CebQkjrot4sfIsbAMQ0Cwcvv0M/edit) (June-July 2016)
+- [Value Substitution in App Manifest Proposal](https://docs.google.com/document/d/1yax7Hjw_YJiKwh2aAwY3r-BtuDpJvoUaPvQ7B3sTju4/edit#)
+- [New Deployment Workflows With CLI Options](https://docs.google.com/document/d/1UYa-M4LwDn4hgge0S99vxHY3BsB9CCn2ENXqJ-5PbVA/edit)
+
 
 ### Tooling
 - [Terraform provider for Cloud Foundry](http://cf-dev.70369.x6.nabble.com/cf-dev-Terraform-for-CloudFoundry-td7969.html) - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Terraform-for-CloudFoundry-td7969.html) thread
