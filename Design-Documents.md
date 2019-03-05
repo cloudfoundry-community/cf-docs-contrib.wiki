@@ -195,6 +195,7 @@
 - [`cf help` redesign](https://docs.google.com/spreadsheets/d/1YasoPyhuajxcecV0QuFAtvnscR0ZZ1_vterDVXY8qDM/edit?usp=sharing) (June-July 2016)
 - [UX Routes in App Manifests](https://docs.google.com/document/d/17c1FwsuK_YCjQhH_7CebQkjrot4sfIsbAMQ0Cwcvv0M/edit) (June-July 2016)
 - [Value Substitution in App Manifest Proposal](https://docs.google.com/document/d/1yax7Hjw_YJiKwh2aAwY3r-BtuDpJvoUaPvQ7B3sTju4/edit#)
+- [removing --no-start from cf push in CLI v7](https://docs.google.com/document/d/1OPJSUYXMQMtzZmVdnvwI4NiXE0xp4tuLxO3fhhXtGwI/edit)
 - [New Deployment Workflows With CLI Options](https://docs.google.com/document/d/1UYa-M4LwDn4hgge0S99vxHY3BsB9CCn2ENXqJ-5PbVA/edit)
 
 
