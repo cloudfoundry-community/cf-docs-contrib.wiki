@@ -14,6 +14,7 @@
       - [V3 routes proposal](https://docs.google.com/document/d/1EGJu6BvU-1GewpGqcpBUV7wiPqGY1Myi-cZafaflqCw/edit)
          - [V3 Routes Update Sub-Proposal](https://docs.google.com/document/d/1Sh1cTHs2lN2KccjIWzSyG4wrtquKI2sMXeyZ4MWIqFI/edit#heading=h.au9bn42gfxx4)
       - [V3 ASG Proposal](https://docs.google.com/document/d/1Awzf3Wo83DH0VcqRvbOloI1O8tipiw7QkpDnYzQlvrM/edit)
+   - [v2 API Deprecation Plan](https://docs.google.com/document/d/1KFZogeeexOqFf13oKHloe2QAorLh9OqwQHp8JvBl9lY/edit)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - Deployment and operations:
    - [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Started
