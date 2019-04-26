@@ -52,13 +52,14 @@
    - [Use Containerd to run containers in Garden-RunC](https://docs.google.com/document/d/11hFXFPAz4yHtphYQArmhAqw5nD4KgMVmXRWIrE2D7Ko/edit#heading=h.kvslhkygykgw)
    - [Readability Improvements to Diego Component Logs](https://docs.google.com/document/d/1D3GK2IUGQz_3fCuuLPNWz7Yb8eiKKZ9k-78LwNHWtuU/edit#heading=h.qjqvzv8l0orm) - 
    - [CPU Sharing and Metrics in CF](https://docs.google.com/document/d/16TvBsZSInjy7zoboSQWRJo30lmxr07tvd40_GzpfD3I/edit#) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Feature-Narrative-Proposal-Let-s-fix-CPU-Sharing-and-Metrics-in-CF-td8766.html)
+   - [Enabling secure communication between Cloud Controller and Diego](https://docs.google.com/document/d/1pdxC1DqROqk72BDw--6b5v2r0K7Jpp9l-FbO6tlkQDs/edit)
 - [Env variable groups](https://docs.google.com/document/d/1Z7_1DKpC4kD5Nv0y-KYgmR3UHJyeEFeO8Vzm24KlUfQ/edit#heading=h.ojebwazn31v)  - Implemented
 - [CF Notifications Service](https://docs.google.com/document/d/1or_hD33BRWxd4zywsFwUQt_KGcaH3R9a6p3CHaH8p5I/edit)  - Implemented
 - Bits and blobstore
    - [Bits Service Proposal](https://docs.google.com/document/d/1kIjBuJJ0ZiJRPzMJW8dtce26jhAHbK7KotY9416YMEI/edit#) - Implemented
    - [Push App-Bits Directly to Bits-Service](https://docs.google.com/document/d/1Wun0SJJlhYZtHmmgYSqY6Inoj48XIMUPfcWUgHGOoeI/edit#heading=h.jt9xhnt7o7n6)
    - [Workflows of CC to Bits integration](https://docs.google.com/drawings/d/1ByN2QNSln-lYZUHeAZ0y-owD2JtpBvyCp_H8T_hbCLg/edit)
-- Container networking - Started
+- Container networking - Implemented
    - Original [Container networking for applications](https://docs.google.com/document/d/1zQJqIEk4ldHH5iE5zat_oKIK8Ejogkgd_lySpg_oV_s/edit#heading=h.rv9r1vkzpih9) proposal
    - [Container networking vision](https://www.cloudfoundry.org/vision-future-container-networking-cloud-foundry/)
    - [Container Networking Policy - Technical Design](https://docs.google.com/document/d/1HDS89TJKD7ACG6cqQHph5BdNSKLt8jvo6sPGBZ5DmsM/edit?usp=sharing)
@@ -91,6 +92,11 @@
 - [Egress Policies with Service Brokers](https://docs.google.com/document/d/1Irnjmu4gWrWjqF196xnl6IxZjH6Vif0NT9Mn6QuRjpg/edit?usp=sharing) - Cf-dev@ [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Automating-Security-Groups-and-Brokered-Services-td8456.html)
 - [Metadata for Cloud Controller API Resources](https://docs.google.com/a/pivotal.io/document/d/1Ebko_wNu4wWLnAdHg6wmydEMTx_IdwYnb4Ys0mxVmM4/edit?disco=AAAAB5L1r5A&ts=5b22a753&usp=comment_email_document) 
    - [Metadata Workflows With CLI Options](https://docs.google.com/document/d/1fVO3nA0T5uApN5yWqSZaD3ddZQClCzogeivKxhriLJs/edit)
+- [Server side app manifest](https://docs.google.com/document/d/1JBWFP86t5mgu7_Cie97AIDlsFGyHIGsfJb3kmcNtHZE/edit?ts=5a58115a) - started [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/message/7649?p=,,,20,0,0,0::Created,,proposal+to+move+app+manifest+processing+logic+to+a+server+side+API,20,2,0,8011437) [epic](https://www.pivotaltracker.com/epic/show/3867153)
+   - [API proposal](https://docs.google.com/document/d/1fxp2lhT_SIxXXrjJJg2cN6ADHxZdkzyb5zHdQAwQtyI/edit#)
+   - [Existing V2 behaviors](https://docs.google.com/document/d/1Qv-svQXy4VzGcfYsAEY3lPGMJMFl3ChKha9Uf_kmG6k/edit)
+
+
 
 ### Logging (see also [loggregator project board](https://github.com/cloudfoundry/loggregator-release/projects/1))
 - [Application Logging with Loggregator](https://docs.google.com/a/pivotal.io/document/d/1MrIAia4QRDSQH0lPwxRB9_ChNVIhB-ZrSnSE3AivQVw/edit)  - Implemented
