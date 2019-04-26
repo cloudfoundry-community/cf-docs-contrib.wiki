@@ -95,6 +95,7 @@
 - [Server side app manifest](https://docs.google.com/document/d/1JBWFP86t5mgu7_Cie97AIDlsFGyHIGsfJb3kmcNtHZE/edit?ts=5a58115a) - started [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/message/7649?p=,,,20,0,0,0::Created,,proposal+to+move+app+manifest+processing+logic+to+a+server+side+API,20,2,0,8011437) [epic](https://www.pivotaltracker.com/epic/show/3867153)
    - [API proposal](https://docs.google.com/document/d/1fxp2lhT_SIxXXrjJJg2cN6ADHxZdkzyb5zHdQAwQtyI/edit#)
    - [Existing V2 behaviors](https://docs.google.com/document/d/1Qv-svQXy4VzGcfYsAEY3lPGMJMFl3ChKha9Uf_kmG6k/edit)
+   - [V3 Server-Side Multi-App Manifests Proposal](https://docs.google.com/document/d/1z-0Ev-QCtuoT8nJCoNaVJmkMPNk4PYi_VGWzc8CwBIs/edit#) - Started [Epic](https://www.pivotaltracker.com/epic/show/4112079) [api doc](http://v3-apidocs.cloudfoundry.org/version/3.69.0/index.html#space-manifest)
 
 
 
