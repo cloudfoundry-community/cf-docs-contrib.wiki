@@ -90,8 +90,9 @@
 - [CF Dev](https://docs.google.com/document/d/1QBTstRXN-1MmINZr1b1G5K6cM6bptQRvsafg_nyP8I8/edit#) local Bosh/CF/Service deployment - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-Incubation-in-the-Extensions-PMC-CF-Dev-tp8392.html) thread.
    - [CF Dev Telemetry](https://docs.google.com/document/d/1nyKGaS9HDs7jcL2VMI9NRxFP1NPO4Xc1RDhzJT939o0/edit)
 - [Egress Policies with Service Brokers](https://docs.google.com/document/d/1Irnjmu4gWrWjqF196xnl6IxZjH6Vif0NT9Mn6QuRjpg/edit?usp=sharing) - Cf-dev@ [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Automating-Security-Groups-and-Brokered-Services-td8456.html)
-- [Metadata for Cloud Controller API Resources](https://docs.google.com/a/pivotal.io/document/d/1Ebko_wNu4wWLnAdHg6wmydEMTx_IdwYnb4Ys0mxVmM4/edit?disco=AAAAB5L1r5A&ts=5b22a753&usp=comment_email_document) 
+- [Metadata for Cloud Controller API Resources](https://docs.google.com/a/pivotal.io/document/d/1Ebko_wNu4wWLnAdHg6wmydEMTx_IdwYnb4Ys0mxVmM4/edit?disco=AAAAB5L1r5A&ts=5b22a753&usp=comment_email_document) - Started [user manual](https://docs.cloudfoundry.org/adminguide/metadata.html)
    - [Metadata Workflows With CLI Options](https://docs.google.com/document/d/1fVO3nA0T5uApN5yWqSZaD3ddZQClCzogeivKxhriLJs/edit)
+   - Metadata in application manifest [story](https://www.google.com/url?q=https://www.pivotaltracker.com/story/show/163924841&sa=D&ust=1556285461435000&usg=AFQjCNGMrPNv0dgD-Me4ar5mb5Z82Cw1iA)
 - [Server side app manifest](https://docs.google.com/document/d/1JBWFP86t5mgu7_Cie97AIDlsFGyHIGsfJb3kmcNtHZE/edit?ts=5a58115a) - started [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/message/7649?p=,,,20,0,0,0::Created,,proposal+to+move+app+manifest+processing+logic+to+a+server+side+API,20,2,0,8011437) [epic](https://www.pivotaltracker.com/epic/show/3867153)
    - [API proposal](https://docs.google.com/document/d/1fxp2lhT_SIxXXrjJJg2cN6ADHxZdkzyb5zHdQAwQtyI/edit#)
    - [Existing V2 behaviors](https://docs.google.com/document/d/1Qv-svQXy4VzGcfYsAEY3lPGMJMFl3ChKha9Uf_kmG6k/edit)
