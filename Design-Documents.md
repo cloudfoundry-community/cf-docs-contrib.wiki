@@ -13,6 +13,7 @@
       - [V3 quotas proposal](https://docs.google.com/document/d/1NeEmXiYyKAZfHzAoJdtfIyB4utKf8rZmJ9ou1nWspwQ/edit)
       - [V3 routes proposal](https://docs.google.com/document/d/1EGJu6BvU-1GewpGqcpBUV7wiPqGY1Myi-cZafaflqCw/edit)
          - [V3 Routes Update Sub-Proposal](https://docs.google.com/document/d/1Sh1cTHs2lN2KccjIWzSyG4wrtquKI2sMXeyZ4MWIqFI/edit#heading=h.au9bn42gfxx4)
+         - [CLI Routes Review](https://docs.google.com/document/d/1Hr1zASf7PVzxsoPvJp1bvkJlG2ClEDm8SyhwAIkYqaM/edit#heading=h.fiewmrthtan7)
       - [V3 ASG Proposal](https://docs.google.com/document/d/1Awzf3Wo83DH0VcqRvbOloI1O8tipiw7QkpDnYzQlvrM/edit)
       - [V3 Users + Roles Proposal](https://docs.google.com/document/d/1EA65UN3Xsi0EuX-3YfbFNqtJGseFr6FGBt2SR9c4Aqk/edit)
    - [V2 API Deprecation Plan](https://docs.google.com/document/d/1KFZogeeexOqFf13oKHloe2QAorLh9OqwQHp8JvBl9lY/edit)
