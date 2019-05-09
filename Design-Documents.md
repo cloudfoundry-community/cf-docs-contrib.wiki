@@ -225,6 +225,8 @@
 - [Invitations API](https://docs.google.com/document/d/1271CEgnj-uD2sSm6tYr0cCJy-F6jDuV1vxplAWufYnc/edit?ts=570302b1)
 - [UAA Js SDK aka OIDC Sessions / Single Sign Out](https://docs.google.com/document/d/1T4Mj8llvvhGFvbPeFMVFmHOXn34WlYnQrsawn-b2FmQ/edit#heading=h.jdhy8wvulvzz) - Done [OIDC session management](https://www.pivotaltracker.com/epic/show/3799391)
 - [UAA integration with Kubernetes & Istio](https://docs.google.com/document/d/1rE1CeMS6JD--O3bUyjVIA5JKrz8yfj4upgtoeKrH4ZA/edit) - Started
+- [Multifactor Authentication for UAA](https://docs.google.com/a/pivotal.io/document/d/1p-1KotOLaChHBk4i2-qudlStd-gee35gndSlsRS31FI/edit?usp=sharing) - Done [Epic](https://www.pivotaltracker.com/epic/show/3720865). google-authenticator support implemented
+
 
 ### CF Container Runtime
 * [cf-bosh@](http://cf-bosh.70367.x6.nabble.com/cf-bosh-Cloud-Foundry-and-Kubernetes-Integration-Efforts-tp2401.html) thread
