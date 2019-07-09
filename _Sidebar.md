@@ -83,7 +83,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [CF Runtime OG](https://www.pivotaltracker.com/n/projects/900612)
 * [CF Routing](https://www.pivotaltracker.com/n/projects/1358110)
 * [CF Routing TCP](https://www.pivotaltracker.com/n/projects/1344794)
-* [CF services API](https://www.pivotaltracker.com/projects/2105761)
+* [CF services API](https://www.pivotaltracker.com/projects/2105761) (aka SAPI)
 * [Kubo](https://www.pivotaltracker.com/n/projects/2093412)
 * [License Finder](https://www.pivotaltracker.com/n/projects/234851)
 
@@ -105,7 +105,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [Release integration](https://release-integration.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry/runtime-ci)
 * [Routing](https://cf-routing.ci.cf-app.com/)
 * [Runtime](https://runtime.ci.cf-app.com/) - [repo](https://github.com/cloudfoundry/runtime-ci)
-* [Service API](https://wings.concourse.ci/teams/sapi/pipelines/sapi)
+* [Service API](https://wings.concourse.ci/teams/sapi/pipelines/sapi) (aka SAPI)
 
 Maybe other CIs hosted on cf-app.com are [mentioned in slack](https://cloudfoundry.slack.com/messages/C0FAEKGUQ/search/cf-app.com/) ?
 
