@@ -202,6 +202,7 @@
 - [BOSH Bootloader for Operators](https://docs.google.com/document/d/1tEOXm8K2eVpy1qTi1i4YWGrO6AXhjPl3No-UyPeLZv8/edit#)
 - [BOSH-aware DNS server](https://docs.google.com/document/d/1GsS1S7XFJoeLR1kYY46u4pcX08lRDvXUrjkssuyKI4s/edit#heading=h.7kxim7xqen3v)
 - [OSS BOSH Vision and Strategy 11-2018](https://docs.google.com/document/d/1pa-d7aC707dK9vvZUYIu9iytYzM9oM8YK-0M4vTp1rA/edit#heading=h.6zfydrw5ld78)
+- [Lifecycle Management for k8s](https://docs.google.com/document/d/1T1ZrwSV9aXWmF1tmUoMyo9M9EvWd07f-Uv5IO7nSmtY/edit#) - [cf-bosh@ thread](https://lists.cloudfoundry.org/g/cf-bosh/topic/cff_sig_lifecycle/32723764?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,32723764)
 
 ### Command Line Interface (CF CLI)
 - [`cf help` redesign](https://docs.google.com/spreadsheets/d/1YasoPyhuajxcecV0QuFAtvnscR0ZZ1_vterDVXY8qDM/edit?usp=sharing) (June-July 2016)
