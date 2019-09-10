@@ -239,6 +239,7 @@
          * [WG Agenda](https://docs.google.com/document/d/1vDoVN86aELWbZWKbD8ADxGSG0IbvbJccl3IPx5XdUmE/edit#heading=h.fnkmu2coyhkx)
          * [instance sharing with service manager](https://docs.google.com/document/d/1Zhs29cseL580jLdyfQc3Gns5Rti6aj7XWFW0mWK657U/edit)
       * [Containerizing Cloud Foundry](https://docs.google.com/document/d/1_IvFf-cCR4_Hxg-L7Z_R51EKhZfBqlprrs5NgC2iO2w/edit?usp=sharing)
+      * [K8s-Native Routing for CF - Part 1: Routing to Apps on Eirini](https://docs.google.com/document/d/1EYRBVuQedU1r0zexgi8oMSOEFgaMNzM8JWBje3XuweU/edit#)
 * [TCP Routes for CFCR Services: Possible Workflows](https://docs.google.com/document/d/1RXu-o44zxwrU5gKqsghT86hXKwgPrPpSk6-TWSTlrBs/edit#) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Deprecate-route-sync-from-CFCR-to-CFAR-td8767.html)
 * [CFCR Control Plane BBR scenarios - Bloomberg](https://docs.google.com/document/d/1NybXAXxNVdzC9TtwhD7XqxQjMm8N-kUDy1pdO_s-zV8/edit) - related [story](https://www.pivotaltracker.com/story/show/158824746)
 
