@@ -63,6 +63,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [CF Diego](https://www.pivotaltracker.com/n/projects/1003146)
 * [CF Docs](https://www.pivotaltracker.com/n/projects/1140488)
 * [CF Eclipse](https://www.pivotaltracker.com/n/projects/1027166)
+* [CF Eirini](https://www.pivotaltracker.com/n/projects/2172361)
 * [CF Flintstone](https://www.pivotaltracker.com/n/projects/1406862)
 * [CF Foundation](https://www.pivotaltracker.com/n/projects/1151414)
 * [CF Garden](https://www.pivotaltracker.com/n/projects/1158420)
