@@ -162,6 +162,7 @@
    - [Cloud Foundry Integration with Istio Pilot and Envoy](https://docs.google.com/document/d/1LgLY0g39fzpg1_4zTckbH1mOuuSKGvYwp2tkakoe9ys/edit#) - Started
       - [Istio/CF model mapping](https://docs.google.com/presentation/d/1xgD3Ne-6xO-R7PK2nqVsZS_UcbKxsxHJEnjuPjCWdCo/edit#slide=id.g34922f7e31_0_2)
    - [Istio Router on the Container (Overlay) Network](https://docs.google.com/document/d/1oGhjjIQP50BcYZThsBv7s0bFCJZ1UPEoKu1YFDOPpqM/edit) - started
+   - [Istio in CF-K8s](https://docs.google.com/document/d/1D12MZbZwVPSKmq97VNSNaoJbgUchM1xSC2VRIhXu7qU/edit)
 - [Weighted Routing user experience in CF](https://docs.google.com/document/d/1XDkGEe0i2t0UHBcOjJMUJhQ_ksYh-Jes3uOJiOFEqg0/edit) - [cf-dev@thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-weighted-routing-user-experience-in-Cloud-Foundry-td8772.html)
 - [Improving Security for HTTP Ingress to CFAR Application Containers](https://docs.google.com/document/d/1DjapCLbdgGBmpuWt2P2PV-qm_vUwI_9IZHae9TbN_Pw/edit#heading=h.zd5xwj73v7p4) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Improving-Security-for-HTTP-Ingress-to-CFAR-Application-Containers-td8800.html)
 
