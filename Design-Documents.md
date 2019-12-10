@@ -16,6 +16,7 @@
          - [CLI Routes Review](https://docs.google.com/document/d/1Hr1zASf7PVzxsoPvJp1bvkJlG2ClEDm8SyhwAIkYqaM/edit#heading=h.fiewmrthtan7)
       - [V3 ASG Proposal](https://docs.google.com/document/d/1Awzf3Wo83DH0VcqRvbOloI1O8tipiw7QkpDnYzQlvrM/edit)
       - [V3 Users + Roles Proposal](https://docs.google.com/document/d/1EA65UN3Xsi0EuX-3YfbFNqtJGseFr6FGBt2SR9c4Aqk/edit)
+   - [GUID Hiding on V3 API](https://docs.google.com/document/d/1dwmuZ0zQsd2N1LzBHS14NN1XFcNEg9RFlrA1UDkbdlA/edit?usp=drivesdk)
    - [V2 API Deprecation Plan](https://docs.google.com/document/d/1KFZogeeexOqFf13oKHloe2QAorLh9OqwQHp8JvBl9lY/edit) - [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/topic/29809681#8528)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - Deployment and operations:
