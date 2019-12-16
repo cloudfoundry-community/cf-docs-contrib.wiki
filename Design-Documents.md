@@ -245,6 +245,10 @@
 * [TCP Routes for CFCR Services: Possible Workflows](https://docs.google.com/document/d/1RXu-o44zxwrU5gKqsghT86hXKwgPrPpSk6-TWSTlrBs/edit#) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Deprecate-route-sync-from-CFCR-to-CFAR-td8767.html)
 * [CFCR Control Plane BBR scenarios - Bloomberg](https://docs.google.com/document/d/1NybXAXxNVdzC9TtwhD7XqxQjMm8N-kUDy1pdO_s-zV8/edit) - related [story](https://www.pivotaltracker.com/story/show/158824746)
 
+### CF4K8S
+
+   * [CF for K8s: Index of CFF resources and discussions](https://docs.google.com/document/d/1uPLab3F0LwbpV4ryGtaERfxdOx0Q4BCvbS8J-dVG29g/edit)
+
 ### Other extension projects
 - [BlockHead: An Ethereum Smart Contract Service Broker](https://docs.google.com/document/d/1KjxLgFou7THOyMaUgFJ1McDVNv80BYvOMFCYn8tuypA/edit) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-BlockHeads-Broker-Proposal-for-Incubation-in-the-Extensions-td8713.html)
 
