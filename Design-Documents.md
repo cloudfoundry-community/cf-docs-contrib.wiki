@@ -248,6 +248,11 @@
 ### CF4K8S
 
    * [CF for K8s: Index of CFF resources and discussions](https://docs.google.com/document/d/1uPLab3F0LwbpV4ryGtaERfxdOx0Q4BCvbS8J-dVG29g/edit)
+      * [Kubernetes-idiomatic⭐️ Cloud Foundry components guidelines](https://docs.google.com/document/d/1aVQkmCGmHMuCJS9h1UfO-THcP7ENdqIZe5lYtOzcPPA/edit#heading=h.tcvz5ul4wxjp)
+      * [Running app workloads across multiple K8s clusters via a single CF control plane](https://docs.google.com/document/d/1INyD61z6v_pfN-IGgDwWCaylMWWuMyqvpN3r4_duPGo/edit#heading=h.tstaxw1unff1)
+      * [CFAR Loggregator/Eirini co-evolution discussion notes](https://docs.google.com/document/d/17WbOuPTjn2d7AONT_ffw3jcIjK2I5p-uV4gUUBPMLN8/edit#)
+      * [Garden Security for Kubernetes/Eirini Inception](https://docs.google.com/document/d/1xIh0JacuPLJNE7yebN-zD-FILkjkcNZqFc1Gpfamjmw/edit)
+      * [Volume Services in CF4K8S](https://docs.google.com/document/d/1VdZFeOZa2rvK-cEeUSDwMFFiiHpimcvaoJDWJPShyDk/edit)
 
 ### Other extension projects
 - [BlockHead: An Ethereum Smart Contract Service Broker](https://docs.google.com/document/d/1KjxLgFou7THOyMaUgFJ1McDVNv80BYvOMFCYn8tuypA/edit) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-BlockHeads-Broker-Proposal-for-Incubation-in-the-Extensions-td8713.html)
