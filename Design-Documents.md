@@ -7,6 +7,7 @@
    - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its [progressive API changes rollouts](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing) 
    - [API style guide](https://github.com/cloudfoundry/cc-api-v3-style-guide)
    - [V3 API Proposals index](https://docs.google.com/document/d/1g48YPBfwXT8kNrJYroBNkhlCtROe53INEEzvhQaAUOI/edit)
+      - [V3 Asynchronous Operations Proposal](https://docs.google.com/document/d/1CWmumhtyY0EAatDmg0zNkSSfpMDAHKfAIpoQI6whaC4/edit#heading=h.9gyizaiw43on)
       - [V3 Audit Events Proposal](https://docs.google.com/document/d/1MbTBD-dgu4zb2wlr4c3UETbaCtwSBUnOvgqzWYX967E/edit#heading=h.mh4vgzhx39zy)
       - [V3 Domains Proposal](https://docs.google.com/document/d/1HbJU3zYwiMVveIh_I4rJFDf-1zd9DxUiwRm9FsaWe_s/edit)
       - [V3 environment variable group proposal](https://docs.google.com/document/d/16xqyAhlNRQ6qbekpe1divRR2RPaUejK21NGXOCzO3zo/edit)
