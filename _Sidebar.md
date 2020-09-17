@@ -22,6 +22,9 @@
 * [Adding New Services](http://docs.cloudfoundry.org/services/)
 * [Project Incubator](https://docs.google.com/a/pivotal.io/document/d/1_Jh-Dobalgie-w6Yp1-QSGKf0LEpBBit-mB3oYCBbtg/edit)
 * [[Reporting Security Vulnerabilities]]
+* CFF vulnerability mgt
+   * [meeting minutes](https://docs.google.com/document/d/1XPfRbh-UP6hwZXC99YV7Vz2N63Psm0o-npcwXnekHCA/edit#)
+   * [process flowchart](https://drive.google.com/file/d/1KTr3SzCimRirk06U6vK8ghur5SSr9wkc/view?usp=sharing)
 * [[CAB meeting minutes]]
 
 ### Latest CF Releases
