@@ -72,6 +72,7 @@
 * https://github.com/springernature/cf-sonarqube-buildpack
 * https://github.com/alexandreroman/markdown-buildpack
     * a buildpack that converts Markdown pages to HTML pages
+* https://github.com/GoogleCloudPlatform/buildpacks
 
 ### Known-to-work unmodified Heroku buildpacks:
 
