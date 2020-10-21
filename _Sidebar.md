@@ -60,6 +60,7 @@ Roadmaps are reflected in pivotal trackers. [Tracker Instructions](https://www.p
 * [CF Containerization/quarks](https://www.pivotaltracker.com/n/projects/2192232)
 * [CF Container Networking](https://www.pivotaltracker.com/n/projects/1498342)
 * [CF CAPI](https://www.pivotaltracker.com/n/projects/966314)
+* [CF API K8s Evolution](https://www.pivotaltracker.com/n/projects/2468497)
 * [CredHub](https://www.pivotaltracker.com/n/projects/1977341)
 * [CF CLI](https://www.pivotaltracker.com/n/projects/892938)
 * [CF CLI V3 acceleration](https://www.pivotaltracker.com/n/projects/2196383)
