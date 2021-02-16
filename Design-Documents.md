@@ -1,4 +1,4 @@
-### Application Runtime
+### Application Runtime / CAPI
 
 - [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Not started
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
@@ -6,7 +6,7 @@
 - CC API V3 - Started [details](https://www.pivotaltracker.com/epic/show/1334418) 
    - [App Process Types](https://docs.google.com/a/pivotal.io/document/d/1-dF6xK4Qb6f6jYLGZOHqcZI4N3whhV9oQFg83katQH0/edit#heading=h.p38h03aa9gy0) and its [progressive API changes rollouts](https://drive.google.com/file/d/0B8_a6MZ3KbMlcG5aMkVLSEZDdkE/view?usp=sharing) 
    - [API style guide](https://github.com/cloudfoundry/cc-api-v3-style-guide)
-   - [V3 API Proposals index](https://docs.google.com/document/d/1g48YPBfwXT8kNrJYroBNkhlCtROe53INEEzvhQaAUOI/edit) and [Services VAT progress spreadsheet](https://docs.google.com/spreadsheets/d/1s1MlwosXoyCrD_1E2oUMgqsnmnDBLJjV8hUBP3JAMIs/edit#gid=1281850809)
+   - [V3 API Proposals index](https://docs.google.com/document/d/1g48YPBfwXT8kNrJYroBNkhlCtROe53INEEzvhQaAUOI/edit) 
       - [V3 Asynchronous Operations Proposal](https://docs.google.com/document/d/1CWmumhtyY0EAatDmg0zNkSSfpMDAHKfAIpoQI6whaC4/edit#heading=h.9gyizaiw43on)
       - [V3 Audit Events Proposal](https://docs.google.com/document/d/1MbTBD-dgu4zb2wlr4c3UETbaCtwSBUnOvgqzWYX967E/edit#heading=h.mh4vgzhx39zy)
       - [V3 Domains Proposal](https://docs.google.com/document/d/1HbJU3zYwiMVveIh_I4rJFDf-1zd9DxUiwRm9FsaWe_s/edit)
@@ -106,6 +106,40 @@
 - [Advanced Deployment Strategies Proposal](https://docs.google.com/document/d/1C0uT5BDUjzcVnFx_h-LqNle1zKMqDdS22usmmNV00IE/edit)
 
 
+### Services
+- [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
+- [Service Dashboard SSO](https://docs.google.com/a/pivotal.io/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
+- [Service Usage Events](https://docs.google.com/a/pivotal.io/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Complete ([Documentation](http://apidocs.cloudfoundry.org/))
+- [Update service instance (e.g. upgrade plan)](https://docs.google.com/a/pivotal.io/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
+- [Asynchronous Service Instance Provisioning](https://docs.google.com/document/d/12ghe1B3YPhHLGcAOgJe_1PcpDUbhaaz1RentoWepwsA/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/asynchronous-operations.html))
+- [Arbitrary Provision Parameters](https://docs.google.com/document/d/1QYHH3T4Dy1tjLj-FrkrVhgfgCzQCyIlTCIPBe9RMFAs/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api-v2.5.html))
+- [Provision credentials without bind (Service Keys)](https://docs.google.com/document/d/1rHH-QeMKHEksLoFKYh3XfzSY3EBgQCf-tFoj0SF0a7Q/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
+- [User-managed (Private) Service Brokers](https://docs.google.com/document/d/1azArNcDtOjiq5wHx0BCS3OABfJf1PufPmc0OqfkFq7c/edit?usp=sharing) - In progress [details](https://www.pivotaltracker.com/epic/show/1958398)
+- [Service Broker User delegation during provisionning](https://docs.google.com/document/d/1DoAbJa_YiGIJbOZ_zPzakh7sc4TB9Tmadq41cfSX0dw/edit?usp=sharing) ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-service-broker-user-delegation-beyond-service-dashboard-tt2658.html))- Not started
+- [Reducing state in service brokers](https://docs.google.com/document/d/1QzrG3d9-RgB7v5W44jnwgDuQWgqqPosASyCunLwfYF0/edit)
+- Kubo: [Kubernetes on bosh](https://docs.google.com/document/d/1ZOFD5nBQC_vh9CmKHOGT7ugtNaJQ1t03jkLVsyDOH6k/edit#). [Slides](https://docs.google.com/presentation/d/1z-qGCcHLlPpz5LtS0TOcvBZIK4hUQ4GhB-jjQyHEF3c/edit#slide=id.g1d413a0051_0_13), cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Incubation-Proposal-Kubo-Kubernetes-on-BOSH-td6856.html) - Started 
+- Sharing services instances across orgs and spaces:
+   - [Proposal email thread](http://cf-dev.70369.x6.nabble.com/Re-cf-dev-Re-Proposal-Sharing-service-instances-across-orgs-and-spaces-td7101.html)
+   - [UX and CAPI changes](https://docs.google.com/document/d/1lPdHCOJ7lZIJkSN6bTaG5xpv5_AFP_eupZsXGc99ufo/edit#)
+   - [CAPI Service Instance Sharing Design](https://docs.google.com/document/d/1V5m7L6TPMdR1phRWqzjzCoQIlw44FWZHjKxBsDjUaQQ/edit#heading=h.jrol36ywo0sr)
+      - [Explore: Shared Service Instance Resource](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#heading=h.l69z41xu7ian)
+      - [Explore: Using a /v3/service_instance_shares Endpoint](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#)
+- [Orphan service mitigation](https://docs.google.com/document/d/11iXxAciCIQpCvrnzmGoEqQIbIVxpn6VDYlm_SVuq9TU/edit) - [Story](https://www.pivotaltracker.com/story/show/154966738)
+- [Multi-Service Registration](https://docs.google.com/document/d/1_OBnFCsL3ru43PEXocsCc3EuGaM0YLHjr0iAoXnakt4/edit#) 
+- [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
+   - [CLI Design: Supporting Asynchronous Bindings](https://docs.google.com/document/d/1nFnfIs-PT5HQHuyx8_rre_KgxS8AXcMfpP0daHSvOIc/edit?ts=5b102d19#)
+   - [CC API Design: Asynchronous Service Bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#heading=h.b2k32ao90y6z) - [Story](https://www.pivotaltracker.com/story/show/155360889)
+- Granular updates ([sapi epic](https://www.pivotaltracker.com/epic/show/4177932)
+   - [Feature Narrative: Service Instance Upgrades](https://docs.google.com/document/d/11a0iAX7oQjKk2YdbBb-NvU9MnFchGO8ncDb7LGgwB_Q/edit)
+   - [servicebroker/#628 pr](https://github.com/openservicebrokerapi/servicebroker/pull/628)
+   - [**Explore** Minimal Granular Upgrades Experience](https://docs.google.com/document/d/1UyQrbPUWw-6tk0mUuaOIrok-yRHZPqLEayefH3U3wJU/edit#)
+- Independent service manager
+   - [Phage Exploration](https://docs.google.com/document/d/14s4v4A6hxhE7HNHptD-V_JVAHnZoQiXYgmsg-3MYKlk/edit#heading=h.rhd8ec6ztpw)
+   - [Decision making time: Amoeba vs Phage](https://docs.google.com/document/d/1DvkaxfYAbRuuFhBKJW06wfwe28q49SxP4rk-hgaibP0/edit)
+- [Services CAPI V3 VAT progress spreadsheet](https://docs.google.com/spreadsheets/d/1s1MlwosXoyCrD_1E2oUMgqsnmnDBLJjV8hUBP3JAMIs/edit#gid=1281850809)
+
+
+
 ### Logging (see also [loggregator project board](https://github.com/cloudfoundry/loggregator-release/projects/1))
 - [Application Logging with Loggregator](https://docs.google.com/a/pivotal.io/document/d/1MrIAia4QRDSQH0lPwxRB9_ChNVIhB-ZrSnSE3AivQVw/edit)  - Implemented
 - [Go Runtime instrumentation](https://docs.google.com/document/d/1fqw4GeQ1LEZXpYSbG9m9ganXxt9xYwfzSULOfgjZ2R8/edit)  - Implemented
@@ -170,37 +204,6 @@
    - [Istio in CF-K8s](https://docs.google.com/document/d/1D12MZbZwVPSKmq97VNSNaoJbgUchM1xSC2VRIhXu7qU/edit)
 - [Weighted Routing user experience in CF](https://docs.google.com/document/d/1XDkGEe0i2t0UHBcOjJMUJhQ_ksYh-Jes3uOJiOFEqg0/edit) - [cf-dev@thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-weighted-routing-user-experience-in-Cloud-Foundry-td8772.html)
 - [Improving Security for HTTP Ingress to CFAR Application Containers](https://docs.google.com/document/d/1DjapCLbdgGBmpuWt2P2PV-qm_vUwI_9IZHae9TbN_Pw/edit#heading=h.zd5xwj73v7p4) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Improving-Security-for-HTTP-Ingress-to-CFAR-Application-Containers-td8800.html)
-
-### Services
-- [Cloud Foundry Service Broker v2 API](https://docs.google.com/a/pivotal.io/document/d/1qXnEI0pfTs_nUq4w4iMr3RHknLYgFDTYvOe76hugg28/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
-- [Service Dashboard SSO](https://docs.google.com/a/pivotal.io/document/d/1ojU5lFgVcLf9BCKIO481xdweFAb-Y3Vj1CM6KhmqSis/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/dashboard-sso.html))
-- [Service Usage Events](https://docs.google.com/a/pivotal.io/document/d/1OTH9CGxaSmfDf3F1rkZmSIN3ylGxD6YltCebz14hLoQ/edit) - Complete ([Documentation](http://apidocs.cloudfoundry.org/))
-- [Update service instance (e.g. upgrade plan)](https://docs.google.com/a/pivotal.io/document/d/1SITSBB4WKlpBoV3akTwLOk7olFF_ZhRdv8RtPunMM2I/edit) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
-- [Asynchronous Service Instance Provisioning](https://docs.google.com/document/d/12ghe1B3YPhHLGcAOgJe_1PcpDUbhaaz1RentoWepwsA/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/asynchronous-operations.html))
-- [Arbitrary Provision Parameters](https://docs.google.com/document/d/1QYHH3T4Dy1tjLj-FrkrVhgfgCzQCyIlTCIPBe9RMFAs/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api-v2.5.html))
-- [Provision credentials without bind (Service Keys)](https://docs.google.com/document/d/1rHH-QeMKHEksLoFKYh3XfzSY3EBgQCf-tFoj0SF0a7Q/edit?usp=sharing) - Complete ([Documentation](http://docs.cloudfoundry.org/services/api.html))
-- [User-managed (Private) Service Brokers](https://docs.google.com/document/d/1azArNcDtOjiq5wHx0BCS3OABfJf1PufPmc0OqfkFq7c/edit?usp=sharing) - In progress [details](https://www.pivotaltracker.com/epic/show/1958398)
-- [Service Broker User delegation during provisionning](https://docs.google.com/document/d/1DoAbJa_YiGIJbOZ_zPzakh7sc4TB9Tmadq41cfSX0dw/edit?usp=sharing) ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-service-broker-user-delegation-beyond-service-dashboard-tt2658.html))- Not started
-- [Reducing state in service brokers](https://docs.google.com/document/d/1QzrG3d9-RgB7v5W44jnwgDuQWgqqPosASyCunLwfYF0/edit)
-- Kubo: [Kubernetes on bosh](https://docs.google.com/document/d/1ZOFD5nBQC_vh9CmKHOGT7ugtNaJQ1t03jkLVsyDOH6k/edit#). [Slides](https://docs.google.com/presentation/d/1z-qGCcHLlPpz5LtS0TOcvBZIK4hUQ4GhB-jjQyHEF3c/edit#slide=id.g1d413a0051_0_13), cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Incubation-Proposal-Kubo-Kubernetes-on-BOSH-td6856.html) - Started 
-- Sharing services instances across orgs and spaces:
-   - [Proposal email thread](http://cf-dev.70369.x6.nabble.com/Re-cf-dev-Re-Proposal-Sharing-service-instances-across-orgs-and-spaces-td7101.html)
-   - [UX and CAPI changes](https://docs.google.com/document/d/1lPdHCOJ7lZIJkSN6bTaG5xpv5_AFP_eupZsXGc99ufo/edit#)
-   - [CAPI Service Instance Sharing Design](https://docs.google.com/document/d/1V5m7L6TPMdR1phRWqzjzCoQIlw44FWZHjKxBsDjUaQQ/edit#heading=h.jrol36ywo0sr)
-      - [Explore: Shared Service Instance Resource](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#heading=h.l69z41xu7ian)
-      - [Explore: Using a /v3/service_instance_shares Endpoint](https://docs.google.com/document/d/1mzWw3JOOqYZoo4OJbpZ0Dr0g_3OzvcHC5WiuL27VihQ/edit#)
-- [Orphan service mitigation](https://docs.google.com/document/d/11iXxAciCIQpCvrnzmGoEqQIbIVxpn6VDYlm_SVuq9TU/edit) - [Story](https://www.pivotaltracker.com/story/show/154966738)
-- [Multi-Service Registration](https://docs.google.com/document/d/1_OBnFCsL3ru43PEXocsCc3EuGaM0YLHjr0iAoXnakt4/edit#) 
-- [Async service bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#) - [Story](https://www.pivotaltracker.com/story/show/155360889)
-   - [CLI Design: Supporting Asynchronous Bindings](https://docs.google.com/document/d/1nFnfIs-PT5HQHuyx8_rre_KgxS8AXcMfpP0daHSvOIc/edit?ts=5b102d19#)
-   - [CC API Design: Asynchronous Service Bindings](https://docs.google.com/document/d/1qbQBZVRAmOotabW-oFuvuLqi0yo_w690lrWGpV_2LWU/edit#heading=h.b2k32ao90y6z) - [Story](https://www.pivotaltracker.com/story/show/155360889)
-- Granular updates ([sapi epic](https://www.pivotaltracker.com/epic/show/4177932)
-   - [Feature Narrative: Service Instance Upgrades](https://docs.google.com/document/d/11a0iAX7oQjKk2YdbBb-NvU9MnFchGO8ncDb7LGgwB_Q/edit)
-   - [servicebroker/#628 pr](https://github.com/openservicebrokerapi/servicebroker/pull/628)
-   - [**Explore** Minimal Granular Upgrades Experience](https://docs.google.com/document/d/1UyQrbPUWw-6tk0mUuaOIrok-yRHZPqLEayefH3U3wJU/edit#)
-- Independent service manager
-   - [Phage Exploration](https://docs.google.com/document/d/14s4v4A6hxhE7HNHptD-V_JVAHnZoQiXYgmsg-3MYKlk/edit#heading=h.rhd8ec6ztpw)
-   - [Decision making time: Amoeba vs Phage](https://docs.google.com/document/d/1DvkaxfYAbRuuFhBKJW06wfwe28q49SxP4rk-hgaibP0/edit)
 
 ### BOSH
 - See https://github.com/cloudfoundry/bosh-notes#bosh-notes for recent bosh design proposals
