@@ -18,6 +18,9 @@
       - [V3 ASG Proposal](https://docs.google.com/document/d/1Awzf3Wo83DH0VcqRvbOloI1O8tipiw7QkpDnYzQlvrM/edit)
       - [V3 Users + Roles Proposal](https://docs.google.com/document/d/1EA65UN3Xsi0EuX-3YfbFNqtJGseFr6FGBt2SR9c4Aqk/edit)
    - [GUID Hiding on V3 API](https://docs.google.com/document/d/1dwmuZ0zQsd2N1LzBHS14NN1XFcNEg9RFlrA1UDkbdlA/edit?usp=drivesdk)
+   - [To-many relationships](https://docs.google.com/document/d/1vNPdobA21D_eLt73z5erDDDbd3ScSC3eCMX62Xi_lfo/edit) from [slack thread](https://cloudfoundry.slack.com/archives/CJ8UUQWCU/p1593534419059500)
+   - [Error codes](https://docs.google.com/document/d/1Hnl0WDbMGIvr_4eekr8nGJZaB-JTC3CKgJbaDcLLZMk/edit) from [slack thread](https://cloudfoundry.slack.com/archives/CJ8UUQWCU/p1593534419059500)
+   - [Manifest diffing (to support diff output on push)](https://docs.google.com/document/d/1ZvUN6wzyZ7Ik9ebbJy3w4ZR-gK0kkONRp_7wtobf2mg/edit) from [slack thread](https://cloudfoundry.slack.com/archives/CJ8UUQWCU/p1593534419059500) 
    - [V2 API Deprecation Plan](https://docs.google.com/document/d/1KFZogeeexOqFf13oKHloe2QAorLh9OqwQHp8JvBl9lY/edit) - [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/topic/29809681#8528)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - Deployment and operations:
