@@ -137,6 +137,8 @@
    - [Phage Exploration](https://docs.google.com/document/d/14s4v4A6hxhE7HNHptD-V_JVAHnZoQiXYgmsg-3MYKlk/edit#heading=h.rhd8ec6ztpw)
    - [Decision making time: Amoeba vs Phage](https://docs.google.com/document/d/1DvkaxfYAbRuuFhBKJW06wfwe28q49SxP4rk-hgaibP0/edit)
 - [Services CAPI V3 VAT progress spreadsheet](https://docs.google.com/spreadsheets/d/1s1MlwosXoyCrD_1E2oUMgqsnmnDBLJjV8hUBP3JAMIs/edit#gid=1281850809)
+- [Improving `cf service` UX](https://docs.google.com/document/d/16MNsq2PpDRjAB_oEDixQHZdbS7mDVg-1Lx_9ugYxFpg/)
+- [Enhanced experience for Service Bindings in the CF CLI](https://docs.google.com/document/d/1fHmEqer3SphWdSDFlgunQJeyO5pHCB1mW60uZHXii_0/edit)
 
 
 
