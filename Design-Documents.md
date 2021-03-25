@@ -1,6 +1,6 @@
 ### Application Runtime / CAPI
 
-- [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Not started
+- [Cloud Controller API Semantic Versioning](https://docs.google.com/document/d/1wWqqgSJsLc4FFvRhSUo6m7hriJm0J6U_kiMbAJFvMb8/edit?usp=sharing)- Replaced by CAPI V3
 - [IBM Design Proposal for High Availability Policies in v2](https://docs.google.com/document/d/1KIiC8HGb7dWvenMM1b6WTZ_Vjj_ab1mx6MoeFLtW7DE/edit?usp=sharing) - Not started
 - [Users and Roles Improvements ](https://docs.google.com/document/d/1C8maLOAXYIbCrxY4zoPjgifoE1CPZsyN4ey8W-VERwA/edit?usp=sharing) - seems to have been removed?
 - CC API V3 - Started [details](https://www.pivotaltracker.com/epic/show/1334418) 
@@ -24,7 +24,7 @@
    - [V2 API Deprecation Plan](https://docs.google.com/document/d/1KFZogeeexOqFf13oKHloe2QAorLh9OqwQHp8JvBl9lY/edit) - [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/topic/29809681#8528)
 - [Event Notification](https://docs.google.com/document/d/1GrIAf8EjW_mz3HUg5Nn4R43d28IkeqH2iYQZHQLfDDQ/edit#) - Not started
 - Deployment and operations:
-   - [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Started
+   - [Decomposing cf-release and Extracting Deployment Strategies](https://docs.google.com/document/d/1Viga_TzUB2nLxN_ILqksmUiILM1hGhq7MBXxgLaUOkY/edit#heading=h.qam414rpl0xe) - Completed
    - [Support for split deployments in cf-deployment](https://docs.google.com/document/d/1l4v7ocYph_Al20j6TVF6ylRrUKyFH9hSwxxSbIcZ0wM/edit#heading=h.4o5dyhtmsd2i) - (cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-split-deployments-in-cf-deployment-td7524.html))
    - [CF-Deployment 5.0 Scope](https://docs.google.com/document/d/1C8DYPaohFHN8pg1QHQQtgqaZqoGXATSf3ErDaML4FPQ/edit?usp=sharing)
    - [CF-Deployment 6.0 Scope](https://docs.google.com/document/d/1LMr2Ik5T_3lY99I6CBE5_1-hRRixBlDPPqKxh-rARR0/edit#)
@@ -32,14 +32,14 @@
 - Placement and isolation 
     - [App Placement and High Availability Placement Pools](https://docs.google.com/a/pivotal.io/document/d/1GNjQwGBh0BvfAYpX0LTUYn6h4oLz7v4P9pNy0xHZtMw/edit#) - Old, the latest on this proposal is now in Elastic Clusters listed below
    - Elastic Clusters
-      - Original [CF elastic clusters](https://docs.google.com/document/d/1BZL4GwluaRtUVfeW-j8_ezBJQmwnhGqcMNvQIy9ltZE/edit#) proposal. [Started](https://www.pivotaltracker.com/epic/show/2225040)
+      - Original [CF elastic clusters](https://docs.google.com/document/d/1BZL4GwluaRtUVfeW-j8_ezBJQmwnhGqcMNvQIy9ltZE/edit#) proposal. [Story](https://www.pivotaltracker.com/epic/show/2225040)
       - [Service Discovery within Elastic Clusters](https://docs.google.com/document/d/1aMpIXsPpB6O_oJsoazOl7kGajc3sRnlrflQFCtysfx8/edit)
    - [Workload isolation](https://docs.google.com/document/d/1LXpgzq3DEw1-2sutws1S43f5gz0b13ZS9x5ni5qqVZ0/edit#)
-   - [Isolation segments](https://docs.google.com/document/d/1JPjKxo0JT5rqKZV1XtpydL6ehlyKIk7ipNWMCz2xyKE/edit) - Started
-      - [Routing for Isolation Segments](https://docs.google.com/document/d/1FFW8YwKeBK1DuSXFHH_wxGpSZpOpkPN5yOUB-03whsI/edit#heading=h.pho1q7ub9qvs) - Started
+   - [Isolation segments](https://docs.google.com/document/d/1JPjKxo0JT5rqKZV1XtpydL6ehlyKIk7ipNWMCz2xyKE/edit) - Completed
+      - [Routing for Isolation Segments](https://docs.google.com/document/d/1FFW8YwKeBK1DuSXFHH_wxGpSZpOpkPN5yOUB-03whsI/edit#heading=h.pho1q7ub9qvs) - Implemented
       - [V3 CC API adaptions for Isolation segments](https://docs.google.com/document/d/1QhAXY8bpwVv0e2vlbslcStFjbS1JK1G-xv8QHW8dBn8/edit)
       - [Loggregator Isolation](https://docs.google.com/document/d/1w_j6pf9v-lobXEfUmOYWKTyCtRLmKsOayVRfS2kZQPs/edit#heading=h.h4kd8w9hjl6t) - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Feature-Narrative-Isolated-Loggregator-Components-td8484.html) thread
-- [CF Java client 2.0 redesign](https://docs.google.com/document/d/1Ui-67dBPYoADltErL80xXYEr_INPqdNJG9Va4gPBM-I/edit#heading=h.7gypq7vjwrk2) - Started
+- [CF Java client 2.0 redesign](https://docs.google.com/document/d/1Ui-67dBPYoADltErL80xXYEr_INPqdNJG9Va4gPBM-I/edit#heading=h.7gypq7vjwrk2) - Implemented
 - [Application Security Groups](https://docs.google.com/document/d/1519mrEKPuJmDKR3G-adV6eQFXkxY4cTObtzQrCCE2vM) - Implemented ([docs](http://docs.cloudfoundry.org/adminguide/app-sec-groups.html))
 - [App Containers - Warden Docker Comparsion](https://docs.google.com/a/pivotal.io/document/d/14GadHWivndeC-iyP-dChUPXbfptPCg5Sl7inD97jimc/edit#heading=h.ua3g628t91zg) - Implemented
 - [Performance Acceptance Testing Suite](https://docs.google.com/document/d/1LiFyOtt8tNSfJQwlgBpMD_vqYVDNTy4Oj3LqZidgL18/edit?usp=sharing)
@@ -85,7 +85,7 @@
          - [LDAP integration in nfs-volume-release](https://docs.google.com/document/d/1DLLbCNSRcE4jTcTLQrRWFCIWseXYSAjqlY2Csu0ws18/edit#)
 - [Application autoscaling service](https://docs.google.com/document/d/1HHhj9ZK-trI_VVDR34bwOnWem83UAq5_Pjr9imRTazY/edit#heading=h.rvipb1o68uyt)
 - Application life cycle
-   - [Application Releases and Rollback](https://docs.google.com/document/d/1sIViZyeCri2URHAt57YW4n482cBav3b5dOgP6D_vr4A/edit#heading=h.1086xxj7y653) - HPE suggested Not started ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Application-Releases-and-Rollback-Feature-Narrative-td4815.html#a4819))
+   - [Application Releases and Rollback](https://docs.google.com/document/d/1sIViZyeCri2URHAt57YW4n482cBav3b5dOgP6D_vr4A/edit#heading=h.1086xxj7y653) - HPE suggested. Not started. Replaced CAPI V3 ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Application-Releases-and-Rollback-Feature-Narrative-td4815.html#a4819))
    - [Zero downtime application updates](https://docs.google.com/document/d/116I_mOWjZcPeIbUvvsh-jAcwpoE_mGPD_SkCel5xXuU/edit#heading=h.ah2mu674txs8) ([cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Platform-support-zero-downtime-deployments-td6659.html))
 - Security
    - [Proposed approach for installing trusted system certificates in containers](https://docs.google.com/document/d/1csNcaP8dqq6RALCfCOCuOg00uPPlaL8OcD45R9oPor4/edit#) - ([Slack thread](https://cloudfoundry.slack.com/archives/buildpacks/p1464208781001020))
@@ -96,7 +96,7 @@
 - [CF Dev](https://docs.google.com/document/d/1QBTstRXN-1MmINZr1b1G5K6cM6bptQRvsafg_nyP8I8/edit#) local Bosh/CF/Service deployment - [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-Incubation-in-the-Extensions-PMC-CF-Dev-tp8392.html) thread.
    - [CF Dev Telemetry](https://docs.google.com/document/d/1nyKGaS9HDs7jcL2VMI9NRxFP1NPO4Xc1RDhzJT939o0/edit)
 - [Egress Policies with Service Brokers](https://docs.google.com/document/d/1Irnjmu4gWrWjqF196xnl6IxZjH6Vif0NT9Mn6QuRjpg/edit?usp=sharing) - Cf-dev@ [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Automating-Security-Groups-and-Brokered-Services-td8456.html)
-- [Metadata for Cloud Controller API Resources](https://docs.google.com/a/pivotal.io/document/d/1Ebko_wNu4wWLnAdHg6wmydEMTx_IdwYnb4Ys0mxVmM4/edit?disco=AAAAB5L1r5A&ts=5b22a753&usp=comment_email_document) - Started [user manual](https://docs.cloudfoundry.org/adminguide/metadata.html)
+- [Metadata for Cloud Controller API Resources](https://docs.google.com/a/pivotal.io/document/d/1Ebko_wNu4wWLnAdHg6wmydEMTx_IdwYnb4Ys0mxVmM4/edit?disco=AAAAB5L1r5A&ts=5b22a753&usp=comment_email_document) - Implemented [user manual](https://docs.cloudfoundry.org/adminguide/metadata.html)
    - [Metadata Workflows With CLI Options](https://docs.google.com/document/d/1fVO3nA0T5uApN5yWqSZaD3ddZQClCzogeivKxhriLJs/edit)
    - Metadata in application manifest [story](https://www.google.com/url?q=https://www.pivotaltracker.com/story/show/163924841&sa=D&ust=1556285461435000&usg=AFQjCNGMrPNv0dgD-Me4ar5mb5Z82Cw1iA)
 - [Server side app manifest](https://docs.google.com/document/d/1JBWFP86t5mgu7_Cie97AIDlsFGyHIGsfJb3kmcNtHZE/edit?ts=5a58115a) - started [cf-dev@ thread](https://lists.cloudfoundry.org/g/cf-dev/message/7649?p=,,,20,0,0,0::Created,,proposal+to+move+app+manifest+processing+logic+to+a+server+side+API,20,2,0,8011437) [epic](https://www.pivotaltracker.com/epic/show/3867153)
@@ -117,7 +117,7 @@
 - [User-managed (Private) Service Brokers](https://docs.google.com/document/d/1azArNcDtOjiq5wHx0BCS3OABfJf1PufPmc0OqfkFq7c/edit?usp=sharing) - In progress [details](https://www.pivotaltracker.com/epic/show/1958398)
 - [Service Broker User delegation during provisionning](https://docs.google.com/document/d/1DoAbJa_YiGIJbOZ_zPzakh7sc4TB9Tmadq41cfSX0dw/edit?usp=sharing) ( [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-service-broker-user-delegation-beyond-service-dashboard-tt2658.html))- Not started
 - [Reducing state in service brokers](https://docs.google.com/document/d/1QzrG3d9-RgB7v5W44jnwgDuQWgqqPosASyCunLwfYF0/edit)
-- Kubo: [Kubernetes on bosh](https://docs.google.com/document/d/1ZOFD5nBQC_vh9CmKHOGT7ugtNaJQ1t03jkLVsyDOH6k/edit#). [Slides](https://docs.google.com/presentation/d/1z-qGCcHLlPpz5LtS0TOcvBZIK4hUQ4GhB-jjQyHEF3c/edit#slide=id.g1d413a0051_0_13), cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Incubation-Proposal-Kubo-Kubernetes-on-BOSH-td6856.html) - Started 
+- Kubo: [Kubernetes on bosh](https://docs.google.com/document/d/1ZOFD5nBQC_vh9CmKHOGT7ugtNaJQ1t03jkLVsyDOH6k/edit#). [Slides](https://docs.google.com/presentation/d/1z-qGCcHLlPpz5LtS0TOcvBZIK4hUQ4GhB-jjQyHEF3c/edit#slide=id.g1d413a0051_0_13), cf-dev [thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Incubation-Proposal-Kubo-Kubernetes-on-BOSH-td6856.html) - Implemented
 - Sharing services instances across orgs and spaces:
    - [Proposal email thread](http://cf-dev.70369.x6.nabble.com/Re-cf-dev-Re-Proposal-Sharing-service-instances-across-orgs-and-spaces-td7101.html)
    - [UX and CAPI changes](https://docs.google.com/document/d/1lPdHCOJ7lZIJkSN6bTaG5xpv5_AFP_eupZsXGc99ufo/edit#)
@@ -171,16 +171,16 @@
 
 - [Cloud Foundry Buildpacks](https://docs.google.com/a/pivotal.io/document/d/19rrGUVQtAyEw5yXiqWftRlWgoNnuqWSzG5AM-jvnQ0U/view) - Implemented
 - [ALM and CI Integration](https://docs.google.com/a/pivotal.io/document/d/1_C3OWS6giWx4JL_IL9YLA6jcppyQLVD-YjR0GeA8Z0s/edit#heading=h.ngubbq50ycrf) - Not started
-- [Mapping Buildpack dependencies](https://docs.google.com/document/d/1y0KoHCZ5r1kCShjipnqOjcpooxPmdbaq1p9cFxi6wGA/edit#heading=h.tmszv8j6cnfd) - Not started
+- [Mapping Buildpack dependencies](https://docs.google.com/document/d/1y0KoHCZ5r1kCShjipnqOjcpooxPmdbaq1p9cFxi6wGA/edit#heading=h.tmszv8j6cnfd) - Implemented
 - [Buildpacks: binary audit trail epic](https://docs.google.com/document/d/1vKHD0ulIq3Vw3J6-wI7AZ3peu2ZnPdXLYh0F1Rl-w8s/edit#) - Implemented
 - [Staging & Runtime Hooks](https://docs.google.com/document/d/1PnTtTLwXOTG7f70ilWGlbTbi1LAXZu9zYnrUVvjr31I/edit) - Proposed (HP)
 - [Binary service broker](https://docs.google.com/document/d/145aOpNoq7BpuB3VOzUIDh-HBx0l3v4NHLYfW8xt2zK0/edit)
 - [Admin buildpack location](https://docs.google.com/document/d/1APcx1EbdRDtGiUfXEbiM2-7Sq-wxMGS85a5ICt65HTc/edit#) - (HPE suggestion in [cf-dev thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Admin-Buildpack-Location-Feature-Narrative-tt4843.html) )
 - Multiple buildpacks:
    - ~~[Multiple CF Buildpack Support](https://docs.google.com/document/d/1YEzw_g1MRBzEOhSGNPVLHpyf2BGHqFITy38fsDnDBfI/edit#heading=h.kmy9rovl1amn)~~ - discarded
-   - [First-class support for multi-buildpacks & staging policies](https://docs.google.com/document/d/1J9Iw309UwzGC4zoxSp1rcS47XxlfrrMkYxBpiDeKfYc/edit#heading=h.999udqt6tqjo) - Not started 
+   - [First-class support for multi-buildpacks & staging policies](https://docs.google.com/document/d/1J9Iw309UwzGC4zoxSp1rcS47XxlfrrMkYxBpiDeKfYc/edit#heading=h.999udqt6tqjo) - Implemented 
    - [Multiple CF Buildpack Support v2](https://docs.google.com/document/d/1QPdlJuPOwPkoeFIbaMZ8qPlEEeQNIlpJlDya-VL8VVU/edit#)
-- [Buildpack-related meta-data](https://docs.google.com/document/d/1k7WFhnig2qVg5chLztFerGhUU5KCkOfQRczcxcVkhbg/edit) - Orange proposed - Not started
+- [Buildpack-related meta-data](https://docs.google.com/document/d/1k7WFhnig2qVg5chLztFerGhUU5KCkOfQRczcxcVkhbg/edit) - Orange proposed - Addressed by CNB
 - [Private stacks](https://docs.google.com/document/d/1_540iCJlMWQw7q4-JZHKYY_Pk3fmhcJk-vurAM4DcZQ/edit#heading=h.3mvajqhddg1n) - (Proposed by NTT, [cf-dev@](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-of-Private-Stacks-Stacks-for-limited-users-Re-Private-Stacks-Stacks-for-limited-user-tt6039.html))
 
 ### Routing
@@ -199,10 +199,10 @@
 - [Route integrity](https://docs.google.com/document/d/1zkPVGNnBX18rWdOpinIEtRxte3kwpVhIyS9_WM3ITqM/edit#heading=h.njcysl3usun) (Increasing Availability of Applications and the Platform Management plane during Failures with Route Registration)
 - [Mutual TLS between external clients and apps in CF](https://docs.google.com/document/d/1S9NEuKyxzwI0Rn_-uLxnRQ6KFKwUm59Ot1ZYcK30XUo/edit#heading=h.ajo4szn489w5) - [Complete](https://www.pivotaltracker.com/n/projects/1358110/stories/149335203)
 - Istio integration
-   - [Technical Design for New Routing Control Plane](https://docs.google.com/document/d/1VldkvgWPUh13o5RCNjSvzoPFhbY9BtLqBDdk2k0z9fw/edit) leveraging Istio. - Started
+   - [Technical Design for New Routing Control Plane](https://docs.google.com/document/d/1VldkvgWPUh13o5RCNjSvzoPFhbY9BtLqBDdk2k0z9fw/edit) leveraging Istio. - Implemented
    - [Cloud Foundry Integration with Istio Pilot and Envoy](https://docs.google.com/document/d/1LgLY0g39fzpg1_4zTckbH1mOuuSKGvYwp2tkakoe9ys/edit#) - Started
       - [Istio/CF model mapping](https://docs.google.com/presentation/d/1xgD3Ne-6xO-R7PK2nqVsZS_UcbKxsxHJEnjuPjCWdCo/edit#slide=id.g34922f7e31_0_2)
-   - [Istio Router on the Container (Overlay) Network](https://docs.google.com/document/d/1oGhjjIQP50BcYZThsBv7s0bFCJZ1UPEoKu1YFDOPpqM/edit) - started
+   - [Istio Router on the Container (Overlay) Network](https://docs.google.com/document/d/1oGhjjIQP50BcYZThsBv7s0bFCJZ1UPEoKu1YFDOPpqM/edit) - Implemented
    - [Istio in CF-K8s](https://docs.google.com/document/d/1D12MZbZwVPSKmq97VNSNaoJbgUchM1xSC2VRIhXu7qU/edit)
 - [Weighted Routing user experience in CF](https://docs.google.com/document/d/1XDkGEe0i2t0UHBcOjJMUJhQ_ksYh-Jes3uOJiOFEqg0/edit) - [cf-dev@thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-for-weighted-routing-user-experience-in-Cloud-Foundry-td8772.html)
 - [Improving Security for HTTP Ingress to CFAR Application Containers](https://docs.google.com/document/d/1DjapCLbdgGBmpuWt2P2PV-qm_vUwI_9IZHae9TbN_Pw/edit#heading=h.zd5xwj73v7p4) - [cf-dev@ thread](http://cf-dev.70369.x6.nabble.com/cf-dev-Proposal-Improving-Security-for-HTTP-Ingress-to-CFAR-Application-Containers-td8800.html)
