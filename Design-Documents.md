@@ -275,3 +275,8 @@
 - [Metrics list transient reference](https://docs.google.com/spreadsheets/d/176yIaJChXEmvm-CjybmwopdRGQfDGrSzo3J_Mx8mMnk/edit#gid=1330384068)
 - [Import-Path Service for Cloud Foundry Golang Repositories](https://docs.google.com/document/d/1iaucrX9V5NEDDrZYW8ooU68PFHQGMphMn_Dlsoya7WQ/edit#heading=h.bc2ghr8joeg9)
 - [Word and Phrase List: Public Facing](https://docs.google.com/spreadsheets/d/1y-OI7LRZrVWRbs-ZplxFhNWRETAqFSSd9CpDPAu93W0/edit#gid=0) - Glossary/vocabulary used in documentation (Dos and don'ts)
+
+### New 2023 CFF govervance docs
+* [CFF TOC meeting notes](https://docs.google.com/document/d/1ng8rAcnrCbTm5RVNAKZ_ptqXiwcBIPgC8rbYp6A8lUo/edit#heading=h.3xng24xf236)
+* [Foundational Infrastructure Working Group Meeting Notes](https://docs.google.com/document/d/1pLKTANki82JsCqPr4DE8vu4je_omA20eH96CUuRW_8Q/edit)
+
