@@ -63,7 +63,6 @@
     * a buildpack that allows exploring around the Cloud Foundry runtime container. Useful when creating other buildpacks to discover the staging and runtime environment setup / restrictions
 * https://github.com/cloudfoundry-community/nginx-buildpack [deprecated in favor of [staticfile-buildpack](https://github.com/cloudfoundry-community/staticfile-buildpack)]
 * https://github.com/HashNuke/heroku-buildpack-elixir
-* https://github.com/gogolok/cloudfoundry-buildpack-elixir
 * https://github.com/mendix/cf-mendix-buildpack
 * https://github.com/cloudfoundry-community/swift-buildpack
     * Last supported Swift version is DEVELOPMENT-SNAPSHOT-2016-05-03-a (see https://github.com/cloudfoundry-community/swift-buildpack/blob/master/manifest.yml#L14). You may try https://github.com/IBM-Swift/swift-buildpack, which works well with the most recent versions of Swift and IBM's own Kitura framework runs on top of it, with other CF clouds as well.
